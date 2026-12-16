@@ -1,0 +1,29 @@
+{
+  "baseUrl": "https://luckycrown.vip",
+  "appStoreUrl": "https://apps.apple.com/app/lucky-crown-slots-games/id6790769079",
+  "googlePlayUrl": "https://play.google.com/store/apps/details?id=app.buildfor.luckycrown",
+  "contactEmail": "hello@builtfor.app",
+  "locales": ["en", "de", "fr", "es", "it", "pt-BR", "nl", "pl", "ru", "uk", "tr", "ja", "ko", "zh-Hans"],
+  "appLanguages": ["ar", "ca", "cs", "da", "de", "el", "en", "es", "fi", "fr", "he", "hi", "hr", "hu", "id", "it", "ja", "ko", "ms", "nb", "nl", "pl", "pt", "ro", "ru", "sk", "sv", "th", "tr", "uk", "vi", "zh"],
+  "guides": [
+    "slots-on-apple-watch",
+    "can-you-play-games-on-apple-watch",
+    "free-games-for-apple-watch",
+    "how-to-get-games-on-apple-watch",
+    "apple-watch-games-without-iphone",
+    "offline-slot-machine-games",
+    "slots-without-real-money",
+    "how-to-win-at-slots",
+    "how-do-slot-machines-work",
+    "paylines-and-paytables",
+    "wild-and-scatter-symbols",
+    "free-spins-explained",
+    "what-is-rtp-in-slots",
+    "slot-volatility-explained",
+    "progressive-jackpots-explained",
+    "are-slot-machines-rigged",
+    "what-is-a-social-casino",
+    "slot-symbols-history",
+    "lucky-crown-for-android"
+  ]
+}

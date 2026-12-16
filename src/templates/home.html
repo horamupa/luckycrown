@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="{{lang}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{meta_title}}</title>
+<meta name="description" content="{{meta_desc}}">
+<link rel="canonical" href="{{canonical}}">
+{{hreflang}}
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Lucky Crown">
+<meta property="og:title" content="{{meta_title}}">
+<meta property="og:description" content="{{meta_desc}}">
+<meta property="og:url" content="{{canonical}}">
+<meta property="og:image" content="{{og_image}}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{meta_title}}">
+<meta name="twitter:description" content="{{meta_desc}}">
+<meta name="twitter:image" content="{{og_image}}">
+<meta name="theme-color" content="#0a0c17">
+<link rel="icon" type="image/png" sizes="32x32" href="{{root}}assets/icon-32.png">
+<link rel="apple-touch-icon" href="{{root}}assets/icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Spline+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>{{css}}</style>
+<script type="application/ld+json">{{jsonld}}</script>
+</head>
+<body>
+<div class="felt" aria-hidden="true"></div>
+
+<header class="wrap top">
+  <a class="logo" href="{{home}}"><img class="logo-ico" src="{{root}}assets/icon-64.png" alt="" width="32" height="32">Lucky Crown</a>
+  <nav class="top-stores">
+    <a class="btn btn-small" href="{{appstore}}" rel="noopener">&#63743; App Store</a>
+    <a class="btn btn-ghost btn-small" href="{{googleplay}}" rel="noopener"><svg class="play-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3l13 9-13 9V3zm14.7 6.6L21 12l-2.3 2.4L16 12l2.7-2.4z"/></svg> Google Play</a>
+  </nav>
+</header>
+
+<main>
+  <section class="wrap hero">
+    <div class="hero-copy">
+      <div class="marquee-lights up" aria-hidden="true"></div>
+      <p class="kicker up">{{hero_kicker}}</p>
+      <h1 class="up d1">{{h1}}</h1>
+      <p class="sub up d2">{{hero_sub}}</p>
+      <p class="stores up d3">
+        <a class="btn" href="{{appstore}}" rel="noopener">&#63743; <span>{{cta}}</span></a>
+        <a class="btn btn-ghost" href="{{googleplay}}" rel="noopener"><svg class="play-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3l13 9-13 9V3zm14.7 6.6L21 12l-2.3 2.4L16 12l2.7-2.4z"/></svg> <span>{{cta_play}}</span></a>
+      </p>
+      <ul class="chips up d4" role="list">
+        <li>{{chip_classic}}</li>
+        <li>{{chip_noads}}</li>
+        <li>{{chip_offline}}</li>
+        <li>{{chip_privacy}}</li>
+      </ul>
+    </div>
+    <div class="hero-shot up d2">
+      <div class="watch tilt">
+        <img src="{{root}}shots/{{lang}}/02-wild-diamonds.png" alt="{{alt1}}" width="422" height="514" fetchpriority="high">
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <h2>{{features_h2}}</h2>
+    <div class="grid">
+      <article class="card"><div class="coin" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5h16v3l-2 1v7l2 1v2H4v-2l2-1V9L4 8V5zm5 4v6h2V9H9zm4 0v6h2V9h-2z"/></svg></div><h3>{{f1_h}}</h3><p>{{f1_p}}</p></article>
+      <article class="card"><div class="coin" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2l2.4 4.9 5.4.8-3.9 3.8.9 5.4L12 14.3 7.2 16.9l.9-5.4L4.2 7.7l5.4-.8L12 2z"/></svg></div><h3>{{f2_h}}</h3><p>{{f2_p}}</p></article>
+      <article class="card"><div class="coin" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M19 10c1.1 0 2 .9 2 2s-.9 2-2 2v3h-3l-1 2h-2l-1-2h-2l-1 2H7l-1-2H3v-5c0-3.3 2.7-6 6-6h4c2.2 0 4.1 1.2 5.2 3H19zM8 11a1 1 0 100 2 1 1 0 000-2z"/></svg></div><h3>{{f3_h}}</h3><p>{{f3_p}}</p></article>
+      <article class="card"><div class="coin" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 110 20 10 10 0 010-20zm0 3l1.8 3.6 4 .6-2.9 2.8.7 4-3.6-1.9L8.4 16l.7-4-2.9-2.8 4-.6L12 5z"/></svg></div><h3>{{f4_h}}</h3><p>{{f4_p}}</p></article>
+      <article class="card"><div class="coin" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 2h12v4h-1v14a2 2 0 01-2 2H9a2 2 0 01-2-2V6H6V2zm3 4v13h6V6H9zm2-3v1h2V3h-2z"/></svg></div><h3>{{f5_h}}</h3><p>{{f5_p}}</p></article>
+      <article class="card"><div class="coin" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2l8 3v6c0 5-3.4 9.3-8 11-4.6-1.7-8-6-8-11V5l8-3zm-1 13l6-6-1.4-1.4L11 12.2 9.4 10.6 8 12l3 3z"/></svg></div><h3>{{f6_h}}</h3><p>{{f6_p}}</p></article>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <h2>{{gallery_h2}}</h2>
+    <div class="gallery">
+      <div class="watch"><img src="{{root}}shots/{{lang}}/08-wild-crown.png" alt="{{alt2}}" width="422" height="514" loading="lazy"></div>
+      <div class="watch"><img src="{{root}}shots/{{lang}}/05-bottom-bells.png" alt="{{alt3}}" width="422" height="514" loading="lazy"></div>
+      <div class="watch"><img src="{{root}}shots/{{lang}}/06-diamond-vault.png" alt="{{alt4}}" width="422" height="514" loading="lazy"></div>
+    </div>
+  </section>
+
+  <section class="wrap faq">
+    <h2>{{faq_h2}}</h2>
+    <details><summary>{{q1}}</summary><p>{{a1}}</p><p class="learn-more"><a href="{{root}}guides/free-games-for-apple-watch/">{{learn_more}}</a></p></details>
+    <details><summary>{{q2}}</summary><p>{{a2}}</p><p class="learn-more"><a href="{{root}}guides/apple-watch-games-without-iphone/">{{learn_more}}</a></p></details>
+    <details><summary>{{q3}}</summary><p>{{a3}}</p><p class="learn-more"><a href="{{root}}guides/slots-without-real-money/">{{learn_more}}</a></p></details>
+    <details><summary>{{q4}}</summary><p>{{a4}}</p><p class="learn-more"><a href="{{root}}guides/lucky-crown-for-android/">{{learn_more}}</a></p></details>
+    <details><summary>{{q5}}</summary><p>{{a5}}</p><p class="learn-more"><a href="{{root}}privacy/">{{learn_more}}</a></p></details>
+    <details><summary>{{q6}}</summary><p>{{a6}}</p></details>
+  </section>
+
+  <section class="wrap guides-home">
+    <h2>{{guides_h2}}</h2>
+    <ul class="guide-links" role="list">
+      {{guide_links}}
+    </ul>
+  </section>
+
+  <section class="wrap cta-final">
+    <div class="marquee-lights" aria-hidden="true"></div>
+    <h2>{{h1}}</h2>
+    <p class="stores">
+      <a class="btn" href="{{appstore}}" rel="noopener">&#63743; <span>{{cta}}</span></a>
+      <a class="btn btn-ghost" href="{{googleplay}}" rel="noopener"><svg class="play-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3l13 9-13 9V3zm14.7 6.6L21 12l-2.3 2.4L16 12l2.7-2.4z"/></svg> <span>{{cta_play}}</span></a>
+    </p>
+  </section>
+</main>
+
+<footer class="wrap">
+  <nav aria-label="Languages">
+    <h2 class="foot-h">{{footer_langs}}</h2>
+    <ul class="langs" role="list">
+      {{lang_buttons}}
+    </ul>
+  </nav>
+  <p class="foot-links"><a href="{{root}}privacy/">{{footer_privacy}}</a> · <a href="{{root}}terms/">{{footer_terms}}</a> · <a href="mailto:hello@builtfor.app">{{footer_contact}}</a></p>
+  <p class="fine">{{disclaimer}}</p>
+  <p class="fine">© 2026 Lucky Crown</p>
+</footer>
+
+{{lang_redirect}}
+</body>
+</html>

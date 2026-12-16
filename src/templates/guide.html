@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{title}}</title>
+<meta name="description" content="{{description}}">
+<link rel="canonical" href="{{canonical}}">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Lucky Crown">
+<meta property="og:title" content="{{title}}">
+<meta property="og:description" content="{{description}}">
+<meta property="og:url" content="{{canonical}}">
+<meta property="og:image" content="{{og_image}}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0a0c17">
+<link rel="icon" type="image/png" sizes="32x32" href="{{root}}assets/icon-32.png">
+<link rel="apple-touch-icon" href="{{root}}assets/icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Spline+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>{{css}}</style>
+<script type="application/ld+json">{{jsonld}}</script>
+</head>
+<body>
+<div class="felt" aria-hidden="true"></div>
+
+<header class="wrap top">
+  <a class="logo" href="{{root}}."><img class="logo-ico" src="{{root}}assets/icon-64.png" alt="" width="32" height="32">Lucky Crown</a>
+  <nav class="top-stores">
+    <a class="btn btn-small" href="{{appstore}}" rel="noopener">&#63743; App Store</a>
+    <a class="btn btn-ghost btn-small" href="{{googleplay}}" rel="noopener"><svg class="play-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3l13 9-13 9V3zm14.7 6.6L21 12l-2.3 2.4L16 12l2.7-2.4z"/></svg> Google Play</a>
+  </nav>
+</header>
+
+<main class="wrap article">
+  <p class="crumbs"><a href="{{root}}.">Home</a> · <a href="{{root}}guides/">Guides</a></p>
+  {{content}}
+  <section class="cta-final">
+    <div class="marquee-lights" aria-hidden="true"></div>
+    <h2>Play Lucky Crown — free, no ads</h2>
+    <p class="stores">
+      <a class="btn" href="{{appstore}}" rel="noopener">&#63743; Download on the App Store</a>
+      <a class="btn btn-ghost" href="{{googleplay}}" rel="noopener"><svg class="play-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3l13 9-13 9V3zm14.7 6.6L21 12l-2.3 2.4L16 12l2.7-2.4z"/></svg> Get it on Google Play</a>
+    </p>
+  </section>
+</main>
+
+<footer class="wrap">
+  <p class="foot-links"><a href="{{root}}.">Home</a> · <a href="{{root}}guides/">All guides</a> · <a href="{{root}}privacy/">Privacy Policy</a> · <a href="{{root}}terms/">Terms of Service</a></p>
+  <p class="fine">{{disclaimer}}</p>
+  <p class="fine">© 2026 Lucky Crown</p>
+</footer>
+</body>
+</html>
