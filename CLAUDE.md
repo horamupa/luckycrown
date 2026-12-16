@@ -1,6 +1,6 @@
 # luckycrown.vip
 
-Marketing site for Lucky Crown (slot and casino games for Apple Watch, iPhone, Wear OS and Android). Static HTML, built by `build.ts`, published to GitHub Pages at https://luckycrown.vip.
+Marketing site for two casino slot games that run on a watch: 88 Blessings (Apple Watch, App Store) and Lucky Crown (Wear OS, Google Play). "Lucky Crown" is also the name of the site itself. Static HTML, built by `build.ts`, published to GitHub Pages at https://luckycrown.vip.
 
 ## Deploy
 
@@ -13,7 +13,7 @@ Marketing site for Lucky Crown (slot and casino games for Apple Watch, iPhone, W
 
 | Path | What |
 | --- | --- |
-| `site.json` | base URL, store links, contact email, site locales (order = language switcher order), app languages for JSON-LD, guide order |
+| `site.json` | base URL, store links, contact email, site locales (order = language switcher order), guide order |
 | `content/lang/<code>.json` | home page text per locale; every key of `en.json` must exist in every locale |
 | `content/guides/<slug>.html` | English guide body; frontmatter in the first HTML comment: `title`, `description`, `date` |
 | `src/templates/home.html` | home page, rendered once per locale |
@@ -43,6 +43,8 @@ Marketing site for Lucky Crown (slot and casino games for Apple Watch, iPhone, W
 - New locale: add `content/lang/<code>.json`, `static/shots/<code>/` with the four screenshots named in `build.ts` → `SHOTS`, and the code to `site.json` → `locales`. Missing screenshots fail the build.
 - New key on the home page: add it to every `content/lang/*.json`.
 - Legal pages state facts about the apps (data collected, purchase handling). Change them only together with the apps' behaviour; bump the effective date.
+- Names: the Apple Watch game is 88 Blessings, the Wear OS game is Lucky Crown. There is no Android phone version.
+- Game features: state only what the live store listings say. No piggy bank, bonus wheel, missions, free-spin multipliers or Mini/Minor/Major jackpots. Do not quote RTP or claim independent spins for our own games.
 - Every page states virtual coins only, no real-money gambling, 18+. Keep it.
 
 ## Local check

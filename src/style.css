@@ -207,7 +207,7 @@ footer { border-top: 1px solid rgba(242,193,78,0.14); padding-top: 2.2rem; paddi
 .article table { width: 100%; border-collapse: collapse; margin: 0 0 1rem; font-size: 0.95rem; }
 .article th, .article td { padding: 0.5rem 0.8rem; text-align: left; border-bottom: 1px solid var(--gold-dim); }
 .article th { color: var(--gold-hi); }
-.article a { color: var(--gold); }
+.article a:not(.btn) { color: var(--gold); }
 .article .crumbs { font-size: 0.85rem; color: var(--muted); margin-bottom: 1.6rem; }
 .article .crumbs a { color: var(--muted); text-decoration: none; }
 .article .crumbs a:hover { color: var(--gold-hi); }

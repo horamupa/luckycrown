@@ -4,7 +4,6 @@
   "googlePlayUrl": "https://play.google.com/store/apps/details?id=app.buildfor.luckycrown",
   "contactEmail": "hello@builtfor.app",
   "locales": ["en", "de", "fr", "es", "it", "pt-BR", "nl", "pl", "ru", "uk", "tr", "ja", "ko", "zh-Hans"],
-  "appLanguages": ["ar", "ca", "cs", "da", "de", "el", "en", "es", "fi", "fr", "he", "hi", "hr", "hu", "id", "it", "ja", "ko", "ms", "nb", "nl", "pl", "pt", "ro", "ru", "sk", "sv", "th", "tr", "uk", "vi", "zh"],
   "guides": [
     "slots-on-apple-watch",
     "can-you-play-games-on-apple-watch",

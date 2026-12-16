@@ -12,7 +12,6 @@ const config: {
   googlePlayUrl: string
   contactEmail: string
   locales: string[]
-  appLanguages: string[]
   guides: string[]
 } = JSON.parse(readFileSync(join(ROOT, "site.json"), "utf8"))
 
@@ -53,24 +52,33 @@ const parseGuide = (slug: string) => {
   return { ...meta, slug, content: raw.slice(match[0].length) } as Dict
 }
 
+const gameJsonLd = (t: Dict, canonical: string) => ({
+  "@type": ["VideoGame", "MobileApplication"],
+  url: canonical,
+  description: t.meta_desc,
+  applicationCategory: "GameApplication",
+  genre: "Casino",
+  isAccessibleForFree: true,
+  contentRating: "18+",
+  offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
+})
+
 const homeJsonLd = (t: Dict, canonical: string, ogImage: string, code: string) =>
   JSON.stringify({
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": ["VideoGame", "MobileApplication"],
-        name: "Lucky Crown",
-        url: canonical,
+        ...gameJsonLd(t, canonical),
+        name: "88 Blessings",
         image: ogImage,
-        description: t.meta_desc,
-        operatingSystem: "watchOS, Wear OS, Android",
-        applicationCategory: "GameApplication",
-        genre: "Casino",
-        isAccessibleForFree: true,
-        contentRating: "18+",
-        inLanguage: config.appLanguages,
-        offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
+        operatingSystem: "watchOS",
         installUrl: config.appStoreUrl,
+      },
+      {
+        ...gameJsonLd(t, canonical),
+        name: "Lucky Crown",
+        operatingSystem: "Wear OS",
+        installUrl: config.googlePlayUrl,
       },
       {
         "@type": "FAQPage",
@@ -212,9 +220,9 @@ const build = () => {
     "guides/index.html",
     render(guideTpl, {
       ...stores,
-      title: "Lucky Crown Guides — Slots on Apple Watch & Android",
+      title: "Lucky Crown Guides: Casino Slots on Apple Watch and Wear OS",
       description:
-        "Guides on playing free slots on Apple Watch and Android: setup, offline play, symbols, free spins, RTP and more.",
+        "Guides on playing free casino slots on Apple Watch and Wear OS watches: setup, offline play, symbols, free spins, RTP and more.",
       canonical: `${BASE}/guides/`,
       og_image: ogImage,
       jsonld: JSON.stringify({
@@ -226,8 +234,8 @@ const build = () => {
       }),
       content:
         "<h1>Lucky Crown Guides</h1>\n" +
-        '<p class="sub">Everything about playing slots on Apple Watch and Android — how the game works, ' +
-        "what the symbols mean, and how to get the most out of a free, ad-free slot machine.</p>\n" +
+        '<p class="sub">How to play casino slots on Apple Watch and on Android watches with Wear OS, how slot machines work, ' +
+        "and what the symbols mean.</p>\n" +
         `<div class="guide-cards">${cards}</div>`,
       css,
       root: "../",
@@ -267,14 +275,13 @@ const build = () => {
   write(
     "llms.txt",
     "# Lucky Crown\n\n" +
-      "> Free classic slot machine game for Apple Watch, also available for Android " +
-      "phones on Google Play. Classic Vegas symbols (cherries, bells, sevens, wilds, " +
-      "scatters) on a 3x3 grid, free spins, Mini/Minor/Major jackpots up to x200 bet, " +
-      "piggy bank, daily bonus wheel and daily missions. The watch version is fully " +
-      "standalone and works offline; no ads, no tracking, no accounts; App Store " +
-      "privacy label is Data Not Linked to You. Virtual coins only, no real-money " +
-      "gambling, rated 18+. The interface is localized into 37 languages; the " +
-      `website is available in ${config.locales.length} languages.\n\n` +
+      "> Two free casino slot games that run on a smartwatch: 88 Blessings for Apple " +
+      "Watch and Lucky Crown for Android watches with Wear OS. There is no Android " +
+      "phone version. Both are classic slots with 3 reels, 5 paylines, wilds, scatters, " +
+      "free spins and a daily bonus that grows with a streak. Both are standalone: no " +
+      "phone needed, they work offline, no ads, no accounts. Virtual coins only, no " +
+      "real-money gambling, 18+. " +
+      `The website is available in ${config.locales.length} languages.\n\n` +
       "## Pages\n\n" +
       `- [Home](${BASE}/)\n` +
       `- [Guides](${BASE}/guides/)\n` +
