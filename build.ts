@@ -16,7 +16,7 @@ const config: {
 } = JSON.parse(readFileSync(join(ROOT, "site.json"), "utf8"))
 
 const BASE = config.baseUrl
-const SHOTS = ["02-wild-diamonds.png", "08-wild-crown.png", "05-bottom-bells.png", "06-diamond-vault.png"]
+const SHOTS = ["02-wild-diamonds.png", "02-wild-diamonds.webp", "08-wild-crown.png", "05-bottom-bells.png", "06-diamond-vault.png"]
 
 const read = (path: string) => readFileSync(join(ROOT, path), "utf8")
 
@@ -134,7 +134,8 @@ const build = () => {
   const langs: Record<string, Dict> = {}
   for (const code of config.locales) langs[code] = JSON.parse(read(`content/lang/${code}.json`))
 
-  const css = read("src/style.css")
+  const styleTpl = read("src/style.css")
+  const css = (root: string) => render(styleTpl, { root })
   const homeTpl = read("src/templates/home.html")
   const guideTpl = read("src/templates/guide.html")
   const privacyTpl = read("src/templates/privacy.html")
@@ -183,7 +184,7 @@ const build = () => {
         hreflang,
         og_image: ogImage,
         jsonld: homeJsonLd(t, canonical, ogImage, code),
-        css,
+        css: css(root),
         lang_buttons: langLinks,
         guide_links: guideLinks,
         lang_redirect: langScript(code),
@@ -205,7 +206,7 @@ const build = () => {
         og_image: ogImage,
         jsonld: guideJsonLd(g, canonical, ogImage),
         content: render(g.content, stores),
-        css,
+        css: css("../../"),
         root: "../../",
         disclaimer: en.disclaimer,
       }),
@@ -237,14 +238,14 @@ const build = () => {
         '<p class="sub">How to play casino slots on Apple Watch and on Android watches with Wear OS, how slot machines work, ' +
         "and what the symbols mean.</p>\n" +
         `<div class="guide-cards">${cards}</div>`,
-      css,
+      css: css("../"),
       root: "../",
       disclaimer: en.disclaimer,
     }),
   )
 
-  write("privacy/index.html", render(privacyTpl, { css, root: "../", canonical: `${BASE}/privacy/` }))
-  write("terms/index.html", render(termsTpl, { css, root: "../", canonical: `${BASE}/terms/` }))
+  write("privacy/index.html", render(privacyTpl, { css: css("../"), root: "../", canonical: `${BASE}/privacy/`, og_image: ogImage }))
+  write("terms/index.html", render(termsTpl, { css: css("../"), root: "../", canonical: `${BASE}/terms/`, og_image: ogImage }))
 
   cpSync(join(ROOT, "static"), OUT, { recursive: true })
 
