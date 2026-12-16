@@ -1,0 +1,50 @@
+# luckycrown.vip
+
+Marketing site for Lucky Crown (slot and casino games for Apple Watch, iPhone, Wear OS and Android). Static HTML, built by `build.ts`, published to GitHub Pages at https://luckycrown.vip.
+
+## Deploy
+
+- Push to `main` → `.github/workflows/pages.yml` runs `node build.ts` on Node 24 and publishes `dist/` to Pages. About a minute.
+- Pages source is "GitHub Actions"; the domain `luckycrown.vip` and HTTPS live in the repo's Pages settings, `static/CNAME` mirrors it.
+- `dist/` is never committed (`.gitignore`). Never commit built pages to the repo root: Pages does not serve the branch.
+- Changing Pages settings needs admin rights on `horamupa/luckycrown`; collaborators only push.
+
+## Layout
+
+| Path | What |
+| --- | --- |
+| `site.json` | base URL, store links, contact email, site locales (order = language switcher order), app languages for JSON-LD, guide order |
+| `content/lang/<code>.json` | home page text per locale; every key of `en.json` must exist in every locale |
+| `content/guides/<slug>.html` | English guide body; frontmatter in the first HTML comment: `title`, `description`, `date` |
+| `src/templates/home.html` | home page, rendered once per locale |
+| `src/templates/guide.html` | guide pages and `/guides/` index |
+| `src/templates/privacy.html`, `terms.html` | legal pages, English only |
+| `src/style.css` | shared CSS, inlined into every page |
+| `static/` | copied to the site root as is: `assets/` icons, `shots/<locale>/` screenshots, `CNAME` |
+| `build.ts` | the whole build; no dependencies, no `package.json` |
+
+## Output URLs
+
+- `/` English home, `/<locale>/` other locales (e.g. `/de/`, `/pt-BR/`, `/zh-Hans/`), with `hreflang` alternates and `x-default` → `/`.
+- `/guides/`, `/guides/<slug>/`, `/privacy/`, `/terms/`.
+- `sitemap.xml`, `robots.txt`, `llms.txt`, `404.html` are generated in `build.ts`.
+- English home redirects first-time visitors to their browser's locale; a click on a language link stores the choice in `localStorage.siteLang` and stops the redirect.
+
+## Templates
+
+- `{{key}}` is replaced from the locale JSON or from values set in `build.ts`. An unknown key fails the build.
+- Links inside templates are relative and start with `{{root}}` (`""` on `/`, `../` on `/<locale>/`, `../../` in a guide). Never hard-code `/` paths: the same template renders at different depths.
+- Guides may use `{{appstore}}` and `{{googleplay}}` in their body.
+
+## Rules
+
+- Guides: no em dash (—); the build fails with the line numbers. En dash (–) in ranges is fine.
+- New guide: add the file and its slug to `site.json` → `guides`. The home list, `/guides/`, sitemap and `llms.txt` follow.
+- New locale: add `content/lang/<code>.json`, `static/shots/<code>/` with the four screenshots named in `build.ts` → `SHOTS`, and the code to `site.json` → `locales`. Missing screenshots fail the build.
+- New key on the home page: add it to every `content/lang/*.json`.
+- Legal pages state facts about the apps (data collected, purchase handling). Change them only together with the apps' behaviour; bump the effective date.
+- Every page states virtual coins only, no real-money gambling, 18+. Keep it.
+
+## Local check
+
+`node build.ts` (Node ≥ 22.18 or 23.6, type stripping) writes `dist/`. Preview with any static server from `dist/`, e.g. `python3 -m http.server -d dist`.
