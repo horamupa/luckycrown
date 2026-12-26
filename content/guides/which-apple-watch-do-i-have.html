@@ -1,0 +1,640 @@
+<!--
+title: Which Apple Watch Do I Have? Model Number Lookup
+description: Which Apple Watch do I have? Type the A-number, or pick case size and looks, to get the series, year, newest watchOS and the bands that fit.
+date: 2026-12-26
+-->
+<link rel="canonical" href="https://luckycrown.vip/guides/which-apple-watch-do-i-have/">
+<h1>Which Apple Watch Do I Have?</h1>
+<p class="sub">Type the model number that starts with A, or pick the case size and looks.</p>
+
+<style>
+.aw, .aw * { box-sizing: border-box; }
+.aw { width: min(68rem, 100vw - 2.8rem); margin-left: 50%; transform: translateX(-50%); scroll-margin-top: 0.6rem; }
+.aw [hidden] { display: none !important; }
+.aw-tabs, .aw-chips { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.aw-tabs { margin-bottom: 0.9rem; }
+.aw button { font: inherit; font-size: 0.92rem; font-weight: 600; cursor: pointer; color: var(--gold-hi); background: transparent; border: 1px solid rgba(242,193,78,0.4); border-radius: 999px; padding: 0.45rem 1.05rem; }
+.aw button:hover { border-color: var(--gold); }
+.aw button:disabled { opacity: 0.35; cursor: default; border-style: dashed; }
+.aw button[aria-pressed=true] { background: var(--gold); border-color: var(--gold); color: #241a05; }
+.aw button:focus-visible, .aw input:focus-visible, .aw select:focus-visible { outline: 2px solid var(--gold-hi); outline-offset: 2px; }
+.aw input, .aw select { font: inherit; color: var(--cream); background: var(--bg); border: 1px solid rgba(242,193,78,0.3); border-radius: 9px; padding: 0.4rem 0.65rem; }
+.aw-panel { background: var(--panel); border: 1px solid rgba(242,193,78,0.18); border-radius: 16px; padding: 1.3rem; }
+.aw-split { display: grid; grid-template-columns: 21rem minmax(0, 1fr); grid-template-rows: auto 1fr; gap: 1.3rem 2rem; align-items: start; }
+.aw-split > .aw-out { grid-column: 2; grid-row: 1 / span 2; }
+.aw-field label { display: block; font-size: 0.9rem; font-weight: 600; margin-bottom: 0.3rem; }
+.aw-field input { width: 100%; font-size: 1.3rem; height: 3.2rem; padding: 0.5rem 0.8rem; margin-bottom: 0.7rem; }
+.aw-chips button { font-size: 0.86rem; padding: 0.35rem 0.8rem; }
+.aw p.aw-t { font-size: 0.9rem; font-weight: 600; margin: 0 0 0.4rem; }
+.aw p.aw-s { font-size: 0.9rem; color: var(--muted); margin: 0 0 0.6rem; }
+.aw-phone { display: block; width: 100%; max-width: 21rem; height: auto; margin-bottom: 0.7rem; }
+.aw-phone text { font-family: var(--body); font-size: 13px; fill: var(--cream); }
+.aw-phone .dim { fill: var(--muted); } .aw-phone .on { fill: var(--gold-hi); font-weight: 600; }
+.aw-head { display: flex; align-items: center; gap: 1.1rem; margin-bottom: 0.9rem; }
+.aw-pic { flex: none; display: flex; align-items: flex-end; gap: 0.3rem; }
+.aw-pic svg { display: block; width: 74px; height: 106px; }
+.aw-pic text { font-family: var(--body); font-size: 11px; font-weight: 600; fill: var(--cream); }
+.aw p.aw-name { font-family: var(--display); font-size: clamp(1.35rem, 2.7vw, 1.9rem); line-height: 1.2; color: var(--gold-hi); margin: 0 0 0.25rem; }
+.aw p.aw-line { margin: 0 0 0.45rem; }
+.aw-badge { display: inline-block; font-size: 0.9rem; font-weight: 600; border-radius: 999px; padding: 0.15rem 0.8rem; }
+.aw .good { color: #6fd79c; } .aw .bad { color: #ff8f80; }
+.aw-badge.good { background: rgba(79,197,131,0.15); } .aw-badge.bad { background: rgba(226,72,61,0.16); }
+.aw-facts div { display: grid; grid-template-columns: 8.2rem minmax(0, 1fr); gap: 1rem; padding: 0.5rem 0; border-top: 1px solid rgba(245,236,215,0.08); font-size: 0.94rem; line-height: 1.45; }
+.aw-facts dt { color: var(--muted); }
+.aw-facts dd small { display: block; font-size: 0.84rem; color: var(--muted); }
+.aw-app { background: var(--panel-2); border-radius: 12px; padding: 0.8rem 1rem; margin: 0.5rem 0 1rem; }
+.aw-app label { display: inline-flex; align-items: center; gap: 0.5rem; font-weight: 600; }
+.aw .aw-app p { margin: 0.4rem 0 0; font-size: 0.94rem; }
+.aw-end { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+.aw textarea { display: block; width: 100%; font: inherit; font-size: 0.88rem; color: var(--cream); background: var(--bg); border: 1px solid rgba(242,193,78,0.3); border-radius: 9px; padding: 0.6rem; margin-top: 0.8rem; }
+.aw-facets { display: grid; gap: 1rem; }
+.aw-facets button i { display: inline-block; width: 0.8rem; height: 0.8rem; border-radius: 50%; border: 1px solid rgba(245,236,215,0.45); margin-right: 0.4rem; vertical-align: -0.08rem; }
+.aw-left { display: grid; grid-template-columns: repeat(auto-fill, minmax(13rem, 1fr)); gap: 0.6rem; margin: 0.9rem 0; }
+.aw .aw-left button { text-align: left; border-radius: 12px; padding: 0.6rem 0.9rem; line-height: 1.4; }
+.aw .aw-left button small { display: block; font-weight: 400; font-size: 0.82rem; color: var(--muted); }
+.aw .aw-left button[aria-pressed=true] small { color: #241a05; }
+.aw-jump { display: none; }
+.aw-pick { border-top: 1px solid var(--gold-dim); padding-top: 1.1rem; }
+.aw p.aw-tip { background: var(--panel-2); border-radius: 10px; padding: 0.7rem 0.9rem; margin: 0 0 0.7rem; font-size: 0.94rem; }
+.aw-bar { display: flex; flex-wrap: wrap; gap: 0.6rem 1rem; align-items: center; justify-content: space-between; margin-bottom: 0.7rem; }
+.aw-bar label { display: inline-flex; align-items: center; gap: 0.4rem; font-size: 0.9rem; margin-left: 0.6rem; }
+.aw p.aw-count { color: var(--gold-hi); font-weight: 600; font-size: 0.9rem; margin: 0 0 0.6rem; }
+.article .aw-list { font-size: 0.88rem; margin-bottom: 0.6rem; }
+.article .aw-list th, .article .aw-list td { padding: 0.6rem 0.55rem; vertical-align: top; }
+.aw-list th { font-size: 0.8rem; } .aw-list tbody tr { cursor: pointer; } .aw-list tbody tr:hover { background: rgba(242,193,78,0.05); }
+.aw-list td:first-child a { font-weight: 600; text-decoration: none; } .aw-list td:first-child a:hover { text-decoration: underline; }
+.aw-list td:nth-child(3) { white-space: nowrap; } .aw-nums { min-width: 19rem; } .aw-nums span { display: block; color: var(--muted); }
+.article .aw-nums a { color: var(--cream); text-decoration: none; } .article .aw-nums a:hover { color: var(--gold-hi); text-decoration: underline; }
+.aw-list small { display: block; color: var(--muted); }
+.aw p.aw-src { font-size: 0.84rem; color: var(--muted); text-align: center; margin: 0.9rem auto 0; max-width: 46rem; }
+.aw-product { text-align: center; margin: 2.8rem 0 1rem; }
+.aw-product .stores { justify-content: center; }
+.aw-product p { max-width: 36rem; margin-left: auto; margin-right: auto; }
+.aw-say { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+@media (max-width: 1023px) {
+  .aw-list thead { display: none; }
+  .aw-list, .aw-list tbody, .aw-list tr, .aw-list td { display: block; width: 100%; }
+  .aw-list tbody { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); gap: 0.8rem; }
+  .aw-list tr { background: var(--panel); border: 1px solid rgba(242,193,78,0.16); border-radius: 12px; padding: 0.4rem 0.9rem 0.6rem; }
+  .article .aw-list td { border: 0; padding: 0.3rem 0; text-align: right; min-width: 0; overflow: hidden; }
+  .aw-list td::before { content: attr(data-label); float: left; margin-right: 1rem; color: var(--muted); font-size: 0.8rem; }
+  .article .aw-list td:first-child { text-align: left; font-size: 1rem; border-bottom: 1px solid var(--gold-dim); margin-bottom: 0.3rem; }
+  .article .aw-list td.aw-nums { text-align: left; }
+  .aw-list td:first-child::before, .aw-nums::before { display: none; }
+}
+@media (max-width: 860px) {
+  .aw-split { grid-template-columns: minmax(0, 1fr); grid-template-rows: none; }
+  .aw-split > .aw-out { grid-column: 1; grid-row: auto; scroll-margin-top: 1rem; }
+  .aw-jump { display: block; position: sticky; bottom: 0.7rem; text-align: center; padding: 0.6rem 1rem; }
+}
+@media (max-width: 560px) {
+  .aw-panel { padding: 1rem 0.9rem; }
+  .aw-tabs button { font-size: 0.86rem; padding: 0.42rem 0.8rem; }
+  .aw-head { gap: 0.7rem; } .aw-pic svg { width: 56px; height: 80px; }
+  .aw-facts div { grid-template-columns: 6.2rem minmax(0, 1fr); gap: 0.7rem; }
+  .aw-bar label { margin-left: 0; margin-right: 0.6rem; }
+}
+</style>
+
+<div class="aw" id="aw">
+<div class="aw-tabs" role="group" aria-label="Find by">
+  <button type="button" data-tab="number" aria-pressed="true">Model number</button>
+  <button type="button" data-tab="looks" aria-pressed="false">No number? Use its looks</button>
+</div>
+
+<div class="aw-panel aw-split" data-panel="number">
+  <div class="aw-field">
+    <label for="aw-q">Model number or name</label>
+    <input id="aw-q" type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" enterkeyhint="search" value="A2473">
+    <div class="aw-chips" role="group" aria-label="Examples">
+      <button type="button" data-q="A2473">A2473</button>
+      <button type="button" data-q="A1977">A1977</button>
+      <button type="button" data-q="Series 8">Series 8</button>
+    </div>
+  </div>
+  <div class="aw-out" id="aw-out"><div class="aw-head"><div class="aw-pic"><svg viewBox="0 0 74 106" aria-hidden="true"><path d="M14.372368000000002 29.89L17.306656000000004 1H44.693344L47.627632 29.89M14.372368000000002 76.11L17.306656000000004 105H44.693344L47.627632 76.11" fill="#2a2f4a"/><rect x="54.4524" y="39.0272" width="6" height="13" rx="2" fill="#1f2733" stroke="#f5ecd7" stroke-opacity=".5"/><rect x="6.547600000000003" y="23.89" width="48.904799999999994" height="58.22" rx="13.204296" fill="#1f2733" stroke="#f5ecd7" stroke-opacity=".5"/><rect x="10.547600000000003" y="27.89" width="40.904799999999994" height="50.22" rx="9.78096" fill="#05060c"/><text x="31" y="57" text-anchor="middle">41mm</text></svg></div><div><p class="aw-name">Apple Watch Series 7</p><p class="aw-line">41mm · GPS · 2021</p><span class="aw-badge bad">Stops at watchOS 26.6.1</span></div></div><dl class="aw-facts"><div><dt>Model number</dt><dd>A2473</dd></div><div><dt>Newest watchOS</dt><dd>watchOS 26.6.1. It does not get watchOS 27.</dd></div><div><dt>Works with</dt><dd>iPhone 6s or later, with iOS 15 or later<small>watchOS 11 needs iPhone XS or later with iOS 18 or later.</small></dd></div><div><dt>Bands that fit</dt><dd>Made for 38, 40, 41 or 42mm cases. For a 42mm band from 2015 to 2017, check its listing first. Solo Loop and Braided Solo Loop: sizes 0 to 9.</dd></div><div><dt>Case</dt><dd>Aluminum: Midnight, Starlight, Green, Blue, Red; ceramic back</dd></div><div><dt>Digital Crown</dt><dd>No color mark</dd></div></dl><div class="aw-app"><label>An app needs watchOS <select data-need><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option><option selected>11</option><option>26</option><option>27</option></select></label><div data-check><p><b class="good">Yes.</b> Series 7 goes up to watchOS 26.6.1.</p><p>88 Blessings, our free slot game, needs watchOS 11: <b class="good">Yes</b>. <a href="{{appstore}}" rel="noopener">Get it on the App Store</a></p></div></div><div class="aw-end"><button type="button" data-copy="text">Copy details</button><button type="button" data-copy="link">Copy link</button></div></div>
+  <div>
+    <p class="aw-t">Where to find the number</p>
+    <p class="aw-s">On your iPhone: Watch app, My Watch, General, About. Tap the Model Number row and the M part number turns into the A-number.</p>
+    <svg class="aw-phone" viewBox="0 0 320 186" role="img" aria-label="The About screen in the Watch app: tapping the Model Number row changes a number starting with M to one starting with A">
+      <rect x="1" y="1" width="318" height="184" rx="16" fill="#0a0c17" stroke="rgba(242,193,78,0.3)"/>
+      <text x="160" y="25" text-anchor="middle" style="font-weight:600">About</text>
+      <rect x="12" y="38" width="296" height="40" rx="9" fill="#171b33"/>
+      <text x="24" y="63">Model Number</text><text class="dim" x="296" y="63" text-anchor="end">M••••LL/A</text>
+      <circle cx="160" cy="58" r="11" fill="rgba(242,193,78,0.3)" stroke="#f2c14e" stroke-width="1.5"/>
+      <path d="M160 76v38m-7-7 7 7 7-7" fill="none" stroke="#f2c14e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <text class="dim" x="174" y="104">tap the row</text>
+      <rect x="12" y="126" width="296" height="40" rx="9" fill="#171b33" stroke="#f2c14e"/>
+      <text x="24" y="151">Model Number</text><text class="on" x="296" y="151" text-anchor="end">A2473</text>
+    </svg>
+    <p class="aw-s">No iPhone? Read the case size engraved on the back of the watch, then <a href="#looks">use its looks</a>.</p>
+  </div>
+</div>
+
+<div class="aw-panel aw-split" data-panel="looks" hidden>
+  <div class="aw-facets" id="aw-facets">
+    <div><p class="aw-t">Case size, engraved on the back</p><div class="aw-chips" role="group" aria-label="Case size" data-facet="size"><button type="button" value="38" aria-pressed="false">38mm</button><button type="button" value="40" aria-pressed="false">40mm</button><button type="button" value="41" aria-pressed="false">41mm</button><button type="button" value="42" aria-pressed="false">42mm</button><button type="button" value="44" aria-pressed="false">44mm</button><button type="button" value="45" aria-pressed="false">45mm</button><button type="button" value="46" aria-pressed="false">46mm</button><button type="button" value="49" aria-pressed="false">49mm</button></div></div>
+    <div><p class="aw-t">Mark on the Digital Crown</p><div class="aw-chips" role="group" aria-label="Mark on the Digital Crown" data-facet="ring"><button type="button" value="none" aria-pressed="false">No color mark</button><button type="button" value="red" aria-pressed="false"><i style="background:#e2483d"></i>Red</button><button type="button" value="orange" aria-pressed="false"><i style="background:#ff8a2b"></i>Orange</button><button type="button" value="match" aria-pressed="false">Same color as the case</button><button type="button" value="cap" aria-pressed="false"><i style="background:#5b8def"></i>Blue, black or white</button></div></div>
+    <div><p class="aw-t">Material</p><div class="aw-chips" role="group" aria-label="Material" data-facet="mat"><button type="button" value="Aluminum" aria-pressed="false">Aluminum</button><button type="button" value="Stainless steel" aria-pressed="false">Stainless steel</button><button type="button" value="Titanium" aria-pressed="false">Titanium</button><button type="button" value="Ceramic" aria-pressed="false">Ceramic</button><button type="button" value="18-karat gold" aria-pressed="false">18-karat gold</button></div></div>
+    <div><p class="aw-t">Back of the case</p><div class="aw-chips" role="group" aria-label="Back of the case" data-facet="back"><button type="button" value="Metal" aria-pressed="false">Metal</button><button type="button" value="Ceramic" aria-pressed="false">Ceramic</button><button type="button" value="Composite" aria-pressed="false">Composite</button></div></div>
+    <div><p class="aw-t">Case color</p><div class="aw-chips" role="group" aria-label="Case color" data-facet="color"><button type="button" value="Silver" aria-pressed="false"><i style="background:#dcdde0"></i>Silver</button><button type="button" value="Space Gray" aria-pressed="false"><i style="background:#6b6c70"></i>Space Gray</button><button type="button" value="Space Black" aria-pressed="false"><i style="background:#2b2b2d"></i>Space Black</button><button type="button" value="Black" aria-pressed="false"><i style="background:#1d1d1f"></i>Black</button><button type="button" value="Jet Black" aria-pressed="false"><i style="background:#0b0b0d"></i>Jet Black</button><button type="button" value="Midnight" aria-pressed="false"><i style="background:#1f2733"></i>Midnight</button><button type="button" value="Graphite" aria-pressed="false"><i style="background:#54524f"></i>Graphite</button><button type="button" value="Slate" aria-pressed="false"><i style="background:#5f6064"></i>Slate</button><button type="button" value="Starlight" aria-pressed="false"><i style="background:#efe6d5"></i>Starlight</button><button type="button" value="Natural" aria-pressed="false"><i style="background:#b9b0a2"></i>Natural</button><button type="button" value="Gold" aria-pressed="false"><i style="background:#e3c08f"></i>Gold</button><button type="button" value="Light Gold" aria-pressed="false"><i style="background:#ead9b8"></i>Light Gold</button><button type="button" value="Rose Gold" aria-pressed="false"><i style="background:#e6b8a8"></i>Rose Gold</button><button type="button" value="Radiant Gold" aria-pressed="false"><i style="background:#d8ad62"></i>Radiant Gold</button><button type="button" value="Dark Bronze" aria-pressed="false"><i style="background:#5e4a3a"></i>Dark Bronze</button><button type="button" value="Yellow Gold" aria-pressed="false"><i style="background:#e6bf5a"></i>Yellow Gold</button><button type="button" value="Pink" aria-pressed="false"><i style="background:#f2c9cf"></i>Pink</button><button type="button" value="Red" aria-pressed="false"><i style="background:#b3202c"></i>Red</button><button type="button" value="Blue" aria-pressed="false"><i style="background:#2c5878"></i>Blue</button><button type="button" value="Night Blue" aria-pressed="false"><i style="background:#1f2f55"></i>Night Blue</button><button type="button" value="Green" aria-pressed="false"><i style="background:#3f4a3a"></i>Green</button><button type="button" value="White" aria-pressed="false"><i style="background:#f6f5f1"></i>White</button><button type="button" value="Pearl White" aria-pressed="false"><i style="background:#f3efe6"></i>Pearl White</button><button type="button" value="Gray" aria-pressed="false"><i style="background:#77787b"></i>Gray</button></div></div>
+    <a class="btn aw-jump" id="aw-jump" href="#aw-looks">See 20 models</a>
+  </div>
+  <div class="aw-out" id="aw-looks"></div>
+</div>
+<p class="aw-say" id="aw-say" aria-live="polite"></p>
+</div>
+
+<section class="aw-product">
+  <div class="watch tilt" style="max-width:200px;margin:0 auto 1.6rem">
+    <img src="https://luckycrown.vip/shots/en/02-wild-diamonds.webp" width="422" height="514" alt="88 Blessings on Apple Watch: diamonds and a wild crown on the top row pay 175 coins">
+  </div>
+  <h2>Runs on watchOS 11 or later</h2>
+  <p>88 Blessings is a free 3×3 casino slot you play on Apple Watch itself, no iPhone needed. On a Wear OS watch, the game is Lucky Crown. Virtual coins only, no real-money gambling, 18+.</p>
+  <p class="stores">
+    <a class="btn" href="{{appstore}}" rel="noopener">&#63743; 88 Blessings for Apple Watch</a>
+    <a class="btn btn-ghost" href="{{googleplay}}" rel="noopener"><svg class="play-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3l13 9-13 9V3zm14.7 6.6L21 12l-2.3 2.4L16 12l2.7-2.4z"/></svg> Lucky Crown for Wear OS</a>
+  </p>
+</section>
+
+<div class="aw" id="aw-models">
+<h2>Apple Watch models in order</h2>
+<div class="aw-bar">
+  <div class="aw-chips" role="group" aria-label="Filter models">
+    <button type="button" data-show="all" aria-pressed="true">All (20)</button>
+    <button type="button" data-show="new" aria-pressed="false">Gets watchOS 27 (8)</button>
+    <button type="button" data-show="old" aria-pressed="false">Stops at an older watchOS (12)</button>
+    <button type="button" data-show="app" aria-pressed="false">Runs watchOS 11 apps (13)</button>
+  </div>
+  <div>
+    <label>Case size <select id="aw-size"><option value="">Any</option><option value="38">38mm</option><option value="40">40mm</option><option value="41">41mm</option><option value="42">42mm</option><option value="44">44mm</option><option value="45">45mm</option><option value="46">46mm</option><option value="49">49mm</option></select></label>
+    <label>Sort <select id="aw-sort"><option value="new">Newest first</option><option value="old">Oldest first</option></select></label>
+  </div>
+</div>
+<p class="aw-count" id="aw-count" aria-live="polite">Showing 20 of 20 models</p>
+<table class="aw-list">
+<thead><tr><th>Model</th><th>Year</th><th>Case sizes</th><th>Model numbers</th><th>Newest watchOS</th><th>Works with</th><th>88 Blessings</th></tr></thead>
+<tbody>
+<tr data-m='{"n":"Series 12","y":2026,"hi":"","lo":27,"os":27,"g":[{"c":"GPS","ph":"iPhone 11","s":{"42":[["A3581","North America, Europe, Asia Pacific"],["A3583","China mainland"]],"46":[["A3584","North America, Europe, Asia Pacific"],["A3585","China mainland"]]},"f":[["Aluminum","","none",["Space Gray","Black","Light Gold","Dark Bronze"],"Metal"]]},{"c":"GPS + Cellular","ph":"iPhone 11","s":{"42":[["A3582","North America, Europe, Asia Pacific"],["A3586","China mainland"]],"46":[["A3587","North America, Europe, Asia Pacific"],["A3588","China mainland"]]},"f":[["Aluminum","","match",["Space Gray","Black","Light Gold","Dark Bronze"],"Metal"],["Titanium","","match",["Natural","Radiant Gold"],"Metal"],["Ceramic","","match",["Pearl White","Night Blue"],"Ceramic"],["Titanium","Hermès","match",["Radiant Gold","Silver"],"Metal"]]}]}'><td data-label="Model"><a href="#series-12">Series 12</a></td><td data-label="Year">2026</td><td data-label="Case sizes">42, 46mm</td><td data-label="Model numbers" class="aw-nums"><span>GPS 42mm <a href="#A3581">A3581</a>, <a href="#A3583">A3583</a> · 46mm <a href="#A3584">A3584</a>, <a href="#A3585">A3585</a></span><span>Cellular 42mm <a href="#A3582">A3582</a>, <a href="#A3586">A3586</a> · 46mm <a href="#A3587">A3587</a>, <a href="#A3588">A3588</a></span></td><td data-label="Newest watchOS" class="good">27</td><td data-label="Works with">iPhone 11 or later<small>iOS 27 or later</small></td><td data-label="88 Blessings" class="good">Yes</td></tr>
+<tr data-m='{"n":"Ultra 4","y":2026,"hi":"","lo":27,"os":27,"g":[{"c":"GPS + Cellular","ph":"iPhone 11","s":{"49":[["A3579","North America, Europe, Asia Pacific"],["A3580","China mainland"]]},"f":[["Titanium","","orange",["Natural","Black"],"Ceramic"],["Titanium","Hermès","orange",["Natural"],"Ceramic"]]}]}'><td data-label="Model"><a href="#ultra-4">Ultra 4</a></td><td data-label="Year">2026</td><td data-label="Case sizes">49mm</td><td data-label="Model numbers" class="aw-nums"><span>Cellular 49mm <a href="#A3579">A3579</a>, <a href="#A3580">A3580</a></span></td><td data-label="Newest watchOS" class="good">27</td><td data-label="Works with">iPhone 11 or later<small>iOS 27 or later</small></td><td data-label="88 Blessings" class="good">Yes</td></tr>
+<tr data-m='{"n":"Series 11","y":2025,"hi":"","lo":26,"os":26,"g":[{"c":"GPS","ph":"iPhone 11","s":{"42":[["A3331","North America, Europe, Asia Pacific"],["A3450","China mainland"]],"46":[["A3333","North America, Europe, Asia Pacific"],["A3451","China mainland"]]},"f":[["Aluminum","","none",["Space Gray","Silver","Rose Gold","Jet Black"],"Metal"]]},{"c":"GPS + Cellular","ph":"iPhone 11","s":{"42":[["A3335","North America, Europe, Asia Pacific"],["A3452","China mainland"]],"46":[["A3337","North America, Europe, Asia Pacific"],["A3453","China mainland"]]},"f":[["Aluminum","","match",["Space Gray","Silver","Rose Gold","Jet Black"],"Metal"],["Titanium","","match",["Natural","Gold","Slate"],"Metal"],["Titanium","Hermès","match",["Silver"],"Metal"]]}]}'><td data-label="Model"><a href="#series-11">Series 11</a></td><td data-label="Year">2025</td><td data-label="Case sizes">42, 46mm</td><td data-label="Model numbers" class="aw-nums"><span>GPS 42mm <a href="#A3331">A3331</a>, <a href="#A3450">A3450</a> · 46mm <a href="#A3333">A3333</a>, <a href="#A3451">A3451</a></span><span>Cellular 42mm <a href="#A3335">A3335</a>, <a href="#A3452">A3452</a> · 46mm <a href="#A3337">A3337</a>, <a href="#A3453">A3453</a></span></td><td data-label="Newest watchOS" class="good">27</td><td data-label="Works with">iPhone 11 or later<small>iOS 26 or later</small></td><td data-label="88 Blessings" class="good">Yes</td></tr>
+<tr data-m='{"n":"SE 3","y":2025,"hi":"","lo":26,"os":26,"g":[{"c":"GPS","ph":"iPhone 11","s":{"40":[["A3324","North America, Europe, Asia Pacific"],["A3391","China mainland"]],"44":[["A3325","North America, Europe, Asia Pacific"],["A3392","China mainland"]]},"f":[["Aluminum","","none",["Midnight","Starlight"],"Metal"]]},{"c":"GPS + Cellular","ph":"iPhone 11","s":{"40":[["A3326","North America, Europe, Asia Pacific"],["A3327","China mainland"]],"44":[["A3328","North America, Europe, Asia Pacific"],["A3329","China mainland"]]},"f":[["Aluminum","","match",["Midnight","Starlight"],"Metal"]]}]}'><td data-label="Model"><a href="#se-3">SE 3</a></td><td data-label="Year">2025</td><td data-label="Case sizes">40, 44mm</td><td data-label="Model numbers" class="aw-nums"><span>GPS 40mm <a href="#A3324">A3324</a>, <a href="#A3391">A3391</a> · 44mm <a href="#A3325">A3325</a>, <a href="#A3392">A3392</a></span><span>Cellular 40mm <a href="#A3326">A3326</a>, <a href="#A3327">A3327</a> · 44mm <a href="#A3328">A3328</a>, <a href="#A3329">A3329</a></span></td><td data-label="Newest watchOS" class="good">27</td><td data-label="Works with">iPhone 11 or later<small>iOS 26 or later</small></td><td data-label="88 Blessings" class="good">Yes</td></tr>
+<tr data-m='{"n":"Ultra 3","y":2025,"hi":"","lo":26,"os":26,"g":[{"c":"GPS + Cellular","ph":"iPhone 11","s":{"49":[["A3281","North America, Europe, Asia Pacific"],["A3282","China mainland"]]},"f":[["Titanium","","orange",["Natural","Black"],"Ceramic"],["Titanium","Hermès","orange",["Natural"],"Ceramic"]]}]}'><td data-label="Model"><a href="#ultra-3">Ultra 3</a></td><td data-label="Year">2025</td><td data-label="Case sizes">49mm</td><td data-label="Model numbers" class="aw-nums"><span>Cellular 49mm <a href="#A3281">A3281</a>, <a href="#A3282">A3282</a></span></td><td data-label="Newest watchOS" class="good">27</td><td data-label="Works with">iPhone 11 or later<small>iOS 26 or later</small></td><td data-label="88 Blessings" class="good">Yes</td></tr>
+<tr data-m='{"n":"Series 10","y":2024,"hi":"","lo":11,"os":18,"g":[{"c":"GPS","ph":"iPhone XS","s":{"42":[["A2997","North America, Europe, Asia Pacific"],["A2998","China mainland, Indonesia"]],"46":[["A2999","North America, Europe, Asia Pacific"],["A3000","China mainland, Indonesia"]]},"f":[["Aluminum","","none",["Jet Black","Rose Gold","Silver"],"Metal"]]},{"c":"GPS + Cellular","ph":"iPhone XS","s":{"42":[["A3001","North America, Europe, Asia Pacific"],["A3002","China mainland"]],"46":[["A3003","North America, Europe, Asia Pacific"],["A3206","China mainland"]]},"f":[["Aluminum","","match",["Jet Black","Rose Gold","Silver"],"Metal"],["Titanium","","match",["Natural","Slate","Gold"],"Metal"],["Titanium","Hermès","match",["Silver"],"Metal"]]}]}'><td data-label="Model"><a href="#series-10">Series 10</a></td><td data-label="Year">2024</td><td data-label="Case sizes">42, 46mm</td><td data-label="Model numbers" class="aw-nums"><span>GPS 42mm <a href="#A2997">A2997</a>, <a href="#A2998">A2998</a> · 46mm <a href="#A2999">A2999</a>, <a href="#A3000">A3000</a></span><span>Cellular 42mm <a href="#A3001">A3001</a>, <a href="#A3002">A3002</a> · 46mm <a href="#A3003">A3003</a>, <a href="#A3206">A3206</a></span></td><td data-label="Newest watchOS" class="good">27</td><td data-label="Works with">iPhone XS or later<small>iOS 18 or later</small></td><td data-label="88 Blessings" class="good">Yes</td></tr>
+<tr data-m='{"n":"Ultra 2","y":2023,"hi":"","lo":10,"os":17,"g":[{"c":"GPS + Cellular","ph":"iPhone XS","s":{"49":[["A2986","North America, Europe, Asia Pacific"],["A2987","China mainland"]]},"f":[["Titanium","","orange",["Natural","Black"],"Ceramic"],["Titanium","Hermès","orange",["Natural"],"Ceramic"]]}]}'><td data-label="Model"><a href="#ultra-2">Ultra 2</a></td><td data-label="Year">2023</td><td data-label="Case sizes">49mm</td><td data-label="Model numbers" class="aw-nums"><span>Cellular 49mm <a href="#A2986">A2986</a>, <a href="#A2987">A2987</a></span></td><td data-label="Newest watchOS" class="good">27</td><td data-label="Works with">iPhone XS or later<small>iOS 17 or later</small></td><td data-label="88 Blessings" class="good">Yes</td></tr>
+<tr data-m='{"n":"Series 9","y":2023,"hi":"","lo":10,"os":17,"g":[{"c":"GPS","ph":"iPhone XS","s":{"41":[["A2978"]],"45":[["A2980"]]},"f":[["Aluminum","","none",["Midnight","Starlight","Silver","Pink","Red"],"Ceramic"]]},{"c":"GPS + Cellular","ph":"iPhone XS","s":{"41":[["A2982","North America, Europe, Asia Pacific"],["A2983","China mainland"]],"45":[["A2984","North America, Europe, Asia Pacific"],["A2985","China mainland"]]},"f":[["Aluminum","","red",["Midnight","Starlight","Silver","Pink","Red"],"Ceramic"],["Stainless steel","","red",["Silver","Graphite","Gold"],"Ceramic"],["Stainless steel","Hermès","red",["Silver","Space Black"],"Ceramic"]]}]}'><td data-label="Model"><a href="#series-9">Series 9</a></td><td data-label="Year">2023</td><td data-label="Case sizes">41, 45mm</td><td data-label="Model numbers" class="aw-nums"><span>GPS 41mm <a href="#A2978">A2978</a> · 45mm <a href="#A2980">A2980</a></span><span>Cellular 41mm <a href="#A2982">A2982</a>, <a href="#A2983">A2983</a> · 45mm <a href="#A2984">A2984</a>, <a href="#A2985">A2985</a></span></td><td data-label="Newest watchOS" class="good">27</td><td data-label="Works with">iPhone XS or later<small>iOS 17 or later</small></td><td data-label="88 Blessings" class="good">Yes</td></tr>
+<tr data-m='{"n":"Ultra","y":2022,"hi":"26.6.1","lo":9,"os":16,"g":[{"c":"GPS + Cellular","ph":"iPhone 8","s":{"49":[["A2622","North America"],["A2684","Europe, Asia Pacific"],["A2859","China mainland"]]},"f":[["Titanium","","orange",["Natural"],"Ceramic"]]}]}'><td data-label="Model"><a href="#ultra">Ultra</a></td><td data-label="Year">2022</td><td data-label="Case sizes">49mm</td><td data-label="Model numbers" class="aw-nums"><span>Cellular 49mm <a href="#A2622">A2622</a>, <a href="#A2684">A2684</a>, <a href="#A2859">A2859</a></span></td><td data-label="Newest watchOS" class="bad">26.6.1</td><td data-label="Works with">iPhone 8 or later<small>iOS 16 or later</small></td><td data-label="88 Blessings" class="good">Yes</td></tr>
+<tr data-m='{"n":"Series 8","y":2022,"hi":"26.6.1","lo":9,"os":16,"g":[{"c":"GPS","ph":"iPhone 8","s":{"41":[["A2770"]],"45":[["A2771"]]},"f":[["Aluminum","","none",["Midnight","Starlight","Silver","Red"],"Ceramic"]]},{"c":"GPS + Cellular","ph":"iPhone 8","s":{"41":[["A2772","North America"],["A2773","Europe, Asia Pacific"],["A2857","China mainland"]],"45":[["A2774","North America"],["A2775","Europe, Asia Pacific"],["A2858","China mainland"]]},"f":[["Aluminum","","red",["Midnight","Starlight","Silver","Red"],"Ceramic"],["Stainless steel","","red",["Silver","Graphite","Gold"],"Ceramic"],["Stainless steel","Hermès","red",["Silver","Space Black"],"Ceramic"]]}]}'><td data-label="Model"><a href="#series-8">Series 8</a></td><td data-label="Year">2022</td><td data-label="Case sizes">41, 45mm</td><td data-label="Model numbers" class="aw-nums"><span>GPS 41mm <a href="#A2770">A2770</a> · 45mm <a href="#A2771">A2771</a></span><span>Cellular 41mm <a href="#A2772">A2772</a>, <a href="#A2773">A2773</a>, <a href="#A2857">A2857</a> · 45mm <a href="#A2774">A2774</a>, <a href="#A2775">A2775</a>, <a href="#A2858">A2858</a></span></td><td data-label="Newest watchOS" class="bad">26.6.1</td><td data-label="Works with">iPhone 8 or later<small>iOS 16 or later</small></td><td data-label="88 Blessings" class="good">Yes</td></tr>
+<tr data-m='{"n":"SE 2","y":2022,"hi":"26.6.1","lo":9,"os":16,"g":[{"c":"GPS","ph":"iPhone 8","s":{"40":[["A2722"]],"44":[["A2723"]]},"f":[["Aluminum","","none",["Midnight","Starlight","Silver"],"Composite"]]},{"c":"GPS + Cellular","ph":"iPhone 8","s":{"40":[["A2726","North America"],["A2725","Europe, Asia Pacific"],["A2855","China mainland"]],"44":[["A2727","North America"],["A2724","Europe, Asia Pacific"],["A2856","China mainland"]]},"f":[["Aluminum","","red",["Midnight","Starlight","Silver"],"Composite"]]}]}'><td data-label="Model"><a href="#se-2">SE 2</a></td><td data-label="Year">2022</td><td data-label="Case sizes">40, 44mm</td><td data-label="Model numbers" class="aw-nums"><span>GPS 40mm <a href="#A2722">A2722</a> · 44mm <a href="#A2723">A2723</a></span><span>Cellular 40mm <a href="#A2726">A2726</a>, <a href="#A2725">A2725</a>, <a href="#A2855">A2855</a> · 44mm <a href="#A2727">A2727</a>, <a href="#A2724">A2724</a>, <a href="#A2856">A2856</a></span></td><td data-label="Newest watchOS" class="bad">26.6.1</td><td data-label="Works with">iPhone 8 or later<small>iOS 16 or later</small></td><td data-label="88 Blessings" class="good">Yes</td></tr>
+<tr data-m='{"n":"Series 7","y":2021,"hi":"26.6.1","lo":8,"os":15,"g":[{"c":"GPS","ph":"iPhone 6s","s":{"41":[["A2473"]],"45":[["A2474"]]},"f":[["Aluminum","","none",["Midnight","Starlight","Green","Blue","Red"],"Ceramic"]]},{"c":"GPS + Cellular","ph":"iPhone 6s","s":{"41":[["A2475","North America"],["A2476","Europe, Asia Pacific and China mainland"]],"45":[["A2477","North America"],["A2478","Europe, Asia Pacific and China mainland"]]},"f":[["Aluminum","","red",["Midnight","Starlight","Green","Blue","Red"],"Ceramic"],["Stainless steel","","red",["Silver","Graphite","Gold"],"Ceramic"],["Stainless steel","Hermès","red",["Silver","Space Black"],"Ceramic"],["Titanium","","red",["Natural","Space Black"],"Ceramic"]]}]}'><td data-label="Model"><a href="#series-7">Series 7</a></td><td data-label="Year">2021</td><td data-label="Case sizes">41, 45mm</td><td data-label="Model numbers" class="aw-nums"><span>GPS 41mm <a href="#A2473">A2473</a> · 45mm <a href="#A2474">A2474</a></span><span>Cellular 41mm <a href="#A2475">A2475</a>, <a href="#A2476">A2476</a> · 45mm <a href="#A2477">A2477</a>, <a href="#A2478">A2478</a></span></td><td data-label="Newest watchOS" class="bad">26.6.1</td><td data-label="Works with">iPhone 6s or later<small>iOS 15 or later</small></td><td data-label="88 Blessings" class="good">Yes</td></tr>
+<tr data-m='{"n":"Series 6","y":2020,"hi":"26.6.1","lo":7,"os":14,"g":[{"c":"GPS","ph":"iPhone 6s","s":{"40":[["A2291"]],"44":[["A2292"]]},"f":[["Aluminum","","none",["Space Gray","Gold","Silver","Red","Blue"],"Ceramic"]]},{"c":"GPS + Cellular","ph":"iPhone 6s","s":{"40":[["A2293","North America"],["A2375","Europe, Asia Pacific and China mainland"]],"44":[["A2294","North America"],["A2376","Europe, Asia Pacific and China mainland"]]},"f":[["Aluminum","","red",["Space Gray","Gold","Silver","Red","Blue"],"Ceramic"],["Stainless steel","","red",["Silver","Graphite","Gold"],"Ceramic"],["Stainless steel","Hermès","red",["Silver","Space Black"],"Ceramic"],["Titanium","","red",["Natural","Space Black"],"Ceramic"]]}]}'><td data-label="Model"><a href="#series-6">Series 6</a></td><td data-label="Year">2020</td><td data-label="Case sizes">40, 44mm</td><td data-label="Model numbers" class="aw-nums"><span>GPS 40mm <a href="#A2291">A2291</a> · 44mm <a href="#A2292">A2292</a></span><span>Cellular 40mm <a href="#A2293">A2293</a>, <a href="#A2375">A2375</a> · 44mm <a href="#A2294">A2294</a>, <a href="#A2376">A2376</a></span></td><td data-label="Newest watchOS" class="bad">26.6.1</td><td data-label="Works with">iPhone 6s or later<small>iOS 14 or later</small></td><td data-label="88 Blessings" class="good">Yes</td></tr>
+<tr data-m='{"n":"SE (1st generation)","y":2020,"hi":"10.6.1","lo":7,"os":14,"g":[{"c":"GPS","ph":"iPhone 6s","s":{"40":[["A2351"]],"44":[["A2352"]]},"f":[["Aluminum","","none",["Space Gray","Gold","Silver"],"Ceramic"]]},{"c":"GPS + Cellular","ph":"iPhone 6s","s":{"40":[["A2353","North America"],["A2355","Europe, Asia Pacific and China mainland"]],"44":[["A2354","North America"],["A2356","Europe, Asia Pacific and China mainland"]]},"f":[["Aluminum","","red",["Space Gray","Gold","Silver"],"Ceramic"]]}]}'><td data-label="Model"><a href="#se-1st-generation">SE (1st generation)</a></td><td data-label="Year">2020</td><td data-label="Case sizes">40, 44mm</td><td data-label="Model numbers" class="aw-nums"><span>GPS 40mm <a href="#A2351">A2351</a> · 44mm <a href="#A2352">A2352</a></span><span>Cellular 40mm <a href="#A2353">A2353</a>, <a href="#A2355">A2355</a> · 44mm <a href="#A2354">A2354</a>, <a href="#A2356">A2356</a></span></td><td data-label="Newest watchOS" class="bad">10.6.1</td><td data-label="Works with">iPhone 6s or later<small>iOS 14 or later</small></td><td data-label="88 Blessings" class="bad">No</td></tr>
+<tr data-m='{"n":"Series 5","y":2019,"hi":"10.6.1","lo":6,"os":13,"g":[{"c":"GPS","ph":"iPhone 6s","s":{"40":[["A2092"]],"44":[["A2093"]]},"f":[["Aluminum","","none",["Space Gray","Gold","Silver"],"Ceramic"]]},{"c":"GPS + Cellular","ph":"iPhone 6s","s":{"40":[["A2094","North America"],["A2156","Europe, Asia Pacific and China mainland"]],"44":[["A2095","North America"],["A2157","Europe, Asia Pacific and China mainland"]]},"f":[["Aluminum","","red",["Space Gray","Gold","Silver"],"Ceramic"],["Stainless steel","","red",["Silver","Space Black","Gold"],"Ceramic"],["Stainless steel","Hermès","red",["Silver","Space Black"],"Ceramic"],["Titanium","","red",["Space Black","Natural"],"Ceramic"],["Ceramic","","red",["White"],"Ceramic"]]}]}'><td data-label="Model"><a href="#series-5">Series 5</a></td><td data-label="Year">2019</td><td data-label="Case sizes">40, 44mm</td><td data-label="Model numbers" class="aw-nums"><span>GPS 40mm <a href="#A2092">A2092</a> · 44mm <a href="#A2093">A2093</a></span><span>Cellular 40mm <a href="#A2094">A2094</a>, <a href="#A2156">A2156</a> · 44mm <a href="#A2095">A2095</a>, <a href="#A2157">A2157</a></span></td><td data-label="Newest watchOS" class="bad">10.6.1</td><td data-label="Works with">iPhone 6s or later<small>iOS 13 or later</small></td><td data-label="88 Blessings" class="bad">No</td></tr>
+<tr data-m='{"n":"Series 4","y":2018,"hi":"10.6.1","lo":5,"os":12,"g":[{"c":"GPS","ph":"iPhone 5s","s":{"40":[["A1977"]],"44":[["A1978"]]},"f":[["Aluminum","","none",["Space Gray","Gold","Silver"],"Ceramic"]]},{"c":"GPS + Cellular","ph":"iPhone 6","s":{"40":[["A1975","North America"],["A2007","Europe, Asia Pacific and China mainland"]],"44":[["A1976","North America"],["A2008","Europe, Asia Pacific and China mainland"]]},"f":[["Aluminum","","red",["Space Gray","Gold","Silver"],"Ceramic"],["Stainless steel","","red",["Silver","Space Black","Gold"],"Ceramic"],["Stainless steel","Hermès","red",["Silver"],"Ceramic"]]}]}'><td data-label="Model"><a href="#series-4">Series 4</a></td><td data-label="Year">2018</td><td data-label="Case sizes">40, 44mm</td><td data-label="Model numbers" class="aw-nums"><span>GPS 40mm <a href="#A1977">A1977</a> · 44mm <a href="#A1978">A1978</a></span><span>Cellular 40mm <a href="#A1975">A1975</a>, <a href="#A2007">A2007</a> · 44mm <a href="#A1976">A1976</a>, <a href="#A2008">A2008</a></span></td><td data-label="Newest watchOS" class="bad">10.6.1</td><td data-label="Works with">iPhone 5s or later<small>Cellular: iPhone 6 or later</small><small>iOS 12 or later</small></td><td data-label="88 Blessings" class="bad">No</td></tr>
+<tr data-m='{"n":"Series 3","y":2017,"hi":"8.8.1","lo":4,"os":11,"g":[{"c":"GPS","ph":"iPhone 6s","s":{"38":[["A1858"]],"42":[["A1859"]]},"f":[["Aluminum","","none",["Space Gray","Gold","Silver"],"Composite"]]},{"c":"GPS + Cellular","ph":"iPhone 6s","s":{"38":[["A1860","Americas"],["A1889","Europe and Asia Pacific"],["A1890","China mainland"]],"42":[["A1861","Americas"],["A1891","Europe and Asia Pacific"],["A1892","China mainland"]]},"f":[["Aluminum","","red",["Space Gray","Gold","Silver"],"Ceramic"],["Stainless steel","","red",["Space Black","Silver"],"Ceramic"],["Stainless steel","Hermès","red",["Silver"],"Ceramic"],["Ceramic","","red",["White","Gray"],"Ceramic"]]}]}'><td data-label="Model"><a href="#series-3">Series 3</a></td><td data-label="Year">2017</td><td data-label="Case sizes">38, 42mm</td><td data-label="Model numbers" class="aw-nums"><span>GPS 38mm <a href="#A1858">A1858</a> · 42mm <a href="#A1859">A1859</a></span><span>Cellular 38mm <a href="#A1860">A1860</a>, <a href="#A1889">A1889</a>, <a href="#A1890">A1890</a> · 42mm <a href="#A1861">A1861</a>, <a href="#A1891">A1891</a>, <a href="#A1892">A1892</a></span></td><td data-label="Newest watchOS" class="bad">8.8.1</td><td data-label="Works with">iPhone 6s or later<small>iOS 11 or later</small></td><td data-label="88 Blessings" class="bad">No</td></tr>
+<tr data-m='{"n":"Series 2","y":2016,"hi":"6.3","lo":3,"os":10,"g":[{"c":"GPS","ph":"iPhone 5","s":{"38":[["A1757"]],"42":[["A1758"]]},"f":[["Aluminum","","none",["Space Gray","Gold","Rose Gold","Silver"],"Ceramic"],["Stainless steel","","none",["Space Black","Silver"],"Ceramic"],["Stainless steel","Hermès","none",["Silver"],"Ceramic"]]},{"c":"GPS","ph":"iPhone 5","s":{"38":[["A1816"]],"42":[["A1817"]]},"f":[["Ceramic","","none",["White"],"Ceramic"]]}]}'><td data-label="Model"><a href="#series-2">Series 2</a></td><td data-label="Year">2016</td><td data-label="Case sizes">38, 42mm</td><td data-label="Model numbers" class="aw-nums"><span>GPS 38mm <a href="#A1757">A1757</a> · 42mm <a href="#A1758">A1758</a></span><span>GPS ceramic 38mm <a href="#A1816">A1816</a> · 42mm <a href="#A1817">A1817</a></span></td><td data-label="Newest watchOS" class="bad">6.3</td><td data-label="Works with">iPhone 5 or later<small>iOS 10 or later</small></td><td data-label="88 Blessings" class="bad">No</td></tr>
+<tr data-m='{"n":"Series 1","y":2016,"hi":"6.3","lo":3,"os":10,"g":[{"c":"","ph":"iPhone 5","s":{"38":[["A1802"]],"42":[["A1803"]]},"f":[["Aluminum","","none",["Space Gray","Gold","Rose Gold","Silver"],"Composite"]]}]}'><td data-label="Model"><a href="#series-1">Series 1</a></td><td data-label="Year">2016</td><td data-label="Case sizes">38, 42mm</td><td data-label="Model numbers" class="aw-nums"><span>38mm <a href="#A1802">A1802</a> · 42mm <a href="#A1803">A1803</a></span></td><td data-label="Newest watchOS" class="bad">6.3</td><td data-label="Works with">iPhone 5 or later<small>iOS 10 or later</small></td><td data-label="88 Blessings" class="bad">No</td></tr>
+<tr data-m='{"n":"(1st generation)","y":2015,"hi":"4.3.2","lo":1,"os":"8.2","g":[{"c":"","ph":"iPhone 5","s":{"38":[["A1553"]],"42":[["A1554"]]},"f":[["Aluminum","","none",["Space Gray","Gold","Rose Gold","Silver"],"Composite"],["Stainless steel","","none",["Space Black","Silver"],"Ceramic"],["Stainless steel","Hermès","none",["Silver"],"Ceramic"],["18-karat gold","","red",["Yellow Gold"],"Ceramic"],["18-karat gold","","cap",["Yellow Gold","Rose Gold"],"Ceramic"]]}]}'><td data-label="Model"><a href="#1st-generation">Apple Watch (1st generation)</a></td><td data-label="Year">2015</td><td data-label="Case sizes">38, 42mm</td><td data-label="Model numbers" class="aw-nums"><span>38mm <a href="#A1553">A1553</a> · 42mm <a href="#A1554">A1554</a></span></td><td data-label="Newest watchOS" class="bad">4.3.2</td><td data-label="Works with">iPhone 5 or later<small>iOS 8.2 or later</small></td><td data-label="88 Blessings" class="bad">No</td></tr>
+</tbody>
+</table>
+<p class="aw-src">Data from Apple: <a href="https://support.apple.com/en-us/108056" rel="noopener">model numbers</a> (September 17, 2026), <a href="https://support.apple.com/en-us/118490" rel="noopener">iPhone and watchOS compatibility</a> (December 9, 2026), <a href="https://support.apple.com/en-us/108926" rel="noopener">watchOS 27 requirements</a> and <a href="https://support.apple.com/en-us/108908" rel="noopener">band sizes</a>. The latest watchOS is <a href="https://support.apple.com/en-us/100100" rel="noopener">27.3.1</a>, checked December 26, 2026.</p>
+</div>
+
+<h2>Apple Watch model questions</h2>
+<section class="faq">
+  <details><summary>Which Apple Watch will no longer update?</summary><p>Twelve models do not get watchOS 27. Series 6, Series 7, Series 8, SE 2 and the first Ultra stop at watchOS 26.6.1. Series 4, Series 5 and the first SE stop at 10.6.1, Series 3 at 8.8.1, Series 1 and Series 2 at 6.3, and the 1st generation at 4.3.2.</p></details>
+  <details><summary>What if I have only a serial number?</summary><p>This lookup reads the model number, which is on the same About screen in the Watch app on your iPhone. The serial number itself is on the watch under Settings, General, About. It is also inside the band slot on Series 1 and later, and engraved on the back of the 1st generation. Apple shows each place in its <a href="https://support.apple.com/en-us/108040" rel="noopener">serial number guide</a>.</p></details>
+  <details><summary>Is a 42mm Apple Watch old or new?</summary><p>It can be either. Apple used 42mm for the larger case from the 1st generation to Series 3 (2015 to 2017), and again for the smaller case from Series 10 on (2024 to 2026). An aluminum or titanium back means Series 10, 11 or 12. The older ones have a ceramic or composite back.</p></details>
+  <details><summary>Do old bands fit a new Apple Watch?</summary><p>Usually, if the size group matches. For Series 3 and later, Apple groups 38, 40, 41 and 42mm bands together, and 44, 45, 46 and 49mm bands together. Solo Loop and Braided Solo Loop need Series 4 or later, any SE or any Ultra. Apple's page does not separate the 42mm case of 2015 to 2017 from today's 42mm, so check the band's listing for your exact model before you buy.</p></details>
+</section>
+
+<p>Related: <a href="../how-to-get-games-on-apple-watch/">How to get games on Apple Watch</a> · <a href="../free-games-for-apple-watch/">Free games for Apple Watch</a> · <a href="../apple-watch-games-without-iphone/">Apple Watch games without an iPhone</a></p>
+<p style="text-align:center"><a class="btn btn-ghost" href="../">See all guides</a></p>
+
+<script>
+(function () {
+  // Each table row carries its model in data-m:
+  // n name, y year, hi newest watchOS ("" = still updated), lo first watchOS, os minimum iOS,
+  // g groups: c connectivity, ph minimum iPhone, s {size: [[number, region]]}, f finishes [material, edition, ring, colors, back]
+  /* core */
+  var SMALL = [38, 40, 41, 42];
+  var LIST_DATE = "September 17, 2026";
+  var APP_NEEDS = 11; // watchOS that 88 Blessings requires
+  var RINGS = {
+    none: ["No color mark", ""], red: ["Red", "#e2483d"], orange: ["Orange", "#ff8a2b"],
+    match: ["Same color as the case", "#d9d3c3"], cap: ["Blue, black or white", "#5b8def"]
+  };
+  var COLORS = {
+    "Silver": "#dcdde0", "Space Gray": "#6b6c70", "Space Black": "#2b2b2d", "Black": "#1d1d1f", "Jet Black": "#0b0b0d", "Midnight": "#1f2733",
+    "Graphite": "#54524f", "Slate": "#5f6064", "Starlight": "#efe6d5", "Natural": "#b9b0a2", "Gold": "#e3c08f", "Light Gold": "#ead9b8", "Rose Gold": "#e6b8a8",
+    "Radiant Gold": "#d8ad62", "Dark Bronze": "#5e4a3a", "Yellow Gold": "#e6bf5a", "Pink": "#f2c9cf", "Red": "#b3202c", "Blue": "#2c5878",
+    "Night Blue": "#1f2f55", "Green": "#3f4a3a", "White": "#f6f5f1", "Pearl White": "#f3efe6", "Gray": "#77787b"
+  };
+
+  function major(m) { return m.hi ? parseInt(m.hi, 10) : 27; }
+  function canRun(m, need) { return major(m) >= need; }
+  function sizesOf(m) { return Object.keys(m.g[0].s).map(Number); }
+  function slug(m) { return m.n.toLowerCase().replace(/[()]/g, "").replace(/ /g, "-"); }
+  function full(m) { return "Apple Watch " + m.n; }
+  function uniq(a) { return a.filter(function (x, i) { return a.indexOf(x) === i; }); }
+  function esc(s) { return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/"/g, "&quot;"); }
+
+  function lookup(models, num) {
+    var hit = null;
+    models.forEach(function (m) {
+      m.g.forEach(function (g) {
+        Object.keys(g.s).forEach(function (size) {
+          g.s[size].forEach(function (n) { if (n[0] === num) hit = { m: m, g: [g], size: Number(size), num: num, region: n[1] }; });
+        });
+      });
+    });
+    return hit;
+  }
+
+  function numbers(models) {
+    var all = [];
+    models.forEach(function (m) { m.g.forEach(function (g) { Object.keys(g.s).forEach(function (z) { g.s[z].forEach(function (n) { all.push(n[0]); }); }); }); });
+    return all;
+  }
+
+  function near(models, num) {
+    return numbers(models).filter(function (n) {
+      var d = [], i;
+      for (i = 1; i < 5; i++) if (n[i] !== num[i]) d.push(i);
+      return d.length === 1 || (d.length === 2 && d[1] === d[0] + 1 && n[d[0]] === num[d[1]] && n[d[1]] === num[d[0]]);
+    });
+  }
+
+  function byName(models, name) { return models.filter(function (m) { return m.n === name; })[0]; }
+
+  // Turns whatever was typed or pasted into {hit}, {pick: [models]}, {start}, {unknown}, {part}, {serial}, {noModel}, {other} or {empty}
+  function parse(models, raw) {
+    var t = raw.toUpperCase().replace(/\u0410/g, "A").replace(/[\u2010-\u2015]/g, "-").replace(/\s+/g, " ").trim();
+    var m, name, size, found, unknown = null, re = /(?:^|[^A-Z0-9])A[ .-]*([0-9OIL](?:[ .-]?[0-9OIL]){3})(?![A-Z0-9])/g;
+    if (!t) return { empty: true };
+    while ((m = re.exec(t))) {
+      var digits = m[1].replace(/[ .-]/g, "");
+      if (!/\d.*\d/.test(digits)) continue;
+      digits = digits.replace(/O/g, "0").replace(/[IL]/g, "1");
+      found = lookup(models, "A" + digits);
+      if (found) return { hit: found };
+      unknown = unknown || "A" + digits;
+    }
+    if (unknown) return { unknown: unknown };
+    m = t.match(/^A?[ .-]*(\d[\d .-]*)$/);
+    if (m) {
+      var d = m[1].replace(/[ .-]/g, "");
+      if (d.length === 4) { found = lookup(models, "A" + d); return found ? { hit: found } : { unknown: "A" + d }; }
+      if (d.length < 4) return { start: d, series: t[0] === "A" ? null : byName(models, "Series " + Number(d)) };
+      return d.length > 13 ? { serial: true } : { unknown: "A" + d };
+    }
+    if (/\b[MNFP3][A-Z0-9]{3,6}\/[A-Z]\b/.test(t) || /^M(?=[A-Z0-9]*\d)[A-Z0-9]{4,6}$/.test(t)) return { part: true };
+    if (/GALAXY|PIXEL|FITBIT|GARMIN/.test(t)) return { other: true };
+    if (/\bU[LTRA]{3,5} ?\d?\b/.test(t)) {
+      m = t.match(/\bU[LTRA]{3,5}[ -]?(\d)?/);
+      if (!m[1] && !/1ST|FIRST|ORIGINAL/.test(t)) return { pick: models.filter(function (x) { return /^Ultra/.test(x.n); }) };
+      name = "Ultra" + (m[1] && m[1] !== "1" ? " " + m[1] : "");
+    } else if (/\bSE\b|\bSE ?\d\b/.test(t)) {
+      m = t.match(/\bSE[ (-]*([1-9])(?!\d)/) || t.match(/\b(\d)(?:ST|ND|RD|TH)\b/);
+      if (!m) {
+        m = /2020|FIRST/.test(t) ? [0, "1"] : /2022|SECOND/.test(t) ? [0, "2"] : /2025|THIRD/.test(t) ? [0, "3"] : null;
+        if (!m) return { pick: models.filter(function (x) { return /^SE/.test(x.n); }) };
+      }
+      name = m[1] === "1" ? "SE (1st generation)" : "SE " + m[1];
+    } else if ((m = t.match(/\bS[ERIS]{3,6}[ .-]*(\d{1,2})(?!\d)/) || t.match(/\bS ?(\d{1,2})\b/) || t.match(/WATCH (\d{1,2})(?![\dM])/))) {
+      name = m[1] === "0" ? "(1st generation)" : "Series " + Number(m[1]);
+    } else if (/1ST|FIRST|ORIGINAL/.test(t)) {
+      name = "(1st generation)";
+    }
+    if (name) {
+      found = byName(models, name);
+      if (!found) return { noModel: name };
+      size = t.match(/\b(\d\d) ?-?MM\b/);
+      size = size && sizesOf(found).indexOf(Number(size[1])) >= 0 ? Number(size[1]) : null;
+      return { hit: { m: found, g: found.g, size: size } };
+    }
+    m = t.match(/\d{4}/g) || [];
+    for (var i = 0; i < m.length; i++) if ((found = lookup(models, "A" + m[i]))) return { hit: found };
+    if (/^(?=.*\d)(?=.*[A-Z])[A-Z0-9]{8,14}$/.test(t)) return { serial: true };
+    return { unread: true };
+  }
+
+  function hash(hit) { return hit.num || slug(hit.m) + (hit.size ? "-" + hit.size + "mm" : ""); }
+  function fromHash(models, h) {
+    var hit = lookup(models, h.toUpperCase());
+    if (hit) return hit;
+    models.forEach(function (m) {
+      [null].concat(sizesOf(m)).forEach(function (z) { if (hash({ m: m, size: z }) === h) hit = { m: m, g: m.g, size: z }; });
+    });
+    return hit;
+  }
+
+  function bands(m, size) {
+    var older = m.y <= 2016 || (m.y === 2017 && size === 42);
+    if (older && size === 42) return "Check the band's listing for your exact model before you buy. Apple's size chart does not separate this older 42mm case from today's 42mm.";
+    if (older) return "Made for 38mm cases. Check the band's listing for your exact model before you buy: Apple's size groups start at Series 3.";
+    var small = SMALL.indexOf(size) >= 0;
+    var text = "Made for " + (small ? "38, 40, 41 or 42mm" : "44, 45, 46 or 49mm") + " cases.";
+    if (small) text += " For a 42mm band from 2015 to 2017, check its listing first.";
+    return text + (m.y === 2017 ? " Solo Loop and Braided Solo Loop do not fit." : " Solo Loop and Braided Solo Loop: sizes " + (small ? "0 to 9" : "0 to 12") + ".");
+  }
+
+  function details(hit) {
+    var m = hit.m, sizes = hit.size ? [hit.size] : sizesOf(m), many = sizes.length > 1;
+    var phones = uniq(hit.g.map(function (g) { return g.ph; }));
+    var net = uniq(hit.g.map(function (g) { return g.c; }));
+    var out = { sizes: sizes, net: net.join(" or "), rows: [] };
+    out.watchos = m.hi ? "watchOS " + m.hi + ". It does not get watchOS 27." : "watchOS 27. The latest release is 27.3.1.";
+    out.iphone = (phones.length > 1 ? hit.g.map(function (g) { return g.c + ": " + g.ph + " or later"; }).join("; ") : phones[0] + " or later") + ", with iOS " + m.os + " or later";
+    out.iphoneNote = [
+      m.lo < 11 && canRun(m, 11) ? "watchOS 11 needs iPhone XS or later with iOS 18 or later." : "",
+      m.lo < 27 && !m.hi ? "watchOS 27 needs iPhone 11 or later, or iPhone SE (2nd generation) or later, with iOS 27." : ""
+    ].filter(Boolean).join(" ");
+    var groups = uniq(sizes.map(function (z) { return bands(m, z); }));
+    out.bands = groups.length > 1 ? sizes.map(function (z) { return z + "mm: " + bands(m, z); }) : groups;
+    out.cases = [];
+    hit.g.forEach(function (g) {
+      g.f.forEach(function (f) {
+        var line = f[0] + (f[1] ? " (" + f[1] + ")" : "") + ": " + f[3].join(", ") + "; " + f[4].toLowerCase() + " back";
+        if (out.cases.indexOf(line) < 0) out.cases.push(line);
+      });
+    });
+    out.numbers = [];
+    if (!hit.num) hit.g.forEach(function (g) {
+      sizes.forEach(function (z) {
+        out.numbers.push((many ? z + "mm " : "") + (net.length > 1 ? g.c + ": " : many ? ": " : "").replace(/^: /, many ? "" : ": ") + g.s[z].map(function (n) { return n[0]; }).join(", "));
+      });
+    });
+    out.crown = uniq(hit.g.map(function (g) {
+      var ring = g.f[0][2];
+      var text = ring === "none" ? "no color mark" : ring === "match" ? "ring in the case color" : ring + (m.y === 2017 ? " cap" : " ring");
+      return net.length > 1 ? g.c + ": " + text : text.charAt(0).toUpperCase() + text.slice(1);
+    })).join("; ");
+    return out;
+  }
+
+  function plain(hit, url) {
+    var m = hit.m, d = details(hit);
+    return [
+      full(m) + ", " + d.sizes.join(" or ") + "mm" + (d.net ? ", " + d.net : "") + (hit.num ? ", model " + hit.num : ""),
+      "Released: " + m.y,
+      "Newest watchOS: " + d.watchos,
+      "Works with: " + d.iphone + (d.iphoneNote ? ". " + d.iphoneNote : ""),
+      "Bands: " + d.bands.join(" "),
+      url
+    ].join("\n");
+  }
+
+  function picture(size, ring, color) {
+    var h = size * 1.42, w = h * 0.84, x = (62 - w) / 2, y = (106 - h) / 2, fill = COLORS[color] || "#8d909c", r = RINGS[ring][1];
+    if (ring === "match") r = fill;
+    return '<svg viewBox="0 0 74 106" aria-hidden="true"><path d="M' + (x + w * 0.16) + " " + (y + 6) + "L" + (x + w * 0.22) + " 1H" + (x + w * 0.78) + "L" + (x + w * 0.84) + " " + (y + 6) + "M" + (x + w * 0.16) + " " + (y + h - 6) + "L" + (x + w * 0.22) + " 105H" + (x + w * 0.78) + "L" + (x + w * 0.84) + " " + (y + h - 6) + '" fill="#2a2f4a"/>' +
+      '<rect x="' + (x + w - 1) + '" y="' + (y + h * 0.26) + '" width="6" height="13" rx="2" fill="' + fill + '" stroke="#f5ecd7" stroke-opacity=".5"/>' +
+      (r ? '<rect x="' + (x + w + 3.5) + '" y="' + (y + h * 0.26 + 1) + '" width="3.5" height="11" rx="1.5" fill="' + r + '" stroke="#f5ecd7" stroke-opacity=".5" stroke-width=".7"/>' : "") +
+      '<rect x="' + x + '" y="' + y + '" width="' + w + '" height="' + h + '" rx="' + w * 0.27 + '" fill="' + fill + '" stroke="#f5ecd7" stroke-opacity=".5"/>' +
+      '<rect x="' + (x + 4) + '" y="' + (y + 4) + '" width="' + (w - 8) + '" height="' + (h - 8) + '" rx="' + w * 0.2 + '" fill="#05060c"/>' +
+      '<text x="31" y="57" text-anchor="middle">' + size + "mm</text></svg>";
+  }
+
+  function check(m, need) {
+    var yes = canRun(m, need), top = m.hi ? (yes ? "goes up to" : "stops at") + " watchOS " + m.hi : "gets watchOS 27";
+    var game = canRun(m, APP_NEEDS);
+    return "<p><b class=\"" + (yes ? "good\">Yes" : "bad\">No") + ".</b> " + esc(m.n === "(1st generation)" ? "The 1st generation" : m.n) + " " + top + ".</p>" +
+      "<p>88 Blessings, our free slot game, needs watchOS " + APP_NEEDS + ": <b class=\"" + (game ? "good\">Yes" : "bad\">No") + "</b>" +
+      (game ? '. <a href="{{appstore}}" rel="noopener">Get it on the App Store</a>' : "") + "</p>";
+  }
+
+  function card(hit, need, color) {
+    var m = hit.m, d = details(hit), ring = hit.g[0].f[0][2], opts = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 26, 27];
+    var row = function (t, v, note) { return v ? "<div><dt>" + t + "</dt><dd>" + v + (note ? "<small>" + note + "</small>" : "") + "</dd></div>" : ""; };
+    return '<div class="aw-head"><div class="aw-pic">' + d.sizes.map(function (z) { return picture(z, hit.ring || ring, color || hit.g[0].f[0][3][0]); }).join("") + "</div><div>" +
+      '<p class="aw-name">' + full(m) + "</p>" +
+      '<p class="aw-line">' + d.sizes.join(" or ") + "mm" + (d.net ? " · " + d.net : "") + " · " + m.y + "</p>" +
+      '<span class="aw-badge ' + (m.hi ? "bad\">Stops at watchOS " + m.hi : "good\">Gets watchOS 27") + "</span></div></div>" +
+      '<dl class="aw-facts">' +
+      row("Model number", hit.num ? hit.num + (hit.region ? ", " + hit.region : "") : d.numbers.join("<br>")) +
+      row("Newest watchOS", d.watchos) +
+      row("Works with", d.iphone, d.iphoneNote) +
+      row("Bands that fit", d.bands.join("<br>")) +
+      row("Case", d.cases.join("<br>")) +
+      row("Digital Crown", d.crown) + "</dl>" +
+      '<div class="aw-app"><label>An app needs watchOS <select data-need>' +
+      opts.map(function (v) { return "<option" + (v === need ? " selected" : "") + ">" + v + "</option>"; }).join("") + "</select></label>" +
+      "<div data-check>" + check(m, need) + "</div></div>" +
+      '<div class="aw-end"><button type="button" data-copy="text">Copy details</button><button type="button" data-copy="link">Copy link</button></div>';
+  }
+
+  function chips(list) { return '<div class="aw-chips">' + list.map(function (q) { return '<button type="button" data-q="' + esc(q) + '">' + esc(q) + "</button>"; }).join("") + "</div>"; }
+  var LOOKS = '<p><a href="#looks">Find it by size and looks</a></p>';
+
+  // What to say when the input is not one exact watch
+  function message(models, p, raw) {
+    var list;
+    if (p.empty) return "<p>Type the A-number from the Watch app, or a name such as Series 8.</p>" + LOOKS;
+    if (p.pick) return "<p>Which one?</p>" + chips(p.pick.map(function (m) { return m.n; })) + '<p style="margin-top:1rem">Not sure? The model number settles it.</p>';
+    if (p.start) {
+      list = numbers(models).filter(function (n) { return n.indexOf("A" + p.start) === 0; }).sort();
+      if (p.series) list = [p.series.n].concat(list);
+      return list.length ? "<p>An A-number has four digits. Matches so far:</p>" + chips(list.slice(0, 12)) : "<p>No Apple Watch number starts with A" + p.start + ". Check the digits.</p>" + LOOKS;
+    }
+    if (p.part) return "<p><b>That is a part number.</b> In the Watch app on your iPhone, open My Watch, General, About and tap the Model Number row. The M number turns into the A-number. Type that one here.</p>" + LOOKS;
+    if (p.serial) return "<p><b>That looks like a serial number or IMEI.</b> This lookup needs the model number, which is on the same About screen in the Watch app: tap the Model Number row until it starts with A.</p>" + LOOKS;
+    if (p.other) return "<p>This lookup covers Apple Watch only.</p>";
+    if (p.noModel) return "<p>Apple's list of " + LIST_DATE + " has no Apple Watch " + esc(p.noModel) + ". The newest models are Series 12, SE 3 and Ultra 4.</p>" + LOOKS;
+    if (p.unknown) {
+      list = p.unknown.length === 5 ? near(models, p.unknown) : [];
+      return "<p><b>" + esc(p.unknown) + " is not in Apple's list of " + LIST_DATE + ".</b> Check the digits: an Apple Watch number is A and four digits.</p>" +
+        (list.length ? '<p class="aw-s">Close to it:</p>' + chips(list) + "<br>" : "") + LOOKS;
+    }
+    return "<p>No model in that. Type the A-number, for example A2473, or a name such as Series 8.</p>" + LOOKS;
+  }
+
+  function variants(models) {
+    var all = [];
+    models.forEach(function (m) { m.g.forEach(function (g) { g.f.forEach(function (f) { sizesOf(m).forEach(function (z) { f[3].forEach(function (c) {
+      all.push({ m: m, g: g, size: String(z), ring: f[2], mat: f[0], color: c, back: f[4] });
+    }); }); }); }); });
+    return all;
+  }
+
+  function narrow(all, sel) {
+    return all.filter(function (v) { return ["size", "ring", "mat", "back", "color"].every(function (k) { return !sel[k] || v[k] === sel[k]; }); });
+  }
+
+  function modelsIn(vs) { return uniq(vs.map(function (v) { return v.m; })); }
+
+  function tips(all, sel) {
+    var left = modelsIn(narrow(all, sel)), names = left.map(function (m) { return m.n; }), out = [];
+    var has = function (list) { return list.filter(function (n) { return names.indexOf(n) >= 0; }); };
+    if (left.length < 2) return out;
+    var words = { size: "case size", ring: "crown mark", mat: "material", back: "back", color: "color" };
+    var next = Object.keys(words).filter(function (k) {
+      return !sel[k] && uniq(narrow(all, sel).map(function (v) { return v[k]; })).some(function (val) {
+        var s = { size: sel.size, ring: sel.ring, mat: sel.mat, back: sel.back, color: sel.color };
+        s[k] = val;
+        return modelsIn(narrow(all, s)).length < left.length;
+      });
+    }).map(function (k) { return words[k]; });
+    if (sel.size === "42" && left.some(function (m) { return m.y < 2018; }) && left.some(function (m) { return m.y > 2023; }))
+      out.push("42mm came twice: 2015 to 2017 and 2024 to 2026. A metal back means Series 10, 11 or 12.");
+    var on = has(["Series 5", "Series 6", "SE 3"]), off = has(["Series 4", "SE (1st generation)", "SE 2"]);
+    if ((sel.size === "40" || sel.size === "44") && on.length && off.length)
+      out.push("If the time stays visible with your wrist down, it is " + on.join(" or ").replace("Series 5 or Series 6 or", "Series 5, Series 6 or") + ". A dark screen proves nothing: the setting can be off.");
+    out.push(next.length ? "Still to check: " + next.join(", ") + "." : "Nothing else here tells these apart. The model number does.");
+    return out;
+  }
+
+  function lookHit(all, sel, m) {
+    var vs = narrow(all, sel).filter(function (v) { return v.m === m; });
+    return { m: m, g: uniq(vs.map(function (v) { return v.g; })), size: sel.size ? Number(sel.size) : null, ring: vs[0].ring };
+  }
+  /* end core */
+
+  var $ = function (id) { return document.getElementById(id); };
+  var root = $("aw"), tbody = document.querySelector("#aw-models tbody");
+  var rows = [].slice.call(tbody.rows);
+  var models = rows.map(function (r) { return JSON.parse(r.getAttribute("data-m")); });
+  var all = variants(models);
+  var need = APP_NEEDS, sel = {}, picked = null, tab = "number";
+  var current = { number: lookup(models, "A2473"), looks: null };
+  var q = $("aw-q");
+
+  function say(t) { $("aw-say").textContent = t; }
+  function setHash(h) { history.replaceState(null, "", h ? "#" + h : location.pathname + location.search); }
+
+  function show(name) {
+    tab = name;
+    root.querySelectorAll("[data-tab]").forEach(function (b) { b.setAttribute("aria-pressed", b.dataset.tab === name); });
+    root.querySelectorAll("[data-panel]").forEach(function (p) { p.hidden = p.dataset.panel !== name; });
+  }
+
+  function drawNumber(hit, html) {
+    current.number = hit;
+    $("aw-out").innerHTML = hit ? card(hit, need) : html;
+    say(hit ? full(hit.m) + ", " + (hit.m.hi ? "stops at watchOS " + hit.m.hi : "gets watchOS 27") : $("aw-out").textContent);
+  }
+
+  function search() {
+    var p = parse(models, q.value);
+    drawNumber(p.hit, p.hit ? "" : message(models, p, q.value));
+    setHash(p.hit ? hash(p.hit) : "");
+  }
+
+  function drawLooks() {
+    var now = narrow(all, sel), left = modelsIn(now), any = Object.keys(sel).some(function (k) { return sel[k]; });
+    root.querySelectorAll("[data-facet]").forEach(function (box) {
+      var k = box.dataset.facet, s = { size: sel.size, ring: sel.ring, mat: sel.mat, back: sel.back, color: sel.color };
+      s[k] = "";
+      var open = uniq(narrow(all, s).map(function (v) { return v[k]; }));
+      box.querySelectorAll("button").forEach(function (b) {
+        b.setAttribute("aria-pressed", sel[k] === b.value);
+        b.disabled = open.indexOf(b.value) < 0;
+        if (k === "color") b.hidden = b.disabled;
+      });
+    });
+    if (left.length === 1) picked = left[0];
+    if (left.indexOf(picked) < 0) picked = null;
+    current.looks = picked && lookHit(all, sel, picked);
+    var title = left.length === 1 ? "One model fits" : left.length + " models" + (any ? " fit" : ". Pick what you can see on yours");
+    $("aw-looks").innerHTML = '<div class="aw-bar"><p class="aw-count" style="margin:0">' + title + "</p>" + (any ? '<button type="button" data-clear>Clear</button>' : "") + "</div>" +
+      (any ? tips(all, sel).map(function (t) { return '<p class="aw-tip">' + t + "</p>"; }).join("") : "") +
+      (left.length > 1 ? '<div class="aw-left">' + left.map(function (m) {
+        return '<button type="button" data-pick="' + models.indexOf(m) + '" aria-pressed="' + (m === picked) + '">' + m.n + "<small>" + m.y + " · " + (m.hi ? "stops at watchOS " + m.hi : "gets watchOS 27") + "</small></button>";
+      }).join("") + "</div>" : "") +
+      (current.looks ? '<div class="' + (left.length > 1 ? "aw-pick" : "") + '">' + card(current.looks, need, sel.color) + "</div>" : "");
+    $("aw-jump").textContent = left.length === 1 ? "See " + full(left[0]) : "See " + left.length + " models";
+    say(title);
+  }
+
+  function copy(button, text) {
+    var label = button.textContent;
+    var ok = function () { button.textContent = "Copied"; setTimeout(function () { button.textContent = label; }, 1600); };
+    var no = function () {
+      var end = button.parentNode, box = end.parentNode.querySelector("textarea");
+      if (!box) { box = document.createElement("textarea"); box.readOnly = true; box.rows = 9; box.setAttribute("aria-label", "Text to copy"); end.parentNode.insertBefore(box, end.nextSibling); }
+      box.value = text; box.focus(); box.select();
+    };
+    if (!navigator.clipboard) { no(); return; }
+    navigator.clipboard.writeText(text).then(ok, no);
+  }
+
+  function open() {
+    var h = decodeURIComponent(location.hash.slice(1)), hit;
+    if (h === "looks") { show("looks"); drawLooks(); return true; }
+    hit = h && fromHash(models, h);
+    if (!hit) return false;
+    show("number");
+    q.value = hit.num || hit.m.n.replace(/^\(1st generation\)$/, "1st generation") + (hit.size ? " " + hit.size + "mm" : "");
+    drawNumber(hit);
+    return true;
+  }
+
+  q.addEventListener("input", search);
+  q.addEventListener("focus", function () { q.select(); });
+  root.addEventListener("click", function (e) {
+    var b = e.target.closest("button");
+    if (!b) return;
+    var d = b.dataset, facet = b.parentNode.dataset.facet;
+    if (d.tab) { show(d.tab); if (d.tab === "looks") drawLooks(); }
+    if (d.q) { q.value = d.q; search(); }
+    if (facet) { sel[facet] = sel[facet] === b.value ? "" : b.value; drawLooks(); }
+    if ("clear" in d) { sel = {}; picked = null; drawLooks(); }
+    if (d.pick) {
+      picked = models[d.pick];
+      drawLooks();
+      var again = root.querySelector('[data-pick="' + d.pick + '"]');
+      if (again) again.focus({ preventScroll: true });
+      root.querySelector("#aw-looks .aw-name").scrollIntoView({ block: "nearest" });
+    }
+    if (d.copy) {
+      var hit = current[tab], url = location.href.split("#")[0] + "#" + hash(hit);
+      copy(b, d.copy === "link" ? url : plain(hit, url));
+    }
+  });
+  root.addEventListener("change", function (e) {
+    if (!e.target.matches("[data-need]")) return;
+    need = Number(e.target.value);
+    e.target.closest(".aw-app").querySelector("[data-check]").innerHTML = check(current[tab].m, need);
+  });
+  window.addEventListener("hashchange", function () { if (open()) root.scrollIntoView(); });
+
+  // Table
+  var filter = "all", buttons = [].slice.call(document.querySelectorAll("[data-show]"));
+  var tests = {
+    all: function () { return true; },
+    new: function (m) { return !m.hi; },
+    old: function (m) { return !!m.hi; },
+    app: function (m) { return canRun(m, 11); }
+  };
+  function list() {
+    var size = $("aw-size").value, shown = 0, count = $("aw-count");
+    var order = $("aw-sort").value === "old" ? rows.slice().reverse() : rows;
+    order.forEach(function (r) {
+      var m = models[rows.indexOf(r)];
+      r.hidden = !(tests[filter](m) && (!size || sizesOf(m).indexOf(Number(size)) >= 0));
+      if (!r.hidden) shown++;
+      tbody.appendChild(r);
+    });
+    buttons.forEach(function (b) { b.setAttribute("aria-pressed", b.dataset.show === filter); });
+    count.textContent = shown ? "Showing " + shown + " of " + rows.length + " models" : "No " + size + "mm model fits this filter. ";
+    if (!shown) {
+      var b = document.createElement("button");
+      b.type = "button";
+      b.textContent = "Show every " + size + "mm model";
+      b.addEventListener("click", function () { filter = "all"; list(); });
+      count.appendChild(b);
+    }
+  }
+  buttons.forEach(function (b) { b.addEventListener("click", function () { filter = b.dataset.show; list(); }); });
+  $("aw-size").addEventListener("change", list);
+  $("aw-sort").addEventListener("change", list);
+  tbody.addEventListener("click", function (e) {
+    if (e.target.closest("a")) return;
+    location.hash = slug(models[rows.indexOf(e.target.closest("tr"))]);
+  });
+
+  drawLooks();
+  $("aw-say").textContent = "";
+  open();
+})();
+</script>
