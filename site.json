@@ -6,6 +6,7 @@
   "locales": ["en", "de", "fr", "es", "it", "pt-BR", "nl", "pl", "ru", "uk", "tr", "ja", "ko", "zh-Hans"],
   "guides": [
     "slots-on-apple-watch",
+    "slot-machine-watch",
     "777-slot-machine",
     "free-slots-no-download",
     "slot-machine-odds-calculator",
