@@ -1,0 +1,457 @@
+<!--
+title: Coin Slots in Vegas: 5 Casinos That Still Take Coins
+description: Coin slots in Vegas: 5 casinos where coins still drop, what each one takes, where the machines stand, a map and last report dates. Plus 8 that are gone.
+date: 2026-12-31
+-->
+<link rel="canonical" href="https://luckycrown.vip/guides/coin-slots-in-vegas/">
+<h1>Coin Slots in Vegas: 5 Casinos That Still Take Coins</h1>
+<p class="sub">Four casinos still have reels that take and pay coins: Slots A Fun, Circus Circus, El Cortez and Skyline. Golden Gate has one quarter game, the Sigma Derby horse race. Eight others have pulled theirs. All are real-money casinos, for adults 21 and over.</p>
+
+<style>
+.cv, .cv * { box-sizing: border-box; }
+.cv { width: min(68rem, 100vw - 2.8rem); margin-left: 50%; transform: translateX(-50%); }
+.cv [hidden] { display: none !important; }
+.cv p { margin: 0; }
+.cv-filters { display: flex; flex-wrap: wrap; gap: 0.6rem 0.9rem; align-items: center; padding: 0.8rem 1rem; margin-bottom: 0.7rem; background: var(--panel); border: 1px solid rgba(242,193,78,0.18); border-radius: 14px; }
+.cv-filters label { display: inline-flex; align-items: center; gap: 0.4rem; font-size: 0.9rem; color: var(--cream); }
+.cv-filters input[type=search], .cv-filters select { font: inherit; font-size: 0.9rem; color: var(--cream); background: var(--bg); border: 1px solid rgba(242,193,78,0.3); border-radius: 8px; padding: 0.42rem 0.6rem; }
+.cv-filters input[type=search] { min-width: 11rem; flex: 1 1 11rem; }
+.cv-seg { display: inline-flex; border: 1px solid rgba(242,193,78,0.3); border-radius: 8px; overflow: hidden; }
+.cv-seg label { gap: 0; cursor: pointer; }
+.cv-seg input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.cv-seg span { padding: 0.42rem 0.7rem; white-space: nowrap; }
+.cv-seg input:checked + span { background: var(--gold); color: #241a05; font-weight: 600; }
+.cv-seg input:focus-visible + span { outline: 2px solid var(--gold-hi); outline-offset: -4px; }
+.cv-seg input:checked:focus-visible + span { outline-color: #241a05; }
+.cv :is(input, select, button, a):focus-visible { outline: 2px solid var(--gold-hi); outline-offset: 2px; }
+.cv-status { display: flex; flex-wrap: wrap; gap: 0.4rem 1.2rem; align-items: center; justify-content: space-between; margin-bottom: 0.6rem; font-size: 0.9rem; }
+.cv-status .cv-count { color: var(--gold-hi); font-weight: 600; }
+.cv-legend { display: flex; gap: 1.1rem; color: var(--muted) !important; font-size: 0.86rem; }
+.cv-legend i { display: inline-block; width: 0.8rem; height: 0.8rem; border-radius: 50%; margin-right: 0.4rem; vertical-align: -0.08rem; background: var(--gold); border: 2px solid var(--gold); }
+.cv-legend i.cv-hollow { background: transparent; border-color: #9a9aa8; }
+.cv button { font: inherit; font-size: 0.85rem; font-weight: 600; color: #241a05; background: var(--gold); border: 0; border-radius: 999px; padding: 0.35rem 0.95rem; cursor: pointer; }
+.cv button:disabled { opacity: 0.45; cursor: default; }
+.cv-count button { margin-left: 0.5rem; }
+.cv-map { display: grid; grid-template-columns: 1fr 1fr; gap: 0.8rem; margin-bottom: 0.9rem; }
+.cv-map figure { margin: 0; background: var(--panel); border: 1px solid rgba(242,193,78,0.16); border-radius: 14px; overflow: hidden; }
+.cv-map figcaption { padding: 0.55rem 0.9rem 0; font-size: 0.88rem; font-weight: 600; color: var(--gold-hi); }
+.cv-map svg { display: block; width: 100%; height: auto; max-height: 21rem; }
+.cv-map text { font-family: var(--body); font-size: 14px; fill: var(--cream); }
+.cv-map .cv-areas text { font-size: 11px; letter-spacing: 0.1em; fill: #8f8aa0; }
+.cv-pt { cursor: pointer; text-decoration: none; }
+.cv-map circle { stroke-width: 2.5; }
+.cv-on circle { fill: var(--gold); stroke: var(--gold-hi); }
+.cv-off circle { fill: var(--panel); stroke: #9a9aa8; }
+.cv-map .cv-off text { fill: #b9b4c2; }
+.cv-map .cv-on text { font-weight: 600; }
+.cv-pt:hover text { text-decoration: underline; }
+.cv-pt.cv-sel circle { stroke: #fff; stroke-width: 4; }
+.cv-dim { opacity: 0.18; pointer-events: none; }
+.cv-box rect { fill: rgba(242,193,78,0.14); stroke: var(--gold); stroke-dasharray: 3 2; }
+.cv-bar path { fill: none; stroke: #8f8aa0; stroke-width: 1.5; }
+.cv-map .cv-bar text { font-size: 12px; fill: #a9a4b5; }
+.cv-dir table { font-size: 0.87rem; margin-bottom: 0.8rem; }
+.cv-dir th { font-size: 0.8rem; vertical-align: bottom; padding: 0.5rem 0.55rem; }
+.cv-dir td { vertical-align: top; padding: 0.65rem 0.55rem; }
+.cv-dir small { display: block; color: var(--muted); font-size: 0.79rem; line-height: 1.4; }
+.cv-dir tr { scroll-margin: 5rem; outline: none; }
+.cv-dir tr.cv-sel { background: rgba(242,193,78,0.16); box-shadow: inset 4px 0 0 var(--gold); }
+.cv-name { min-width: 12rem; }
+.cv-name strong { font-size: 0.98rem; }
+.cv-badge { display: inline-block; font-size: 0.72rem; font-weight: 600; border-radius: 999px; padding: 0.05rem 0.5rem; margin-left: 0.2rem; background: var(--gold); color: #241a05; white-space: nowrap; }
+tr[data-status=gone] .cv-badge { background: transparent; color: #b9b4c2; box-shadow: inset 0 0 0 1px #77738a; }
+.cv-coin { display: inline-grid; place-items: center; width: 2.1rem; height: 2.1rem; border-radius: 50%; margin: 0 0.2rem 0.2rem 0; font-size: 0.74rem; font-weight: 600; color: #1b1c24; background: radial-gradient(circle at 35% 30%, #fff, #a9adbb 80%); border: 2px dashed rgba(0,0,0,0.35); }
+.cv-c1 { background: radial-gradient(circle at 35% 30%, var(--gold-hi), #c98f2b 80%); color: #2a1c03; }
+.cv-c5 { background: radial-gradient(circle at 35% 30%, #d8473c, #a3261d 80%); color: #fff; border-color: rgba(255,255,255,0.6); }
+.cv-coins { min-width: 5.6rem; }
+.cv-note { min-width: 14rem; color: var(--muted); }
+.cv-take { display: flex; flex-wrap: wrap; gap: 0.6rem 1.2rem; align-items: center; font-size: 0.92rem; }
+.sc-product { text-align: center; margin: 2.6rem 0 1rem; }
+.sc-product .stores { justify-content: center; }
+.sc-product img { max-width: 100%; height: auto; }
+.sc-product p { max-width: 36rem; margin-left: auto; margin-right: auto; }
+@media (max-width: 1023px) {
+  .cv-dir thead { display: none; }
+  .cv-dir table, .cv-dir tbody, .cv-dir tr, .cv-dir td { display: block; width: 100%; }
+  .cv-dir tbody { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); gap: 0.8rem; }
+  .cv-dir tr { background: var(--panel); border: 1px solid rgba(242,193,78,0.16); border-radius: 12px; padding: 0.4rem 0.9rem 0.6rem; }
+  .cv-dir td { border: 0; padding: 0.3rem 0; min-width: 0; }
+  .cv-dir td:empty { display: none; }
+  .cv-dir td:not(.cv-name):not(.cv-note):not(:empty) { display: grid; grid-template-columns: 6.4rem 1fr; gap: 0 0.6rem; }
+  .cv-dir td:not(.cv-name):not(.cv-note):not(:empty)::before { content: attr(data-label); color: var(--muted); font-size: 0.8rem; grid-row: span 3; }
+  .cv .cv-dir td.cv-coins:not(:empty) { grid-template-columns: 6.4rem repeat(3, auto) 1fr; }
+  .cv-dir td.cv-name { padding: 0.5rem 0; border-bottom: 1px solid var(--gold-dim); margin-bottom: 0.3rem; }
+}
+@media (max-width: 700px) {
+  .cv-map { grid-template-columns: 1fr; }
+  .cv-map text { font-size: 16px; }
+  .cv-map .cv-areas text, .cv-map .cv-bar text { font-size: 15px; letter-spacing: 0.04em; }
+  .cv-filters input[type=search] { flex-basis: 100%; font-size: 1rem; }
+  .cv-seg { width: 100%; }
+  .cv-seg label { flex: 1; }
+  .cv-seg span { width: 100%; text-align: center; padding: 0.5rem 0.2rem; }
+}
+</style>
+
+<div class="cv" id="cv">
+<form class="cv-filters" role="search" aria-label="Filter casinos" onsubmit="return false">
+  <input type="search" id="cv-q" data-filter="Search" placeholder="Casino, area, game or coin" aria-label="Search casinos" autocomplete="off">
+  <div class="cv-seg" role="radiogroup" aria-label="Status">
+    <label><input type="radio" name="cv-status" value="" checked><span>All 13</span></label>
+    <label><input type="radio" name="cv-status" value="there"><span>Still there 5</span></label>
+    <label><input type="radio" name="cv-status" value="gone"><span>Gone 8</span></label>
+  </div>
+  <label>Area <select id="cv-area" data-filter="Area">
+    <option value="">All</option>
+    <option>Strip</option>
+    <option>Downtown</option>
+    <option>Henderson</option>
+    <option>North Las Vegas</option>
+  </select></label>
+  <label>Coin <select id="cv-coin" data-filter="Coin">
+    <option value="">Any</option>
+    <option value="25">25¢</option>
+    <option value="1">$1</option>
+    <option value="5">$5</option>
+  </select></label>
+  <label>Game <select id="cv-game" data-filter="Game">
+    <option value="">Any</option>
+    <option value="reels">Reels</option>
+    <option value="poker">Video poker</option>
+    <option value="horse">Horse race</option>
+  </select></label>
+</form>
+<div class="cv-status">
+  <p class="cv-count" id="cv-count" aria-live="polite">Showing 13 of 13 casinos</p>
+  <p class="cv-legend"><span><i></i>Coins still drop</span><span><i class="cv-hollow"></i>Gone</span></p>
+</div>
+<div class="cv-map" id="cv-map">
+<figure><figcaption>Las Vegas valley</figcaption><svg viewBox="0 0 420 340" role="group" aria-label="Las Vegas valley"><g class="cv-areas" aria-hidden="true"><text x="104.7" y="188.4">THE STRIP</text><text x="404" y="24" text-anchor="end">NORTH LAS VEGAS</text><text x="281.9" y="261.6" text-anchor="end">HENDERSON</text></g><g class="cv-box" data-ids="golden-gate el-cortez the-d california fremont main-street-station plaza"><rect x="124.69999999999999" y="85.8" width="26" height="18" rx="4"/><text x="156.7" y="99.8">Downtown: 7 casinos</text></g><a href="#cv-slots-a-fun" class="cv-shared cv-on" tabindex="-1" aria-hidden="true"><circle cx="112.7" cy="146.4" r="8"/></a><a href="#cv-slots-a-fun" data-id="slots-a-fun" class="cv-pt cv-on" aria-label="Slots A Fun: still there"><text x="126.7" y="143.4">Slots A Fun</text></a><a href="#cv-circus-circus" data-id="circus-circus" class="cv-pt cv-on" aria-label="Circus Circus: still there"><text x="126.7" y="161.4">Circus Circus</text></a><a href="#cv-skyline" data-id="skyline" class="cv-pt cv-on" aria-label="Skyline Casino: still there"><circle cx="297.9" cy="256.6" r="8"/><text x="311.9" y="261.6" text-anchor="start">Skyline</text></a><a href="#cv-jerrys-nugget" data-id="jerrys-nugget" class="cv-pt cv-off" aria-label="Jerry&#x27;s Nugget: gone"><circle cx="149.5" cy="63.4" r="8"/><text x="163.5" y="68.4" text-anchor="start">Jerry&#x27;s Nugget</text></a><a href="#cv-poker-palace" data-id="poker-palace" class="cv-pt cv-off" aria-label="Poker Palace: gone"><circle cx="179.8" cy="38.5" r="8"/><text x="193.8" y="43.5" text-anchor="start">Poker Palace</text></a><a href="#cv-eldorado" data-id="eldorado" class="cv-pt cv-off" aria-label="Eldorado, now The Pass: gone"><circle cx="328.0" cy="301.6" r="8"/><text x="314.0" y="306.6" text-anchor="end">Eldorado</text></a><g class="cv-bar" aria-hidden="true"><path d="M16 316v6h64.3v-6"/><text x="88.3" y="323">3 miles</text><path d="M396 330v-22m-5 6 5-7 5 7"/><text x="382" y="328" text-anchor="end">N</text></g></svg></figure><figure><figcaption>Downtown close up</figcaption><svg viewBox="0 0 420 340" role="group" aria-label="Downtown close up"><a href="#cv-main-street-station" data-id="main-street-station" class="cv-pt cv-off" aria-label="Main Street Station: gone"><circle cx="117.0" cy="66.4" r="8"/><text x="131.0" y="71.4" text-anchor="start">Main Street Station</text></a><a href="#cv-california" data-id="california" class="cv-pt cv-off" aria-label="California: gone"><circle cx="151.0" cy="117.1" r="8"/><text x="165.0" y="122.1" text-anchor="start">California</text></a><a href="#cv-plaza" data-id="plaza" class="cv-pt cv-off" aria-label="Plaza: gone"><circle cx="80.7" cy="172.1" r="8"/><text x="66.7" y="174.1" text-anchor="end">Plaza</text></a><a href="#cv-golden-gate" data-id="golden-gate" class="cv-pt cv-on" aria-label="Golden Gate: still there"><circle cx="84.8" cy="187.2" r="8"/><text x="98.8" y="195.2" text-anchor="start">Golden Gate</text></a><a href="#cv-fremont" data-id="fremont" class="cv-pt cv-off" aria-label="Fremont: gone"><circle cx="197.8" cy="210.7" r="8"/><text x="211.8" y="215.7" text-anchor="start">Fremont</text></a><a href="#cv-the-d" data-id="the-d" class="cv-pt cv-off" aria-label="The D: gone"><circle cx="207.3" cy="257.4" r="8"/><text x="221.3" y="265.4" text-anchor="start">The D</text></a><a href="#cv-el-cortez" data-id="el-cortez" class="cv-pt cv-on" aria-label="El Cortez: still there"><circle cx="348.2" cy="272.1" r="8"/><text x="348.2" y="300.1" text-anchor="middle">El Cortez</text></a><g class="cv-bar" aria-hidden="true"><path d="M16 316v6h152.0v-6"/><text x="176.0" y="323">1/4 mile</text><path d="M396 330v-22m-5 6 5-7 5 7"/><text x="382" y="328" text-anchor="end">N</text></g></svg></figure>
+</div>
+<div class="cv-dir">
+<table>
+<thead><tr><th>Casino</th><th>Area</th><th>Coins</th><th>Games</th><th>Where on the floor</th><th>Last seen</th><th>Good to know</th></tr></thead>
+<tbody>
+<tr id="cv-slots-a-fun" tabindex="-1" data-entry data-status="there" data-area="Strip" data-coins="25 1 5" data-games="reels" data-name="Slots A Fun" data-address="next to Circus Circus, 2880 South Las Vegas Boulevard" data-search="slots a fun | slots of fun slot a fun | 2880 south las vegas boulevard | strip | 25¢ 25c 25 cent cents quarter quarters 0.25 | $1 1 dollar dollars | $5 5 dollar dollars five | reels reel slots slot">
+<td data-label="Casino" class="cv-name"><strong>Slots A Fun</strong> <span class="cv-badge">Still there</span><small>next to Circus Circus, 2880 South Las Vegas Boulevard · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Slots+A+Fun%2C+2880+South+Las+Vegas+Boulevard%2C+Las+Vegas%2C+NV" rel="noopener" aria-label="Directions to Slots A Fun">Directions</a></small></td>
+<td data-label="Area">Strip</td>
+<td data-label="Coins" class="cv-coins"><span class="cv-coin cv-c25" role="img" aria-label="Quarters" title="Quarters">25¢</span><span class="cv-coin cv-c1" role="img" aria-label="$1 coins or tokens" title="$1 coins or tokens">$1</span><span class="cv-coin cv-c5" role="img" aria-label="$5 tokens" title="$5 tokens">$5</span></td>
+<td data-label="Games">Reels only<small>The casino says 100 coin machines. A June 2026 survey says most of about 125; a November 2026 guide counted about 20.</small></td>
+<td data-label="Where on the floor">Across this small casino, which has its own change booth</td>
+<td data-label="Last seen"><a href="https://lasvegasthenandnow.com/where-to-find-coin-operated-slots-and-video-poker-in-vegas/" rel="noopener">November 2026</a></td>
+<td data-label="Good to know" class="cv-note">The widest choice of coin reels, open 24 hours. The main ones advertise a 97.4% payback, so the house still keeps an edge. Not for video poker players: those machines pay by ticket.</td>
+</tr>
+<tr id="cv-circus-circus" tabindex="-1" data-entry data-status="there" data-area="Strip" data-coins="1" data-games="reels" data-name="Circus Circus" data-address="2880 South Las Vegas Boulevard" data-search="circus circus |  | 2880 south las vegas boulevard | strip | $1 1 dollar dollars | reels reel slots slot">
+<td data-label="Casino" class="cv-name"><strong>Circus Circus</strong> <span class="cv-badge">Still there</span><small>2880 South Las Vegas Boulevard · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Circus+Circus%2C+2880+South+Las+Vegas+Boulevard%2C+Las+Vegas%2C+NV" rel="noopener" aria-label="Directions to Circus Circus">Directions</a></small></td>
+<td data-label="Area">Strip</td>
+<td data-label="Coins" class="cv-coins"><span class="cv-coin cv-c1" role="img" aria-label="$1 coins or tokens" title="$1 coins or tokens">$1</span></td>
+<td data-label="Games">Reels<small>One bank of machines</small></td>
+<td data-label="Where on the floor">Second level, along the walkway to the pool</td>
+<td data-label="Last seen"><a href="https://lasvegasthenandnow.com/where-to-find-coin-operated-slots-and-video-poker-in-vegas/" rel="noopener">November 2026</a></td>
+<td data-label="Good to know" class="cv-note">Worth a look if you are next door already. Most of its coin machines moved to Slots A Fun in February 2024.</td>
+</tr>
+<tr id="cv-el-cortez" tabindex="-1" data-entry data-status="there" data-area="Downtown" data-coins="25 1" data-games="reels poker" data-name="El Cortez" data-address="600 East Fremont Street" data-search="el cortez | elcortez | 600 east fremont street | downtown | 25¢ 25c 25 cent cents quarter quarters 0.25 | $1 1 dollar dollars | reels reel slots slot | video poker vp">
+<td data-label="Casino" class="cv-name"><strong>El Cortez</strong> <span class="cv-badge">Still there</span><small>600 East Fremont Street · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=El+Cortez+Casino%2C+600+East+Fremont+Street%2C+Las+Vegas%2C+NV" rel="noopener" aria-label="Directions to El Cortez">Directions</a></small></td>
+<td data-label="Area">Downtown</td>
+<td data-label="Coins" class="cv-coins"><span class="cv-coin cv-c25" role="img" aria-label="Quarters" title="Quarters">25¢</span><span class="cv-coin cv-c1" role="img" aria-label="$1 coins or tokens" title="$1 coins or tokens">$1</span></td>
+<td data-label="Games">Video poker and reels<small>About 40 video poker games and 10 reel slots</small></td>
+<td data-label="Where on the floor">Back room</td>
+<td data-label="Last seen"><a href="https://lasvegasthenandnow.com/where-to-find-coin-operated-slots-and-video-poker-in-vegas/" rel="noopener">November 2026</a></td>
+<td data-label="Good to know" class="cv-note">Best for video poker: Double Deuces Wild, Triple Bonus Poker, Joker Poker and more. The coin reels are $1 only, so bring more than quarters.</td>
+</tr>
+<tr id="cv-skyline" tabindex="-1" data-entry data-status="there" data-area="Henderson" data-coins="25 1" data-games="reels poker" data-name="Skyline Casino" data-address="1741 North Boulder Highway" data-search="skyline casino |  | 1741 north boulder highway | henderson | 25¢ 25c 25 cent cents quarter quarters 0.25 | $1 1 dollar dollars | reels reel slots slot | video poker vp">
+<td data-label="Casino" class="cv-name"><strong>Skyline Casino</strong> <span class="cv-badge">Still there</span><small>1741 North Boulder Highway · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Skyline+Casino%2C+1741+North+Boulder+Highway%2C+Henderson%2C+NV" rel="noopener" aria-label="Directions to Skyline Casino">Directions</a></small></td>
+<td data-label="Area">Henderson</td>
+<td data-label="Coins" class="cv-coins"><span class="cv-coin cv-c25" role="img" aria-label="Quarters" title="Quarters">25¢</span><span class="cv-coin cv-c1" role="img" aria-label="$1 coins or tokens" title="$1 coins or tokens">$1</span></td>
+<td data-label="Games">Video poker and reels</td>
+<td data-label="Where on the floor">Rear of the casino</td>
+<td data-label="Last seen"><a href="https://vegasadvantage.com/where-to-play-coin-games-in-las-vegas/" rel="noopener">June 2026</a></td>
+<td data-label="Good to know" class="cv-note">Rare video poker such as Sevens Wild, Nevada Bonus Poker and White Hot Aces. The machines also take bills. A long way from the Strip without a car.</td>
+</tr>
+<tr id="cv-golden-gate" tabindex="-1" data-entry data-status="there" data-area="Downtown" data-coins="25" data-games="horse" data-name="Golden Gate" data-address="1 Fremont Street" data-search="golden gate | sigma derby | 1 fremont street | downtown | 25¢ 25c 25 cent cents quarter quarters 0.25 | horse race racing derby">
+<td data-label="Casino" class="cv-name"><strong>Golden Gate</strong> <span class="cv-badge">Still there</span><small>1 Fremont Street · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Golden+Gate+Casino%2C+1+Fremont+Street%2C+Las+Vegas%2C+NV" rel="noopener" aria-label="Directions to Golden Gate">Directions</a></small></td>
+<td data-label="Area">Downtown</td>
+<td data-label="Coins" class="cv-coins"><span class="cv-coin cv-c25" role="img" aria-label="Quarters" title="Quarters">25¢</span></td>
+<td data-label="Games">Horse race<small>One Sigma Derby table, up to 10 players</small></td>
+<td data-label="Where on the floor">Ask staff for Sigma Derby</td>
+<td data-label="Last seen"><a href="https://lasvegasthenandnow.com/where-to-find-coin-operated-slots-and-video-poker-in-vegas/" rel="noopener">November 2026</a></td>
+<td data-label="Good to know" class="cv-note">A mechanical horse race, not a slot, and the last Sigma Derby in Las Vegas. It arrived from The D on June 16, 2026. Skip it if you came for reels.</td>
+</tr>
+<tr id="cv-the-d" tabindex="-1" data-entry data-status="gone" data-area="Downtown" data-coins="25" data-games="horse" data-name="The D" data-address="" data-search="the d | the d las vegas sigma derby |  | downtown | 25¢ 25c 25 cent cents quarter quarters 0.25 | horse race racing derby">
+<td data-label="Casino" class="cv-name"><strong>The D</strong> <span class="cv-badge">Gone</span><small><a href="https://www.google.com/maps/dir/?api=1&amp;destination=The+D+Casino%2C+Las+Vegas%2C+NV" rel="noopener" aria-label="Directions to The D">Directions</a></small></td>
+<td data-label="Area">Downtown</td>
+<td data-label="Coins" class="cv-coins"><span class="cv-coin cv-c25" role="img" aria-label="Quarters" title="Quarters">25¢</span></td>
+<td data-label="Games">Horse race<small>Sigma Derby</small></td>
+<td data-label="Where on the floor"></td>
+<td data-label="Last seen">Removed: June 2026</td>
+<td data-label="Good to know" class="cv-note">Sigma Derby ran its last race here on June 14, 2026, then moved to Golden Gate.</td>
+</tr>
+<tr id="cv-california" tabindex="-1" data-entry data-status="gone" data-area="Downtown" data-coins="" data-games="" data-name="California" data-address="12 East Ogden Avenue" data-search="california | the cal california hotel | 12 east ogden avenue | downtown">
+<td data-label="Casino" class="cv-name"><strong>California</strong> <span class="cv-badge">Gone</span><small>12 East Ogden Avenue · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=California+Casino%2C+12+East+Ogden+Avenue%2C+Las+Vegas%2C+NV" rel="noopener" aria-label="Directions to California">Directions</a></small></td>
+<td data-label="Area">Downtown</td>
+<td data-label="Coins" class="cv-coins"></td>
+<td data-label="Games"></td>
+<td data-label="Where on the floor"></td>
+<td data-label="Last seen">Removed: <a href="https://vegasadvantage.com/where-to-play-coin-games-in-las-vegas/" rel="noopener">2026</a></td>
+<td data-label="Good to know" class="cv-note">Known as The Cal. The last few coin machines were pulled in 2026, so older lists still send people here.</td>
+</tr>
+<tr id="cv-jerrys-nugget" tabindex="-1" data-entry data-status="gone" data-area="North Las Vegas" data-coins="" data-games="poker" data-name="Jerry&#x27;s Nugget" data-address="1821 North Las Vegas Boulevard" data-search="jerry&#x27;s nugget |  | 1821 north las vegas boulevard | north las vegas | video poker vp">
+<td data-label="Casino" class="cv-name"><strong>Jerry&#x27;s Nugget</strong> <span class="cv-badge">Gone</span><small>1821 North Las Vegas Boulevard · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Jerry%27s+Nugget+Casino%2C+1821+North+Las+Vegas+Boulevard%2C+North+Las+Vegas%2C+NV" rel="noopener" aria-label="Directions to Jerry&#x27;s Nugget">Directions</a></small></td>
+<td data-label="Area">North Las Vegas</td>
+<td data-label="Coins" class="cv-coins"></td>
+<td data-label="Games">Video poker<small>Jacks or Better</small></td>
+<td data-label="Where on the floor"></td>
+<td data-label="Last seen">Removed: <a href="https://vegasadvantage.com/where-to-play-coin-games-in-las-vegas/" rel="noopener">2021</a></td>
+<td data-label="Good to know" class="cv-note">The last coin machines here were full-pay Jacks or Better.</td>
+</tr>
+<tr id="cv-eldorado" tabindex="-1" data-entry data-status="gone" data-area="Henderson" data-coins="" data-games="" data-name="Eldorado, now The Pass" data-address="140 South Water Street" data-search="eldorado, now the pass | pass casino eldorado casino | 140 south water street | henderson">
+<td data-label="Casino" class="cv-name"><strong>Eldorado, now The Pass</strong> <span class="cv-badge">Gone</span><small>140 South Water Street · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=The+Pass+Casino%2C+140+South+Water+Street%2C+Henderson%2C+NV" rel="noopener" aria-label="Directions to Eldorado, now The Pass">Directions</a></small></td>
+<td data-label="Area">Henderson</td>
+<td data-label="Coins" class="cv-coins"></td>
+<td data-label="Games"></td>
+<td data-label="Where on the floor"></td>
+<td data-label="Last seen">Removed: <a href="https://vegasadvantage.com/where-to-play-coin-games-in-las-vegas/" rel="noopener">after the 2021 renaming</a></td>
+<td data-label="Good to know" class="cv-note">New owners took the coin machines out. The June 2026 survey says The Pass has been sold again and will close.</td>
+</tr>
+<tr id="cv-fremont" tabindex="-1" data-entry data-status="gone" data-area="Downtown" data-coins="" data-games="" data-name="Fremont" data-address="" data-search="fremont | fremont hotel |  | downtown">
+<td data-label="Casino" class="cv-name"><strong>Fremont</strong> <span class="cv-badge">Gone</span><small><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Fremont+Casino%2C+Las+Vegas%2C+NV" rel="noopener" aria-label="Directions to Fremont">Directions</a></small></td>
+<td data-label="Area">Downtown</td>
+<td data-label="Coins" class="cv-coins"></td>
+<td data-label="Games"></td>
+<td data-label="Where on the floor"></td>
+<td data-label="Last seen">Removed: <a href="https://vegasadvantage.com/where-to-play-coin-games-in-las-vegas/" rel="noopener">after the 2020 closure</a></td>
+<td data-label="Good to know" class="cv-note">The coin games did not come back after the COVID-19 shutdown.</td>
+</tr>
+<tr id="cv-main-street-station" tabindex="-1" data-entry data-status="gone" data-area="Downtown" data-coins="" data-games="" data-name="Main Street Station" data-address="200 North Main Street" data-search="main street station |  | 200 north main street | downtown">
+<td data-label="Casino" class="cv-name"><strong>Main Street Station</strong> <span class="cv-badge">Gone</span><small>200 North Main Street · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Main+Street+Station+Casino%2C+200+North+Main+Street%2C+Las+Vegas%2C+NV" rel="noopener" aria-label="Directions to Main Street Station">Directions</a></small></td>
+<td data-label="Area">Downtown</td>
+<td data-label="Coins" class="cv-coins"></td>
+<td data-label="Games"></td>
+<td data-label="Where on the floor"></td>
+<td data-label="Last seen">Removed: <a href="https://vegasadvantage.com/where-to-play-coin-games-in-las-vegas/" rel="noopener">after the 2020 closure</a></td>
+<td data-label="Good to know" class="cv-note">No coin play, but antique slot machines are still on show.</td>
+</tr>
+<tr id="cv-plaza" tabindex="-1" data-entry data-status="gone" data-area="Downtown" data-coins="" data-games="" data-name="Plaza" data-address="" data-search="plaza | plaza hotel |  | downtown">
+<td data-label="Casino" class="cv-name"><strong>Plaza</strong> <span class="cv-badge">Gone</span><small><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Plaza+Casino%2C+Las+Vegas%2C+NV" rel="noopener" aria-label="Directions to Plaza">Directions</a></small></td>
+<td data-label="Area">Downtown</td>
+<td data-label="Coins" class="cv-coins"></td>
+<td data-label="Games"></td>
+<td data-label="Where on the floor"></td>
+<td data-label="Last seen">Removed: <a href="https://vegasadvantage.com/where-to-play-coin-games-in-las-vegas/" rel="noopener">2019</a></td>
+<td data-label="Good to know" class="cv-note">All remaining coin games were removed.</td>
+</tr>
+<tr id="cv-poker-palace" tabindex="-1" data-entry data-status="gone" data-area="North Las Vegas" data-coins="" data-games="" data-name="Poker Palace" data-address="" data-search="poker palace |  |  | north las vegas">
+<td data-label="Casino" class="cv-name"><strong>Poker Palace</strong> <span class="cv-badge">Gone</span><small><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Poker+Palace+Casino%2C+North+Las+Vegas%2C+NV" rel="noopener" aria-label="Directions to Poker Palace">Directions</a></small></td>
+<td data-label="Area">North Las Vegas</td>
+<td data-label="Coins" class="cv-coins"></td>
+<td data-label="Games"></td>
+<td data-label="Where on the floor"></td>
+<td data-label="Last seen">Removed: <a href="https://vegasadvantage.com/where-to-play-coin-games-in-las-vegas/" rel="noopener">2019</a></td>
+<td data-label="Good to know" class="cv-note">All remaining coin games were removed.</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="cv-take">
+  <button type="button" id="cv-copy">Copy the list</button>
+  <span id="cv-copied" role="status"></span>
+  <span>Seen a change? <a href="mailto:hello@builtfor.app?subject=Coin%20slots%20in%20Vegas%3A%20update&amp;body=Casino%3A%0D%0ADate%3A%0D%0AWhat%20you%20saw%3A%0D%0A">Email a dated photo</a>.</span>
+</div>
+</div>
+
+<section class="sc-product">
+  <div class="watch tilt" style="max-width:220px;margin:0 auto 1.6rem">
+    <img src="https://luckycrown.vip/shots/en/02-wild-diamonds.webp" width="422" height="514" alt="Diamonds and a wild crown win 175 coins in 88 Blessings on Apple Watch">
+  </div>
+  <h2>Miss simple three-reel slots?</h2>
+  <p>88 Blessings on Apple Watch and Lucky Crown on Wear OS watches put a classic 3×3 slot on your wrist. Virtual coins with no cash value, for adults 18+.</p>
+  <p class="stores">
+    <a class="btn" href="{{appstore}}" rel="noopener">&#63743; 88 Blessings for Apple Watch</a>
+    <a class="btn btn-ghost" href="{{googleplay}}" rel="noopener"><svg class="play-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3l13 9-13 9V3zm14.7 6.6L21 12l-2.3 2.4L16 12l2.7-2.4z"/></svg> Lucky Crown for Wear OS</a>
+  </p>
+</section>
+
+<h2>Which one to pick</h2>
+<ul>
+  <li><strong>Coin reels on the Strip:</strong> Slots A Fun, then Circus Circus next door.</li>
+  <li><strong>Coin video poker:</strong> El Cortez if you are staying downtown, Skyline if you have a car.</li>
+  <li><strong>Quarters with friends:</strong> Sigma Derby at Golden Gate, where the whole table bets on the same race.</li>
+</ul>
+
+<h2>Before you go</h2>
+<ul>
+  <li><strong>Call first.</strong> Casinos pull these machines with little notice. The Vegas Advantage survey put the area at about 300 coin games in March 2020 and about 140 in June 2026.</li>
+  <li><strong>Cash in tokens before you leave.</strong> $1 and $5 tokens belong to the casino that issued them, so change them there.</li>
+  <li><strong>Set a limit.</strong> Decide what you can afford to lose before the first coin goes in.</li>
+</ul>
+
+<h2>Old slot machines in Vegas you can only look at</h2>
+<ul>
+  <li><strong>Main Street Station:</strong> restored vintage machines behind plexiglass near the hotel lobby, among the casino's other antiques. Free to walk through.</li>
+  <li><strong>Golden Gate:</strong> a row of vintage slots that once stood on its own casino floor, shown without cases so you can get close.</li>
+</ul>
+
+<h2>Coin slots in Vegas: questions</h2>
+<section class="faq">
+  <details><summary>Does El Cortez still have coin slots?</summary><p>Yes. A November 2026 guide still lists its room of coin video poker and a small bank of $1 reel slots.</p></details>
+  <details><summary>Are there coin slots on the Strip?</summary><p>Yes, at the north end only: Slots A Fun and, next door, one bank of $1 machines at Circus Circus.</p></details>
+  <details><summary>Which casinos still use coins?</summary><p>In the Las Vegas area: Slots A Fun, Circus Circus, El Cortez, Skyline and Golden Gate. Most other casinos pay with printed tickets.</p></details>
+  <details><summary>Does the Cal still have coin machines?</summary><p>No. The California removed its last ones in 2026. El Cortez is the nearest casino that still has coin slots.</p></details>
+</section>
+
+<p>Related: <a href="../3-reel-slots/">3 reel slots</a> · <a href="../how-do-slot-machines-work/">How slot machines work</a> · <a href="../fruit-machine/">Fruit machines and one-armed bandits</a> · <a href="../slot-machine-odds-calculator/">Slot machine odds calculator</a> · <a href="../free-coins-slots/">Free coins slots</a></p>
+
+<script>
+(function () {
+  var root = document.getElementById("cv");
+  if (!root) return;
+  var form = root.querySelector("form");
+  var rows = [].slice.call(root.querySelectorAll("tr[data-entry]"));
+  var points = [].slice.call(root.querySelectorAll(".cv-pt"));
+  var box = root.querySelector(".cv-box");
+  var q = document.getElementById("cv-q");
+  var count = document.getElementById("cv-count");
+  var copy = document.getElementById("cv-copy");
+  var copied = document.getElementById("cv-copied");
+  var selects = ["area", "coin", "game"].map(function (k) { return document.getElementById("cv-" + k); });
+  var last = "";
+
+  function norm(s) {
+    return (" " + s.toLowerCase().replace(/['’`]/g, "").replace(/[^a-z0-9$¢.]+/g, " ") + " ").replace(/ +/g, " ");
+  }
+  function status() { return form.querySelector("input[type=radio]:checked"); }
+  function has(row, key, value) { return (" " + row.getAttribute("data-" + key) + " ").indexOf(" " + value + " ") >= 0; }
+  rows.forEach(function (row) { row.words = norm(row.getAttribute("data-search")); });
+
+  // The whole phrase first ("the cal"), then every word on its own ("el cortez coin slots").
+  function search(text) {
+    var term = norm(text).trim();
+    if (!term) return null;
+    var hit = rows.filter(function (row) { return row.words.indexOf(" " + term) >= 0; });
+    if (hit.length) return hit;
+    var words = term.split(" ").filter(function (w) { return !/^(the|in|at|a|coins?|slots?|machines?|casinos?|hotel|vegas|las)$/.test(w); });
+    return words.length ? rows.filter(function (row) {
+      return words.every(function (w) { return row.words.indexOf(" " + w) >= 0; });
+    }) : rows;
+  }
+
+  function filters() {
+    var list = [];
+    var found = search(q.value);
+    if (found) list.push({ key: "q", name: "Search: " + q.value.trim(), test: function (r) { return found.indexOf(r) >= 0; }, clear: function () { q.value = ""; } });
+    var st = status();
+    if (st.value) list.push({ key: "status", name: st.value === "there" ? "Still there" : "Gone", test: function (r) { return r.getAttribute("data-status") === st.value; }, clear: function () { form.querySelector("input[type=radio]").checked = true; } });
+    [["area", "area"], ["coin", "coins"], ["game", "games"]].forEach(function (pair, i) {
+      var el = selects[i];
+      if (!el.value) return;
+      list.push({
+        key: pair[0],
+        name: el.getAttribute("data-filter") + ": " + el.options[el.selectedIndex].text,
+        test: function (r) { return pair[0] === "area" ? r.getAttribute("data-area") === el.value : has(r, pair[1], el.value); },
+        clear: function () { el.value = ""; }
+      });
+    });
+    return list;
+  }
+  function match(list) {
+    return rows.filter(function (r) { return list.every(function (f) { return f.test(r); }); });
+  }
+  function button(text, action) {
+    var b = document.createElement("button");
+    b.type = "button";
+    b.textContent = text;
+    b.addEventListener("click", function () { action(); apply(); q.focus({ preventScroll: true }); });
+    count.appendChild(b);
+  }
+
+  function select(id) {
+    rows.forEach(function (r) { r.classList.toggle("cv-sel", r.id === "cv-" + id); });
+    points.forEach(function (p) { p.classList.toggle("cv-sel", p.getAttribute("data-id") === id); });
+  }
+
+  function apply() {
+    var list = filters();
+    var shown = match(list);
+    var ids = shown.map(function (r) { return r.id.slice(3); });
+    rows.forEach(function (r) { r.hidden = shown.indexOf(r) < 0; });
+    points.forEach(function (p) {
+      var on = ids.indexOf(p.getAttribute("data-id")) >= 0;
+      p.classList.toggle("cv-dim", !on);
+      if (on) p.removeAttribute("tabindex"); else p.setAttribute("tabindex", "-1");
+    });
+    // Slots A Fun and Circus Circus share one dot: it stays lit while either is listed.
+    var shared = root.querySelector(".cv-shared");
+    shared.classList.toggle("cv-dim", ids.indexOf("slots-a-fun") < 0 && ids.indexOf("circus-circus") < 0);
+    box.classList.toggle("cv-dim", !box.getAttribute("data-ids").split(" ").some(function (id) { return ids.indexOf(id) >= 0; }));
+    select("");
+    copied.textContent = "";
+    copy.disabled = !shown.length;
+    count.textContent = "Showing " + shown.length + " of " + rows.length + " casinos";
+    if (shown.length) return;
+    // Name the filter whose removal brings casinos back, the latest one first.
+    var drop = list.filter(function (f) {
+      return match(list.filter(function (g) { return g !== f; })).length;
+    }).sort(function (a, b) { return (b.key === last) - (a.key === last); })[0];
+    count.appendChild(document.createTextNode(drop ? '. Drop "' + drop.name + '" to see some.' : ". No casino fits these filters."));
+    if (drop) button("Drop it", drop.clear);
+    button("Reset", function () { form.reset(); });
+  }
+
+  form.addEventListener("input", function (e) {
+    last = e.target.type === "radio" ? "status" : e.target.id.slice(3);
+    apply();
+  });
+
+  root.querySelector(".cv-map").addEventListener("click", function (e) {
+    var a = e.target.closest("a[href^='#cv-']");
+    if (!a) return;
+    var row = document.getElementById(a.getAttribute("href").slice(1));
+    e.preventDefault();
+    // The shared dot belongs to whichever of its two casinos is listed.
+    if (row.hidden) row = document.getElementById("cv-circus-circus");
+    select(row.id.slice(3));
+    row.focus({ preventScroll: true });
+    row.scrollIntoView({ block: "center" });
+  });
+
+  function asText() {
+    return "Coin slots in Vegas\n\n" + rows.filter(function (r) { return !r.hidden; }).map(function (r) {
+      function cell(label) {
+        var td = r.querySelector('td[data-label="' + label + '"]');
+        return [].map.call(td.childNodes, function (n) { return n.textContent.trim(); }).filter(Boolean).join(label === "Coins" ? ", " : ". ").replace("Removed:. ", "Removed: ");
+      }
+      var there = r.getAttribute("data-status") === "there";
+      return [
+        r.getAttribute("data-name") + (there ? " (still there)" : " (gone)"),
+        [r.getAttribute("data-address"), r.getAttribute("data-area")].filter(Boolean).join(", "),
+        cell("Coins") && "Coins: " + cell("Coins"),
+        cell("Games") && "Games: " + cell("Games"),
+        cell("Where on the floor") && "Where: " + cell("Where on the floor"),
+        there ? "Last seen: " + cell("Last seen") : cell("Last seen")
+      ].filter(Boolean).join("\n");
+    }).join("\n\n") + "\n\n" + location.href.split("#")[0];
+  }
+  function byHand(text) {
+    var area = document.createElement("textarea");
+    area.value = text;
+    area.style.cssText = "position:fixed;top:0;opacity:0";
+    document.body.appendChild(area);
+    area.select();
+    var ok = false;
+    try { ok = document.execCommand("copy"); } catch (err) {}
+    area.remove();
+    return ok;
+  }
+  copy.addEventListener("click", function () {
+    var text = asText();
+    function say(ok) { copied.textContent = ok ? "Copied" : "Copying is blocked in this browser"; }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () { say(true); }, function () { say(byHand(text)); });
+    } else {
+      say(byHand(text));
+    }
+  });
+
+  apply();
+})();
+</script>
