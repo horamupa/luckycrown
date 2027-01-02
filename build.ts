@@ -13,6 +13,7 @@ const config: {
   contactEmail: string
   locales: string[]
   guides: string[]
+  redirects: Dict
 } = JSON.parse(readFileSync(join(ROOT, "site.json"), "utf8"))
 
 const BASE = config.baseUrl
@@ -210,6 +211,18 @@ const build = () => {
         root: "../../",
         disclaimer: en.disclaimer,
       }),
+    )
+  }
+
+  for (const [from, to] of Object.entries(config.redirects)) {
+    const target = guides.find((g) => g.slug === to)
+    if (!target || config.guides.includes(from)) throw new Error(`bad redirect: ${from} -> ${to}`)
+    const url = `${BASE}/guides/${to}/`
+    write(
+      `guides/${from}/index.html`,
+      `<!DOCTYPE html>\n<html lang="en"><head><meta charset="utf-8"><title>${target.title}</title>` +
+        `<link rel="canonical" href="${url}"><meta http-equiv="refresh" content="0; url=${url}"></head>` +
+        `<body><p><a href="${url}">${target.title}</a></p></body></html>\n`,
     )
   }
 

@@ -12,12 +12,8 @@
     "free-slots-no-download",
     "slot-machine-odds-calculator",
     "video-poker",
-    "can-you-play-games-on-apple-watch",
-    "free-games-for-apple-watch",
     "cool-games-for-apple-watch",
-    "how-to-get-games-on-apple-watch",
     "which-apple-watch-do-i-have",
-    "apple-watch-games-without-iphone",
     "best-apple-watch-apps",
     "offline-slot-machine-games",
     "slots-without-real-money",
@@ -49,5 +45,11 @@
     "triple-play-video-poker",
     "lucky-crown-for-android",
     "maquinas-tragamonedas"
-  ]
+  ],
+  "redirects": {
+    "free-games-for-apple-watch": "cool-games-for-apple-watch",
+    "can-you-play-games-on-apple-watch": "cool-games-for-apple-watch",
+    "how-to-get-games-on-apple-watch": "cool-games-for-apple-watch",
+    "apple-watch-games-without-iphone": "cool-games-for-apple-watch"
+  }
 }
