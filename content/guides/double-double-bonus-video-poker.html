@@ -1,0 +1,1063 @@
+<!--
+title: Double Double Bonus Video Poker: Free Game, Hold Coach
+description: Play Double Double Bonus video poker free: four aces with a 2, 3 or 4 pay 400 per coin. A coach shows when to hold the kicker. Virtual coins only, 18+.
+date: 2027-01-02
+-->
+<link rel="canonical" href="https://luckycrown.vip/guides/double-double-bonus-video-poker/">
+<h1>Double Double Bonus Video Poker</h1>
+<p class="sub">Four aces with a 2, 3 or 4 beside them pay 400 per coin. Learn when that kicker is worth a hold.</p>
+<style>
+.vp-wide, .vp-wide *, .vp-play * { box-sizing: border-box; }
+.vp-wide { width: min(68rem, 100vw - 2.8rem); margin-left: 50%; transform: translateX(-50%); --line: rgba(255,216,74,0.22); }
+.vp-wide [hidden] { display: none !important; }
+.vp-wide button, .vp-wide select, .vp-wide input { font: inherit; }
+.vp-wide button, .vp-wide select { cursor: pointer; }
+.vp-wide :focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
+.vp-wide p { margin-bottom: 0.6rem; }
+.vp-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.vp-wide:fullscreen { width: 100%; margin: 0; transform: none; padding: 1rem; overflow: auto; background: var(--bg); }
+.vp-wide:fullscreen .vp-floor { max-width: 76rem; margin: 0 auto; }
+
+.article .sub:has(+ style) { max-width: none; margin-bottom: 1rem; }
+.vp-picks { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.4rem; margin-bottom: 0.8rem; }
+.vp-picks button { flex: none; padding: 0.3rem 0.8rem; border-radius: 999px; border: 1px solid rgba(242,193,78,0.3); background: var(--panel); color: var(--cream); font-size: 0.86rem; font-weight: 600; }
+.vp-picks button[aria-pressed=true] { background: var(--gold); border-color: var(--gold); color: #241a05; }
+
+.vp-floor { display: grid; grid-template-columns: minmax(0, 1.75fr) minmax(0, 1fr); gap: 1.2rem; align-items: start; }
+.vp-cab { padding: 0.8rem; border-radius: 18px; background: linear-gradient(180deg, #1b2a86, #0c1350 70%); border: 2px solid var(--gold); box-shadow: 0 18px 50px rgba(0,0,0,0.5); }
+.vp-pays { margin: 0 !important; font-size: 0.86rem !important; line-height: 1.2; background: #0a1046; border: 1px solid #ffd84a; font-variant-numeric: tabular-nums; }
+.vp-pays th, .vp-pays td { padding: 0.2rem 0.6rem !important; color: #ffd84a !important; border: 0 !important; font-weight: 600; }
+.vp-pays th:not(:first-child), .vp-pays td { text-align: right !important; border-left: 1px solid var(--line) !important; }
+.vp-pays thead th { color: #fff !important; font-size: 0.78rem; }
+.vp-pays .vp-on { background: #b3182a; color: #fff !important; }
+.vp-pays .vp-hit th, .vp-pays .vp-hit td { background: #ffd84a; color: #1a1400 !important; }
+.vp-pays .vp-hit .vp-on { background: #fff; color: #b3182a !important; }
+.vp-pays em { font-style: normal; }
+.vp-tools { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 0.8rem; margin: 0.55rem 0; font-size: 0.84rem; color: #cfd6ff; }
+.vp-tools output { flex: 1 1 12rem; }
+.vp-tools label { display: inline-flex; align-items: center; gap: 0.4rem; }
+.vp-wide select, .vp-wide input[type=text] { min-height: 2.1rem; padding: 0.2rem 0.5rem; border-radius: 8px; border: 1px solid rgba(255,255,255,0.4); background: #0a0c17; color: var(--cream); font-size: 0.9rem; max-width: 100%; }
+.vp-wide input[aria-invalid=true] { border-color: #ff8b7f; box-shadow: 0 0 0 1px #ff8b7f; }
+.vp-err { color: #ffb0a6 !important; font-size: 0.88rem; min-height: 0; margin: 0.4rem 0 0 !important; }
+.vp-err:empty { display: none; }
+.vp-fields { display: grid; grid-template-columns: 1fr 1fr; gap: 0.35rem 1rem; }
+.vp-fields label { display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; font-size: 0.84rem; color: #ffd84a; line-height: 1.2; }
+.vp-fields input { width: 4.6rem; text-align: right; flex: none; }
+.vp-edit { padding: 0.7rem; background: #0a1046; border: 1px solid #ffd84a; }
+.vp-row { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; margin: 0.7rem 0 0 !important; }
+.vp-btn { min-height: 2.1rem; padding: 0.25rem 0.85rem; border-radius: 999px; border: 1px solid rgba(255,255,255,0.5); background: rgba(0,0,0,0.3); color: var(--cream); font-size: 0.86rem !important; font-weight: 600; }
+.vp-btn:hover:not(:disabled):not(.vp-solid) { border-color: var(--gold-hi); color: var(--gold-hi); }
+.vp-btn:disabled { opacity: 0.45; cursor: default; }
+.vp-btn.vp-solid { background: var(--gold); border-color: var(--gold); color: #241a05; }
+.vp-wide progress { accent-color: var(--gold); width: 7rem; }
+
+.vp-cards { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0.6rem; max-width: 32rem; margin: 0 auto; }
+.vp-card { position: relative; display: block; padding: 1.35rem 0 0; border: 0; background: none; color: #15171f; text-align: left; }
+.vp-held { position: absolute; top: 0; left: 0; right: 0; text-align: center; font-size: 0.78rem; font-weight: 600; line-height: 1.25rem; color: #1a1400; background: #ffd84a; border-radius: 4px; opacity: 0; }
+.vp-card[aria-pressed=true] .vp-held { opacity: 1; }
+.vp-face { position: relative; display: block; aspect-ratio: 5 / 6.6; border-radius: 9px; background: linear-gradient(165deg, #fff, #efe9dc); box-shadow: 0 5px 12px rgba(0,0,0,0.45); overflow: hidden; }
+.vp-card[aria-pressed=true] .vp-face { box-shadow: 0 0 0 4px #ffd84a, 0 5px 12px rgba(0,0,0,0.45); }
+.vp-face b { position: absolute; top: 0.1rem; left: 0.4rem; font-family: var(--display); font-weight: 400; font-size: clamp(1.5rem, 3.4vw, 2.5rem); line-height: 1.15; letter-spacing: -0.04em; }
+.vp-face svg { position: absolute; right: 8%; bottom: 7%; width: 58%; fill: currentColor; }
+.vp-red, .vp-red .vp-face { color: #c8161f; }
+.vp-joker { color: #5a2aa0; }
+.vp-joker .vp-face b { font-size: clamp(0.72rem, 1.5vw, 1.05rem); top: 0.5rem; letter-spacing: 0; }
+.vp-wild { position: absolute; top: 0.5rem; right: 0.35rem; padding: 0 0.35rem; border-radius: 4px; background: #5a2aa0; color: #fff; font-style: normal; font-size: 0.68rem; font-weight: 600; line-height: 1.2rem; }
+.vp-done .vp-card { cursor: default; }
+.vp-in .vp-face { animation: vp-deal 0.22s ease-out both; animation-delay: calc(var(--i) * 55ms); }
+@keyframes vp-deal { from { opacity: 0; transform: translateY(-14px) rotateY(70deg); } }
+
+.vp-extra { display: grid; grid-template-columns: repeat(auto-fill, minmax(8.6rem, 1fr)); gap: 0.35rem; max-height: 13rem; overflow-y: auto; margin-bottom: 0.5rem; justify-items: center; }
+.vp-extra[data-n="3"] { grid-template-columns: 1fr 1fr; }
+.vp-line { padding: 3px; border-radius: 6px; }
+.vp-line.vp-hit { background: #ffd84a; }
+.vp-minis { display: inline-flex; gap: 2px; vertical-align: middle; }
+.vp-mini { display: inline-flex; flex-direction: column; align-items: center; justify-content: center; width: 1.5rem; height: 2rem; border-radius: 4px; background: #fbf7ec; color: #15171f; font-style: normal; line-height: 1; }
+.vp-mini b { font-size: 0.82rem; font-weight: 600; letter-spacing: -0.04em; }
+.vp-mini svg { width: 0.72rem; height: 0.72rem; fill: currentColor; }
+.vp-mini.vp-red { color: #c8161f; }
+.vp-mini.vp-dim { opacity: 0.38; }
+.vp-mini.vp-back { background: repeating-linear-gradient(45deg, #b3182a 0 4px, #7d0f1c 4px 8px); border: 2px solid #fbf7ec; }
+.vp-extra[data-n="3"] .vp-mini { width: 2rem; height: 2.7rem; }
+.vp-extra[data-n="3"] .vp-mini b { font-size: 1.05rem; }
+.vp-extra[data-n="3"] .vp-mini svg { width: 0.95rem; height: 0.95rem; }
+
+.vp-msg { min-height: 1.5em; margin: 0.55rem 0 0.5rem !important; text-align: center; font-weight: 600; }
+.vp-msg.vp-won { color: #ffd84a !important; }
+.vp-say { display: block; }
+.vp-say span { white-space: nowrap; }
+.vp-say svg { width: 0.72em; height: 0.72em; margin-left: 0.08em; fill: currentColor; }
+.vp-refill { text-align: center; margin-bottom: 0.6rem; }
+.vp-controls { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.6rem 1rem; }
+.vp-coins span, .vp-bet > span { display: block; font-size: 0.76rem; color: #cfd6ff; }
+.vp-coins output { font-family: var(--display); font-size: 1.3rem; line-height: 1.2; color: var(--gold-hi); font-variant-numeric: tabular-nums; }
+.vp-seg { display: inline-flex; border: 1px solid rgba(255,255,255,0.4); border-radius: 9px; overflow: hidden; }
+.vp-seg button { min-width: 2.1rem; min-height: 2.1rem; padding: 0.2rem 0.55rem; border: 0; background: rgba(0,0,0,0.3); color: var(--cream); font-size: 0.88rem; font-weight: 600; }
+.vp-seg button + button { border-left: 1px solid rgba(255,255,255,0.25); }
+.vp-seg button[aria-pressed=true] { background: var(--gold); color: #241a05; }
+.vp-seg button:disabled:not([aria-pressed=true]) { opacity: 0.5; cursor: default; }
+.vp-seg button:focus-visible { outline-offset: -3px; }
+.vp-go { min-width: 9.5rem; padding: 0.65rem 1.2rem; border: 0; border-radius: 999px; font-family: var(--display) !important; font-size: 1.2rem !important; color: #241a05; background: linear-gradient(180deg, var(--gold-hi), var(--gold) 45%, #d9a234); box-shadow: 0 5px 0 #8a5a12, 0 10px 20px rgba(0,0,0,0.4); }
+.vp-go:active { transform: translateY(3px); box-shadow: 0 2px 0 #8a5a12; }
+.vp-more { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 0.9rem; margin-top: 0.8rem; font-size: 0.84rem; color: #cfd6ff; }
+.vp-more label { display: inline-flex; align-items: center; gap: 0.35rem; cursor: pointer; }
+.vp-more input { width: 1.05rem; height: 1.05rem; accent-color: var(--gold); }
+.vp-keys { margin-left: auto; }
+
+.vp-side { padding: 0.9rem 1rem 1rem; border-radius: 18px; background: var(--panel); border: 1px solid rgba(242,193,78,0.25); font-size: 0.92rem; }
+.vp-side h2 { margin: 0 !important; font-size: 1.1rem !important; }
+.vp-side h3 { margin: 1rem 0 0.4rem; font-size: 0.95rem; color: var(--gold-hi); }
+.vp-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.5rem; margin-bottom: 0.7rem; }
+.vp-head .vp-seg button { font-size: 0.8rem; padding: 0.2rem 0.6rem; }
+.vp-coach { min-height: 3.2rem; }
+.vp-verdict { font-weight: 600; font-size: 1.05rem; margin-bottom: 0.4rem !important; }
+.vp-good { color: #7fdc8f !important; }
+.vp-bad { color: #ff9a8f !important; }
+.vp-side table { font-size: 0.86rem; margin-bottom: 0.6rem; }
+.vp-side th, .vp-side td { padding: 0.3rem 0.2rem; }
+.vp-side td, .vp-side th:not(:first-child) { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.vp-side tbody th { font-weight: 400; color: var(--cream); }
+.vp-compare td { font-size: 1.15rem; font-weight: 600; }
+.vp-compare small { display: block; color: var(--muted); }
+.vp-best td { color: #7fdc8f; }
+.vp-score { display: grid; grid-template-columns: repeat(3, auto); gap: 0.2rem 0.8rem; margin: 0; }
+.vp-score dt { font-size: 0.76rem; color: var(--muted); grid-row: 1; }
+.vp-score dd { font-weight: 600; font-size: 1.1rem; font-variant-numeric: tabular-nums; }
+.vp-try { display: flex; gap: 0.4rem; }
+.vp-try input { flex: 1; min-width: 0; }
+.vp-list { list-style: none; margin: 0 !important; max-height: 14rem; overflow-y: auto; }
+.vp-list li { display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; padding: 0.4rem 0; margin: 0; border-top: 1px solid rgba(242,193,78,0.15); }
+.vp-list small { display: block; color: var(--muted); font-size: 0.76rem; }
+.vp-foot { text-align: center; font-size: 0.85rem; color: var(--muted) !important; margin: 0.8rem 0 0 !important; }
+
+.vp-product { text-align: center; margin: 2.6rem 0 1rem; }
+.vp-product .stores { justify-content: center; }
+.vp-scroll { overflow-x: auto; }
+.vp-play td:not(:first-child), .vp-play th:not(:first-child) { white-space: nowrap; }
+.vp-num td:not(:first-child), .vp-num th:not(:first-child) { text-align: right; font-variant-numeric: tabular-nums; }
+.vp-hub { width: min(68rem, 100vw - 2.8rem); margin-left: 50%; transform: translateX(-50%); }
+.vp-hub td:not(:first-child), .vp-hub th:not(:first-child) { white-space: normal; }
+.vp-list2 td:first-child { display: flex; flex-wrap: wrap; align-items: center; gap: 0.3rem 0.8rem; }
+.vp-ex { margin: 0 0 1rem; padding: 1rem 1.1rem; border-radius: 14px; background: var(--panel); border: 1px solid rgba(242,193,78,0.18); }
+.vp-ex h3 { font-size: 1rem; color: var(--gold-hi); margin-bottom: 0.5rem; }
+.vp-ex p { margin: 0.6rem 0 0; font-size: 0.95rem; }
+.vp-ex dl { display: grid; grid-template-columns: 1fr 1fr; gap: 0.6rem 1.4rem; }
+.vp-ex dt { font-size: 0.82rem; color: var(--muted); margin-bottom: 0.2rem; }
+.vp-ex dd { display: flex; align-items: center; gap: 0.7rem; font-weight: 600; font-variant-numeric: tabular-nums; }
+.vp-ex .vp-win dd { color: #7fdc8f; }
+.vp-ex .vp-mini { width: 1.75rem; height: 2.35rem; }
+.vp-ex .vp-mini b { font-size: 0.95rem; }
+.vp-ex .vp-mini svg { width: 0.85rem; height: 0.85rem; }
+
+@media (min-width: 901px) {
+  .article h1:has(+ .sub + style) { font-size: 2.15rem; margin-bottom: 0.6rem; }
+  .article .crumbs { margin-bottom: 0.8rem; }
+  .vp-pays th { white-space: nowrap; }
+  .vp-pays th, .vp-pays td { padding: 0.15rem 0.6rem !important; }
+}
+@media (max-width: 900px) {
+  .vp-floor { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 700px) {
+  .vp-picks { flex-wrap: nowrap; justify-content: flex-start; overflow-x: auto; scrollbar-width: none; margin-left: -1.4rem; margin-right: -1.4rem; padding: 3px 1.4rem; }
+  .vp-hub thead { display: none; }
+  .vp-hub table, .vp-hub tbody, .vp-hub tr, .vp-hub td { display: block; }
+  .vp-hub tr { display: grid; grid-template-columns: 1fr 1fr; gap: 0.1rem 0.8rem; padding: 0.7rem 0; border-bottom: 1px solid var(--gold-dim); }
+  .vp-hub td:first-child { grid-column: 1 / -1; font-weight: 600; }
+  .vp-hub td { border: 0; padding: 0.1rem 0; text-align: left !important; }
+  .vp-hub td[data-label]::before { content: attr(data-label); display: block; font-size: 0.8rem; color: var(--muted); }
+}
+@media (max-width: 560px) {
+  .article .crumbs { margin-bottom: 0.6rem; }
+  .article h1 { margin-bottom: 0.5rem; }
+  .article .sub { font-size: 0.98rem; margin-bottom: 0.8rem; }
+  .vp-wide { width: calc(100vw - 1.2rem); }
+  .vp-picks { margin-left: -0.6rem; margin-right: -0.6rem; padding: 3px 0.6rem; }
+  .vp-cab { padding: 0.55rem; }
+  .vp-pays, .vp-pays tbody { display: block; }
+  .vp-pays thead { display: none; }
+  .vp-pays tbody { display: grid; grid-template-columns: 1fr 1fr; }
+  .vp-pays tr { display: flex; align-items: stretch; border-bottom: 1px solid var(--line); }
+  .vp-pays tr:nth-child(odd) { border-right: 1px solid var(--line); }
+  .vp-pays th { flex: 1; font-size: 0.74rem; padding: 0.22rem 0.35rem !important; }
+  .vp-pays td { display: none; }
+  .vp-pays td.vp-on { display: flex; align-items: center; justify-content: flex-end; min-width: 2.7rem; font-size: 0.78rem; padding: 0.22rem 0.35rem !important; }
+  .vp-tools output { display: none; }
+  .vp-fields { grid-template-columns: 1fr; }
+  .vp-cards { gap: 0.3rem; }
+  .vp-face { border-radius: 7px; }
+  .vp-face b { left: 0.25rem; }
+  .vp-wild { top: auto; bottom: 0.2rem; right: auto; left: 0.2rem; }
+  .vp-msg { min-height: 3em; font-size: 0.86rem; line-height: 1.5; }
+  .vp-controls .vp-go { order: 3; flex: 1 0 100%; }
+  .vp-extra { max-height: 9rem; }
+  .vp-extra[data-n="3"] .vp-mini { width: 1.75rem; height: 2.3rem; }
+  .vp-extra[data-n="3"] .vp-mini b { font-size: 0.95rem; }
+  .vp-ex dl { grid-template-columns: 1fr; }
+  .article .vp-num th, .article .vp-num td { padding: 0.45rem 0.3rem; font-size: 0.88rem; }
+  .article .vp-num th { white-space: normal; vertical-align: bottom; }
+}
+@media (hover: none) { .vp-keys { display: none; } }
+@media (prefers-reduced-motion: reduce) { .vp-in .vp-face { animation: none; } }
+</style>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="vp-s" viewBox="0 0 32 32"><path d="M16 2C12 9 3 13 3 20a6.500 6.500 0 0 0 11 4.700C13.800 27 12.500 29 10.500 30h11C19.500 29 18.200 27 18 24.700A6.500 6.500 0 0 0 29 20C29 13 20 9 16 2z"/></symbol>
+  <symbol id="vp-h" viewBox="0 0 32 32"><path d="M16 29C8 22 3 17.500 3 11a7 7 0 0 1 13-3.600A7 7 0 0 1 29 11c0 6.500-5 11-13 18z"/></symbol>
+  <symbol id="vp-d" viewBox="0 0 32 32"><path d="M16 2l10 14-10 14L6 16z"/></symbol>
+  <symbol id="vp-c" viewBox="0 0 32 32"><path d="M16 3a6.500 6.500 0 0 0-5.700 9.600A6.500 6.500 0 1 0 14 23.400C13.800 26 12.500 29 10.500 30h11c-2-1-3.300-4-3.500-6.600a6.500 6.500 0 1 0 3.700-10.800A6.500 6.500 0 0 0 16 3z"/></symbol>
+  <symbol id="vp-j" viewBox="0 0 32 32"><path d="M16 2l4 9.500L30 12l-7.700 6.500L25 29l-9-5.700L7 29l2.700-10.500L2 12l10-.5z"/></symbol>
+</svg>
+<div class="vp-wide" id="vp" data-game="ddb" data-hands="1" data-opening="As Ad Ah 3c 9d">
+  <div class="vp-picks" role="group" aria-label="Choose a game">
+    <button type="button" data-pick="jacks" aria-pressed="false">Jacks or Better</button>
+    <button type="button" data-pick="bonus" aria-pressed="false">Bonus Poker</button>
+    <button type="button" data-pick="deluxe" aria-pressed="false">Bonus Poker Deluxe</button>
+    <button type="button" data-pick="double" aria-pressed="false">Double Bonus</button>
+    <button type="button" data-pick="ddb" aria-pressed="true">Double Double Bonus</button>
+    <button type="button" data-pick="tdb" aria-pressed="false">Triple Double Bonus</button>
+    <button type="button" data-pick="aces8" aria-pressed="false">Aces and Eights</button>
+    <button type="button" data-pick="deuces" aria-pressed="false">Deuces Wild</button>
+    <button type="button" data-pick="joker" aria-pressed="false">Joker Poker</button>
+    <button type="button" data-pick="djoker" aria-pressed="false">Double Joker</button>
+    <button type="button" data-pick="triple" aria-pressed="false">Triple Play</button>
+  </div>
+  <div class="vp-floor">
+    <div class="vp-cab">
+      <table class="vp-pays" data-vp="pays"><caption class="vp-sr">Double Double Bonus pay table</caption><thead><tr><th scope="col">Hand</th><th scope="col">1 coin</th><th scope="col">2</th><th scope="col">3</th><th scope="col">4</th><th scope="col" class="vp-on">5</th></tr></thead><tbody><tr><th scope="row">Royal flush</th><td>250</td><td>500</td><td>750</td><td>1,000</td><td class="vp-on">4,000</td></tr><tr><th scope="row">Straight flush</th><td>50</td><td>100</td><td>150</td><td>200</td><td class="vp-on">250</td></tr><tr><th scope="row">Four aces with a 2, 3 or 4</th><td>400</td><td>800</td><td>1,200</td><td>1,600</td><td class="vp-on">2,000</td></tr><tr><th scope="row">Four 2s, 3s or 4s with an ace, 2, 3 or 4</th><td>160</td><td>320</td><td>480</td><td>640</td><td class="vp-on">800</td></tr><tr><th scope="row">Four aces</th><td>160</td><td>320</td><td>480</td><td>640</td><td class="vp-on">800</td></tr><tr><th scope="row">Four 2s, 3s or 4s</th><td>80</td><td>160</td><td>240</td><td>320</td><td class="vp-on">400</td></tr><tr><th scope="row">Four 5s to kings</th><td>50</td><td>100</td><td>150</td><td>200</td><td class="vp-on">250</td></tr><tr><th scope="row">Full house</th><td>9</td><td>18</td><td>27</td><td>36</td><td class="vp-on">45</td></tr><tr><th scope="row">Flush</th><td>6</td><td>12</td><td>18</td><td>24</td><td class="vp-on">30</td></tr><tr><th scope="row">Straight</th><td>4</td><td>8</td><td>12</td><td>16</td><td class="vp-on">20</td></tr><tr class="vp-hit"><th scope="row">Three of a kind</th><td>3</td><td>6</td><td>9</td><td>12</td><td class="vp-on">15</td></tr><tr><th scope="row">Two pair</th><td>1</td><td>2</td><td>3</td><td>4</td><td class="vp-on">5</td></tr><tr><th scope="row">Jacks or better</th><td>1</td><td>2</td><td>3</td><td>4</td><td class="vp-on">5</td></tr></tbody></table>
+      <div class="vp-edit" data-vp="edit" hidden>
+        <div class="vp-fields" data-vp="fields"></div>
+        <p class="vp-err" data-vp="editErr" role="alert"></p>
+        <p class="vp-row"><button type="button" class="vp-btn vp-solid" data-vp="calc">Calculate return</button><button type="button" class="vp-btn" data-vp="resetTable">Reset table</button><progress data-vp="bar" max="1" value="0" hidden aria-label="Calculating"></progress><output data-vp="calcOut"></output></p>
+      </div>
+      <div class="vp-tools"><label>Pay table <select data-vp="table"><option value="0">9/6 (98.98%)</option></select></label><button type="button" class="vp-btn" data-vp="editBtn">Edit pay table</button><output data-vp="ret">98.98% return with perfect play at 5 coins</output></div>
+      <div class="vp-extra" data-vp="extra" data-n="1" hidden></div>
+      <div class="vp-cards" data-vp="cards" role="group" aria-label="Your cards"><button type="button" class="vp-card" data-i="0" style="--i:0" aria-pressed="false" aria-label="Ace of spades"><span class="vp-held" aria-hidden="true">Held</span><span class="vp-face"><b>A</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-s"/></svg></span></button><button type="button" class="vp-card vp-red" data-i="1" style="--i:1" aria-pressed="false" aria-label="Ace of diamonds"><span class="vp-held" aria-hidden="true">Held</span><span class="vp-face"><b>A</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-d"/></svg></span></button><button type="button" class="vp-card vp-red" data-i="2" style="--i:2" aria-pressed="false" aria-label="Ace of hearts"><span class="vp-held" aria-hidden="true">Held</span><span class="vp-face"><b>A</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-h"/></svg></span></button><button type="button" class="vp-card" data-i="3" style="--i:3" aria-pressed="false" aria-label="3 of clubs"><span class="vp-held" aria-hidden="true">Held</span><span class="vp-face"><b>3</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-c"/></svg></span></button><button type="button" class="vp-card vp-red" data-i="4" style="--i:4" aria-pressed="false" aria-label="9 of diamonds"><span class="vp-held" aria-hidden="true">Held</span><span class="vp-face"><b>9</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-d"/></svg></span></button></div>
+      <p class="vp-msg" data-vp="msg" role="status" aria-live="polite">Opening hand: three of a kind already. Tap the cards to hold, then draw.</p>
+      <div class="vp-refill" data-vp="refill" hidden><button type="button" class="vp-btn vp-solid" data-vp="refill">Get 5,000 free coins</button></div>
+      <div class="vp-controls">
+        <div class="vp-coins"><span>Coins</span><output data-vp="coins">5,000</output></div>
+        <div class="vp-bet"><span>Bet per hand</span><div class="vp-seg" role="group" aria-label="Bet per hand"><button type="button" data-bet="1" aria-pressed="false">1</button><button type="button" data-bet="2" aria-pressed="false">2</button><button type="button" data-bet="3" aria-pressed="false">3</button><button type="button" data-bet="4" aria-pressed="false">4</button><button type="button" data-bet="5" aria-pressed="true">5</button></div></div>
+        <label class="vp-bet"><span>Hands</span><select data-vp="hands"><option selected>1</option><option>3</option><option>5</option><option>10</option><option>100</option></select></label>
+        <button type="button" class="vp-go" data-vp="go">Draw</button>
+      </div>
+      <div class="vp-more"><label><input type="checkbox" data-vp="fast"> Fast</label><button type="button" class="vp-btn" data-vp="best">Show best hold</button><button type="button" class="vp-btn" data-vp="full" hidden>Full screen</button><span data-vp="cost"></span><span class="vp-keys">Keys: 1 to 5 hold, Enter draws</span></div>
+    </div>
+    <div class="vp-side">
+      <div class="vp-head"><h2>Coach</h2><div class="vp-seg" role="group" aria-label="When the coach checks your hold"><button type="button" data-mode="after" aria-pressed="true">After draw</button><button type="button" data-mode="before" aria-pressed="false">Before draw</button><button type="button" data-mode="off" aria-pressed="false">Off</button></div></div>
+      <div class="vp-coach" data-vp="coach" aria-live="polite"><p>Hold, then draw. The coach compares your hold with all 32.</p></div>
+      <h3>Your score: <span data-vp="scoreName">Double Double Bonus</span></h3>
+      <dl class="vp-score"><dt>Hands played</dt><dd data-vp="played">0</dd><dt>Right holds</dt><dd data-vp="right">–</dd><dt>Coins lost to mistakes</dt><dd data-vp="lost">0.00</dd></dl>
+      <p class="vp-row"><button type="button" class="vp-btn" data-vp="resetScore">Reset score</button></p>
+      <h3><label for="vp-try">Try a hand</label></h3>
+      <form class="vp-try" data-vp="try"><input type="text" id="vp-try" data-vp="tryText" placeholder="As Kh 10d Jc 7s" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="120"><button type="submit" class="vp-btn">Deal it</button></form>
+      <p class="vp-err" data-vp="tryErr" role="alert"></p>
+      <div data-vp="mistakes" hidden><h3>Your mistakes</h3><ol class="vp-list" data-vp="list"></ol></div>
+    </div>
+  </div>
+  <p class="vp-foot">Virtual coins only, no real-money gambling, for adults 18+.</p>
+</div>
+<script type="application/json" id="vp-data">{"royalShort":250,"games":[{"id":"jacks","slug":"jacks-or-better-video-poker","name":"Jacks or Better","deck":52,"minPair":"J","rows":[["royal","Royal flush"],["sf","Straight flush"],["quads","Four of a kind"],["full","Full house"],["flush","Flush"],["straight","Straight"],["three","Three of a kind"],["two","Two pair"],["pair","Jacks or better"]],"tables":[{"name":"9/6","pays":[800,50,25,9,6,4,3,2,1],"ret":99.5439},{"name":"9/5","pays":[800,50,25,9,5,4,3,2,1],"ret":98.4498},{"name":"8/6","pays":[800,50,25,8,6,4,3,2,1],"ret":98.3927},{"name":"8/5","pays":[800,50,25,8,5,4,3,2,1],"ret":97.2984},{"name":"7/5","pays":[800,50,25,7,5,4,3,2,1],"ret":96.1472},{"name":"6/5","pays":[800,50,25,6,5,4,3,2,1],"ret":94.9961}],"opening":"Ks Qd Jc Jh 5s"},{"id":"bonus","slug":"bonus-poker-video-poker","name":"Bonus Poker","deck":52,"minPair":"J","rows":[["royal","Royal flush"],["sf","Straight flush"],["quads","Four aces","A"],["quads","Four 2s, 3s or 4s","234"],["quads","Four 5s to kings","56789TJQK"],["full","Full house"],["flush","Flush"],["straight","Straight"],["three","Three of a kind"],["two","Two pair"],["pair","Jacks or better"]],"tables":[{"name":"8/5","pays":[800,50,80,40,25,8,5,4,3,2,1],"ret":99.166}],"opening":"2s 10s Js Qh As"},{"id":"deluxe","slug":"bonus-poker-deluxe-video-poker","name":"Bonus Poker Deluxe","deck":52,"minPair":"J","rows":[["royal","Royal flush"],["sf","Straight flush"],["quads","Four of a kind"],["full","Full house"],["flush","Flush"],["straight","Straight"],["three","Three of a kind"],["two","Two pair"],["pair","Jacks or better"]],"tables":[{"name":"9/6","pays":[800,50,80,9,6,4,3,1,1],"ret":99.6417},{"name":"8/6","pays":[800,50,80,8,6,4,3,1,1],"ret":98.4928},{"name":"8/5","pays":[800,50,80,8,5,4,3,1,1],"ret":97.4009}],"opening":"Qs Qd 7c 7h 3s"},{"id":"double","slug":"double-bonus-video-poker","name":"Double Bonus","deck":52,"minPair":"J","rows":[["royal","Royal flush"],["sf","Straight flush"],["quads","Four aces","A"],["quads","Four 2s, 3s or 4s","234"],["quads","Four 5s to kings","56789TJQK"],["full","Full house"],["flush","Flush"],["straight","Straight"],["three","Three of a kind"],["two","Two pair"],["pair","Jacks or better"]],"tables":[{"name":"10/7","pays":[800,50,160,80,50,10,7,5,3,1,1],"ret":100.1725}],"opening":"As Ad Ah 9c 9s"},{"id":"ddb","slug":"double-double-bonus-video-poker","name":"Double Double Bonus","deck":52,"minPair":"J","rows":[["royal","Royal flush"],["sf","Straight flush"],["quads","Four aces with a 2, 3 or 4","A","234"],["quads","Four 2s, 3s or 4s with an ace, 2, 3 or 4","234","A234"],["quads","Four aces","A"],["quads","Four 2s, 3s or 4s","234"],["quads","Four 5s to kings","56789TJQK"],["full","Full house"],["flush","Flush"],["straight","Straight"],["three","Three of a kind"],["two","Two pair"],["pair","Jacks or better"]],"tables":[{"name":"9/6","pays":[800,50,400,160,160,80,50,9,6,4,3,1,1],"ret":98.9808}],"opening":"As Ad Ah 3c 9d"},{"id":"tdb","slug":"triple-double-bonus-video-poker","name":"Triple Double Bonus","deck":52,"minPair":"J","rows":[["royal","Royal flush"],["quads","Four aces with a 2, 3 or 4","A","234"],["quads","Four 2s, 3s or 4s with an ace, 2, 3 or 4","234","A234"],["quads","Four aces","A"],["quads","Four 2s, 3s or 4s","234"],["sf","Straight flush"],["quads","Four 5s to kings","56789TJQK"],["full","Full house"],["flush","Flush"],["straight","Straight"],["three","Three of a kind"],["two","Two pair"],["pair","Jacks or better"]],"tables":[{"name":"9/7","pays":[800,800,400,160,80,50,50,9,7,4,2,1,1],"ret":99.5778},{"name":"9/6","pays":[800,800,400,160,80,50,50,9,6,4,2,1,1],"ret":98.154},{"name":"8/5","pays":[800,800,400,160,80,50,50,8,5,4,2,1,1],"ret":95.9687}],"opening":"As Ad Ah 3c 9d"},{"id":"aces8","slug":"aces-and-eights-video-poker","name":"Aces and Eights","deck":52,"minPair":"J","rows":[["royal","Royal flush"],["quads","Four aces or 8s","A8"],["sf","Straight flush"],["quads","Four 7s","7"],["quads","Four of a kind, other ranks","234569TJQK"],["full","Full house"],["flush","Flush"],["straight","Straight"],["three","Three of a kind"],["two","Two pair"],["pair","Jacks or better"]],"tables":[{"name":"8/5","pays":[800,80,50,50,25,8,5,4,3,2,1],"ret":99.7818}],"opening":"8s 8d Ac Kh 3c"},{"id":"deuces","slug":"deuces-wild-video-poker","name":"Deuces Wild","deck":52,"deuces":true,"rows":[["royal","Natural royal flush"],["fourDeuces","Four deuces"],["wildRoyal","Wild royal flush"],["five","Five of a kind"],["sf","Straight flush"],["quads","Four of a kind"],["full","Full house"],["flush","Flush"],["straight","Straight"],["three","Three of a kind"]],"tables":[{"name":"Full pay","pays":[800,200,25,15,9,5,3,2,2,1],"ret":100.762},{"name":"Not So Ugly Ducks","pays":[800,200,25,16,10,4,4,3,2,1],"ret":99.7283}],"opening":"2c 7h 7d 9s Kc"},{"id":"joker","slug":"joker-poker-video-poker","name":"Joker Poker","deck":53,"minPair":"K","rows":[["royal","Natural royal flush"],["five","Five of a kind"],["wildRoyal","Royal flush with joker"],["sf","Straight flush"],["quads","Four of a kind"],["full","Full house"],["flush","Flush"],["straight","Straight"],["three","Three of a kind"],["two","Two pair"],["pair","Kings or better"]],"tables":[{"name":"Kings or better","pays":[800,200,100,50,20,7,5,3,2,1,1],"ret":100.6463}],"opening":"joker 8h 7h 6h Kd"},{"id":"djoker","slug":"double-joker-video-poker","name":"Double Joker","deck":54,"rows":[["royal","Natural royal flush"],["wildRoyal","Royal flush with joker"],["five","Five of a kind"],["sf","Straight flush"],["quads","Four of a kind"],["full","Full house"],["flush","Flush"],["straight","Straight"],["three","Three of a kind"],["two","Two pair"]],"tables":[{"name":"Two pair or better","pays":[800,100,50,25,9,5,4,3,2,1],"ret":99.9704}],"opening":"joker 9s 9d Ac Kh"},{"id":"triple","slug":"triple-play-video-poker","name":"Triple Play","same":"jacks","hands":3,"opening":"Kd 9d 6d 2d Qs"}]}</script>
+<script id="vp-engine">
+// Exact video poker maths. No DOM: the same text runs in the page, in a Worker, in odds.ts and in the test.
+// Card: rank * 4 + suit, rank 0 = deuce … 12 = ace, suits s h d c. 52 and 53 are jokers.
+// A "row" is a 1-based position in the game's pay table; 0 means no win.
+const RANKS = "23456789TJQKA";
+const SUITS = "shdc";
+const SUIT_NAMES = ["spades", "hearts", "diamonds", "clubs"];
+const RANK_NAMES = ["2", "3", "4", "5", "6", "7", "8", "9", "10", "jack", "queen", "king", "ace"];
+const CATS = ["pair", "two", "three", "straight", "flush", "full", "quads", "sf", "wildRoyal", "five", "fourDeuces", "royal"];
+const PAIR = 0, TWO = 1, THREE = 2, STRAIGHT = 3, FLUSH = 4, FULL = 5, QUADS = 6, SF = 7, WROYAL = 8, FIVE = 9, FOUR2 = 10, ROYAL = 11;
+
+// For a set of distinct ranks: 0 = no straight possible, 1 = fits a straight, 2 = fits ten to ace.
+const WINDOWS = [0x100f];
+for (let i = 0; i < 9; i++) WINDOWS.push(31 << i);
+const FITS = new Uint8Array(8192);
+for (let m = 0; m < 8192; m++) for (const w of WINDOWS) if ((m & ~w) === 0) FITS[m] = w === 0x1f00 ? 2 : Math.max(FITS[m], 1);
+
+const CHOOSE = Array.from({ length: 6 }, (_, k) => Float64Array.from({ length: 55 }, (_, n) => {
+  let r = 1;
+  for (let i = 0; i < k; i++) r = r * (n - i) / (i + 1);
+  return n < k ? 0 : Math.round(r);
+}));
+
+function compileGame(game) {
+  const rb = new Int32Array(54), sb = new Int32Array(54), wild = new Uint8Array(54);
+  for (let c = 0; c < 54; c++) {
+    if (c > 51 || (game.deuces && c < 4)) wild[c] = 1;
+    else { rb[c] = 1 << (c >> 2); sb[c] = 1 << (c & 3); }
+  }
+  const cat = new Uint8Array(CATS.length), quads = new Uint8Array(169);
+  game.rows.forEach(([id, , ranks, kickers], i) => {
+    if (id !== "quads") { cat[CATS.indexOf(id)] = i + 1; return; }
+    for (let r = 0; r < 13; r++) for (let k = 0; k < 13; k++) {
+      if ((!ranks || ranks.includes(RANKS[r])) && (!kickers || kickers.includes(RANKS[k])) && !(quads[r * 13 + k] && !kickers)) quads[r * 13 + k] = i + 1;
+    }
+  });
+  return { deck: game.deck, deuces: !!game.deuces, rows: game.rows.length, rb, sb, wild, cat, quads, minPair: game.minPair ? 1 << RANKS.indexOf(game.minPair) : 8192 };
+}
+
+function rowOf(s, a, b, c, d, e) {
+  const rb = s.rb, sb = s.sb, wild = s.wild, cat = s.cat;
+  let m1 = rb[a], m2, m3, m4, x = rb[b];
+  m2 = m1 & x; m1 |= x;
+  x = rb[c]; m3 = m2 & x; m2 |= m1 & x; m1 |= x;
+  x = rb[d]; m4 = m3 & x; m3 |= m2 & x; m2 |= m1 & x; m1 |= x;
+  x = rb[e]; m4 |= m3 & x; m3 |= m2 & x; m2 |= m1 & x; m1 |= x;
+  const suits = sb[a] | sb[b] | sb[c] | sb[d] | sb[e];
+  const flush = (suits & (suits - 1)) === 0;
+  const w = wild[a] + wild[b] + wild[c] + wild[d] + wild[e];
+  if (w === 0) {
+    if (m2 === 0) {
+      const f = FITS[m1];
+      if (flush) return f === 2 ? cat[ROYAL] : f ? cat[SF] : cat[FLUSH];
+      return f ? cat[STRAIGHT] : 0;
+    }
+    if (m4) return s.quads[(31 - Math.clz32(m4)) * 13 + 31 - Math.clz32(m1 ^ m4)];
+    if (m3) return m2 === m3 ? cat[THREE] : cat[FULL];
+    if (m2 & (m2 - 1)) return cat[TWO];
+    return m2 >= s.minPair ? cat[PAIR] : 0;
+  }
+  if (w > 3) return cat[FOUR2];
+  const same = (m4 ? 4 : m3 ? 3 : m2 ? 2 : 1) + w;
+  if (same > 4) return cat[FIVE];
+  const fits = m2 ? 0 : FITS[m1];
+  if (flush && fits) return fits === 2 ? cat[WROYAL] : cat[SF];
+  if (same === 4) return s.quads[0];
+  if (m2 & (m2 - 1)) return cat[FULL];
+  if (flush) return cat[FLUSH];
+  if (fits) return cat[STRAIGHT];
+  if (same === 3) return cat[THREE];
+  return m1 >= s.minPair ? cat[PAIR] : 0;
+}
+
+// Adds every possible final hand of one hold to out[row].
+function countHold(s, hand, mask, out) {
+  const h = [], rest = [];
+  for (let i = 0; i < 5; i++) if (mask >> i & 1) h.push(hand[i]);
+  for (let c = 0; c < s.deck; c++) if (!hand.includes(c)) rest.push(c);
+  const n = rest.length, [p, q, r, t] = h;
+  if (h.length === 5) out[rowOf(s, p, q, r, t, h[4])]++;
+  else if (h.length === 4) for (let a = 0; a < n; a++) out[rowOf(s, p, q, r, t, rest[a])]++;
+  else if (h.length === 3) for (let a = 0; a < n; a++) for (let b = a + 1; b < n; b++) out[rowOf(s, p, q, r, rest[a], rest[b])]++;
+  else if (h.length === 2) for (let a = 0; a < n; a++) for (let b = a + 1; b < n; b++) for (let c = b + 1; c < n; c++) out[rowOf(s, p, q, rest[a], rest[b], rest[c])]++;
+  else if (h.length === 1) for (let a = 0; a < n; a++) for (let b = a + 1; b < n; b++) for (let c = b + 1; c < n; c++) for (let d = c + 1; d < n; d++) out[rowOf(s, p, rest[a], rest[b], rest[c], rest[d])]++;
+  else for (let a = 0; a < n; a++) for (let b = a + 1; b < n; b++) for (let c = b + 1; c < n; c++) for (let d = c + 1; d < n; d++) for (let e = d + 1; e < n; e++) out[rowOf(s, rest[a], rest[b], rest[c], rest[d], rest[e])]++;
+}
+
+function analyse(s, hand) {
+  return Array.from({ length: 32 }, (_, mask) => {
+    const out = new Array(s.rows + 1).fill(0);
+    countHold(s, hand, mask, out);
+    return out;
+  });
+}
+
+// Coins paid per coin bet, by row. The royal flush pays its full prize only with five coins in.
+function coinPays(pays, royalShort, bet) {
+  return [0, bet === 5 ? pays[0] : royalShort, ...pays.slice(1)];
+}
+
+function average(counts, coin) {
+  let sum = 0, total = 0;
+  for (let i = 0; i < counts.length; i++) { sum += counts[i] * coin[i]; total += counts[i]; }
+  return sum / total;
+}
+
+// Best holds from analyse(). Holds that are equal to the last digit are all best.
+function rate(counts, coin) {
+  const ev = counts.map((c) => average(c, coin)), top = Math.max(...ev);
+  const best = ev.flatMap((v, m) => (top - v < 1e-9 ? [m] : []));
+  const size = (m) => m.toString(2).split("1").length;
+  return { ev, top, best, hold: best.reduce((a, b) => (size(b) > size(a) ? b : a)) };
+}
+
+const PARTS = Array.from({ length: 32 }, (_, m) => [0, 1, 2, 3, 4].filter((i) => m >> i & 1));
+
+// Sum of value[row] over every completion of any hold, by inclusion and exclusion over card subsets.
+function subsetSums(s, value, progress) {
+  const w = [0, 1, 2, 3, 4].map((k) => new Float64Array(CHOOSE[k][s.deck])), h = [0, 0, 0, 0, 0];
+  const index = (m) => {
+    const p = PARTS[m];
+    let at = 0;
+    for (let k = 0; k < p.length; k++) at += CHOOSE[k + 1][h[p[k]]];
+    return at;
+  };
+  for (let e = 4; e < s.deck; e++) {
+    h[4] = e;
+    for (let d = 3; d < e; d++) {
+      h[3] = d;
+      for (let c = 2; c < d; c++) {
+        h[2] = c;
+        for (let b = 1; b < c; b++) {
+          h[1] = b;
+          for (let a = 0; a < b; a++) {
+            const v = value[rowOf(s, a, b, c, d, e)];
+            if (!v) continue;
+            h[0] = a;
+            for (let m = 0; m < 31; m++) w[PARTS[m].length][index(m)] += v;
+          }
+        }
+      }
+    }
+    if (progress) progress(CHOOSE[5][e + 1] / CHOOSE[5][s.deck]);
+  }
+  return (hand, f) => {
+    for (let i = 0; i < 5; i++) h[i] = hand[i];
+    for (let m = 0; m < 31; m++) f[m] = w[PARTS[m].length][index(m)];
+    f[31] = value[rowOf(s, h[0], h[1], h[2], h[3], h[4])];
+    for (let bit = 1; bit < 32; bit <<= 1) for (let m = 0; m < 32; m++) if (!(m & bit)) f[m] -= f[m | bit];
+  };
+}
+
+// Visits one hand per suit pattern with the number of deals it stands for.
+function eachDeal(s, visit) {
+  const hand = [0, 0, 0, 0, 0];
+  for (let a = 0; a < s.deck; a++) for (let b = a + 1; b < s.deck; b++) for (let c = b + 1; c < s.deck; c++) for (let d = c + 1; d < s.deck; d++) for (let e = d + 1; e < s.deck; e++) {
+    const u = [0, 0, 0, 0];
+    hand[0] = a; hand[1] = b; hand[2] = c; hand[3] = d; hand[4] = e;
+    for (let i = 0; i < 5; i++) if (hand[i] < 52) u[hand[i] & 3] |= 1 << (hand[i] >> 2);
+    if (u[0] < u[1] || u[1] < u[2] || u[2] < u[3]) continue;
+    let weight = 24, run = 1;
+    for (let i = 1; i < 4; i++) { run = u[i] === u[i - 1] ? run + 1 : 1; weight /= run; }
+    visit(hand, weight);
+  }
+}
+
+// Return of a whole pay table with every hold played right.
+function tableReturn(s, coin, progress) {
+  const fill = subsetSums(s, coin, progress), f = new Float64Array(32);
+  let sum = 0;
+  eachDeal(s, (hand, weight) => {
+    fill(hand, f);
+    let best = 0;
+    for (let m = 0; m < 32; m++) best = Math.max(best, f[m] / CHOOSE[5 - PARTS[m].length][s.deck - 5]);
+    sum += best * weight;
+  });
+  return sum / CHOOSE[5][s.deck];
+}
+
+function cardName(c) {
+  return c > 51 ? "joker" : RANK_NAMES[c >> 2] + " of " + SUIT_NAMES[c & 3];
+}
+
+// "As Kh 10d jc 7s" → { cards } or { error } that says what to change.
+function parseHand(text, deck) {
+  const cards = [], left = String(text).toUpperCase().replace(/\uFE0F/g, "")
+    .replace(/(JOKER)|(10|[2-9TJQKA])\s*(?:OF\s+)?(SPADES?|HEARTS?|DIAMONDS?|CLUBS?|[SHDC♠♥♦♣])/g, (_, joker, rank, suit) => {
+      if (joker) cards.push(cards.includes(52) ? 53 : 52);
+      else cards.push(RANKS.indexOf(rank === "10" ? "T" : rank) * 4 + ("♠♥♦♣".includes(suit) ? "♠♥♦♣".indexOf(suit) : "SHDC".indexOf(suit[0])));
+      return " ";
+    }).replace(/[\s,;.|/-]+/g, " ").trim();
+  if (!cards.length && !left) return { error: "Type five cards, for example As Kh 10d Jc 7s." };
+  if (left) return { error: "“" + left.toLowerCase() + "” is not a card. Write a rank and a suit letter: As, Kh, 10d, Jc." };
+  const jokers = cards.filter((c) => c > 51).length;
+  if (jokers > deck - 52) return { error: deck === 52 ? "This game has no joker. Replace it with another card." : deck === 53 ? "This game has only one joker. Replace the other one." : "This game has only two jokers. Replace one." };
+  const twice = cards.find((c, i) => cards.indexOf(c) !== i);
+  if (twice !== undefined) return { error: "The " + cardName(twice) + " is in there twice. Change one of them." };
+  if (cards.length !== 5) return { error: "That is " + cards.length + (cards.length === 1 ? " card" : " cards") + ". A hand needs five." };
+  return { cards };
+}
+</script>
+<script>
+// Markup shared by the page generator and the player, so the first render and every later one match.
+const SUIT_IDS = ["s", "h", "d", "c", "j"];
+
+function cardParts(c) {
+  if (c > 51) return { rank: "JOKER", suit: "j", red: false, label: "Joker" };
+  const r = RANKS[c >> 2];
+  const name = cardName(c);
+  return { rank: r === "T" ? "10" : r, suit: SUIT_IDS[c & 3], red: (c & 3) === 1 || (c & 3) === 2, label: name[0].toUpperCase() + name.slice(1) };
+}
+
+function suitSvg(id) {
+  return '<svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-' + id + '"/></svg>';
+}
+
+// A full-size card in the player.
+function bigCard(c, i, held, wild, fresh) {
+  const p = cardParts(c);
+  return '<button type="button" class="vp-card' + (p.red ? " vp-red" : "") + (c > 51 ? " vp-joker" : "") + (fresh ? " vp-in" : "") + '" data-i="' + i + '" style="--i:' + i + '" aria-pressed="' + held + '" aria-label="' + p.label + (wild && c < 52 ? ", wild" : "") + '">' +
+    '<span class="vp-held" aria-hidden="true">Held</span><span class="vp-face"><b>' + p.rank + "</b>" + (wild ? '<i class="vp-wild">Wild</i>' : "") + suitSvg(p.suit) + "</span></button>";
+}
+
+// A row of small cards. mask marks the held ones, the rest are dimmed.
+function miniCards(cards, mask, cls) {
+  return '<span class="vp-minis' + (cls ? " " + cls : "") + '">' + cards.map((c, i) => {
+    if (c < 0) return '<i class="vp-mini vp-back"></i>';
+    const p = cardParts(c);
+    return '<i class="vp-mini' + (p.red ? " vp-red" : "") + (mask >> i & 1 ? "" : " vp-dim") + '" title="' + p.label + '"><b>' + (c > 51 ? "JK" : p.rank) + "</b>" + suitSvg(p.suit) + "</i>";
+  }).join("") + "</span>";
+}
+
+function group(n) {
+  return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+}
+
+// hits[row] counts the hands that landed on a row of the table.
+function payRows(rows, pays, royalShort, bet, hits) {
+  return "<thead><tr><th scope=\"col\">Hand</th>" + [1, 2, 3, 4, 5].map((b) => '<th scope="col"' + (b === bet ? ' class="vp-on"' : "") + ">" + b + (b === 1 ? " coin" : "") + "</th>").join("") + "</tr></thead><tbody>" +
+    rows.map((r, i) => "<tr" + (hits && hits[i + 1] ? ' class="vp-hit"' : "") + '><th scope="row">' + r[1] + (hits && hits[i + 1] > 1 ? " <em>×" + hits[i + 1] + "</em>" : "") + "</th>" +
+      [1, 2, 3, 4, 5].map((b) => "<td" + (b === bet ? ' class="vp-on"' : "") + ">" + group((i === 0 && b < 5 ? royalShort : pays[i]) * b) + "</td>").join("") + "</tr>").join("") + "</tbody>";
+}
+(() => {
+  const root = document.getElementById("vp");
+  if (!root) return;
+  const DATA = JSON.parse(document.getElementById("vp-data").textContent);
+  const $ = (k) => root.querySelector('[data-vp="' + k + '"]');
+  const KEY = "videoPoker", START = 5000, HANDS = [1, 3, 5, 10, 100];
+  const games = DATA.games.map((g) => (g.same ? { ...DATA.games.find((x) => x.id === g.same), ...g } : g));
+  const byId = (id) => games.find((g) => g.id === id);
+  const esc = (t) => String(t).replace(/[&<>"]/g, (c) => "&#" + c.charCodeAt(0) + ";");
+
+  // ---- saved state ----
+  const isInt = (v, min, max) => Number.isInteger(v) && v >= min && v <= max;
+  const goodTable = (g, t) => t && Array.isArray(t.pays) && t.pays.length === g.rows.length && t.pays.every((v) => isInt(v, 0, 10000)) && isInt(t.short, 0, 10000);
+  const load = () => {
+    const s = { coins: START, bet: 5, mode: "after", fast: false, table: {}, own: {}, score: {}, mistakes: [] };
+    let old = null;
+    try { old = JSON.parse(localStorage.getItem(KEY)); } catch (e) { /* storage is off or broken */ }
+    if (!old || typeof old !== "object") return s;
+    if (isInt(old.coins, 0, 1e12)) s.coins = old.coins;
+    if (isInt(old.bet, 1, 5)) s.bet = old.bet;
+    if (["after", "before", "off"].includes(old.mode)) s.mode = old.mode;
+    s.fast = old.fast === true;
+    for (const g of games) {
+      const own = old.own && old.own[g.id], t = old.table && old.table[g.id], sc = old.score && old.score[g.id];
+      if (goodTable(g, own)) s.own[g.id] = own;
+      if (t === "own" ? s.own[g.id] : isInt(t, 0, g.tables.length - 1)) s.table[g.id] = t;
+      if (sc && isInt(sc.n, 0, 1e9) && isInt(sc.right, 0, sc.n) && sc.lost >= 0) s.score[g.id] = sc;
+    }
+    if (Array.isArray(old.mistakes)) s.mistakes = old.mistakes.filter((m) => m && byId(m.g) && goodTable(byId(m.g), m) && isInt(m.bet, 1, 5) && isInt(m.hold, 0, 31) && m.cost >= 0 &&
+      Array.isArray(m.cards) && m.cards.length === 5 && new Set(m.cards).size === 5 && m.cards.every((c) => isInt(c, 0, byId(m.g).deck - 1))).slice(0, 50);
+    return s;
+  };
+  const S = load();
+  const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { /* storage is off */ } };
+
+  // ---- this hand ----
+  // kind: opening (paid on Draw), deal (paid on Deal), own and replay (practice, no coins)
+  const V = { game: byId(root.dataset.game), hands: Number(root.dataset.hands), phase: "dealt", kind: "opening", cards: [], held: 0, finals: [], paid: 0, judged: false, helped: false, override: null, replay: null, editing: false, seen: {} };
+
+  const baseTable = () => {
+    const t = S.table[V.game.id];
+    return t === "own" ? S.own[V.game.id] : { pays: V.game.tables[t || 0].pays, short: DATA.royalShort };
+  };
+  const table = () => V.override || baseTable();
+  const coin = (t = table(), bet = S.bet) => coinPays(t.pays, t.short, bet);
+  const cost = () => S.bet * V.hands;
+  const practice = () => V.kind === "own" || V.kind === "replay";
+
+  // ---- counting all 32 holds, off the main thread when the browser allows ----
+  const engineText = document.getElementById("vp-engine").textContent;
+  const spawn = (body) => {
+    const url = URL.createObjectURL(new Blob([engineText + "\n" + body], { type: "text/javascript" }));
+    const w = new Worker(url);
+    URL.revokeObjectURL(url);
+    return w;
+  };
+  let worker = null, ticket = 0, analysis = Promise.resolve(null);
+  const waiting = new Map();
+  const startWorker = () => {
+    try {
+      worker = spawn("onmessage = (e) => postMessage({ id: e.data.id, counts: analyse(compileGame(e.data.game), e.data.cards) });");
+      worker.onmessage = (e) => { const ok = waiting.get(e.data.id); waiting.delete(e.data.id); if (ok) ok.done(e.data.counts); };
+      worker.onerror = (e) => {
+        e.preventDefault();
+        worker = null;
+        $("calc").hidden = true;
+        for (const job of waiting.values()) slowCount(job.game, job.cards).then(job.done);
+        waiting.clear();
+      };
+    } catch (e) { worker = null; $("calc").hidden = true; }
+  };
+  const slowCount = (game, cards) => new Promise((done) => {
+    const s = compileGame(game), out = [];
+    const step = () => {
+      const row = new Array(s.rows + 1).fill(0);
+      countHold(s, cards, out.length, row);
+      out.push(row);
+      if (out.length < 32) setTimeout(step, 0); else done(out);
+    };
+    setTimeout(step, 30);
+  });
+  const count = (game, cards) => {
+    const rules = { deck: game.deck, deuces: game.deuces, minPair: game.minPair, rows: game.rows };
+    if (!worker) return slowCount(rules, cards);
+    return new Promise((done) => { const id = ++ticket; waiting.set(id, { done, game: rules, cards }); worker.postMessage({ id, game: rules, cards }); });
+  };
+
+  // ---- dealing ----
+  const pick = (n) => {
+    const box = new Uint32Array(1), limit = Math.floor(4294967296 / n) * n;
+    do crypto.getRandomValues(box); while (box[0] >= limit);
+    return box[0] % n;
+  };
+  const drawFrom = (pool, n) => {
+    const deck = pool.slice(), out = [];
+    for (let i = 0; i < n; i++) out.push(deck.splice(pick(deck.length), 1)[0]);
+    return out;
+  };
+  const fullDeck = () => Array.from({ length: V.game.deck }, (_, i) => i);
+
+  const setHand = (kind, cards) => {
+    Object.assign(V, { kind, cards, held: 0, finals: [], phase: "dealt", paid: 0, judged: false, warned: false, helped: false, serial: (V.serial || 0) + 1 });
+    if (kind !== "replay") { V.override = null; V.replay = null; }
+    analysis = count(V.game, cards);
+  };
+  const broke = () => {
+    if (S.coins >= cost()) return false;
+    say("You need " + group(cost()) + " coins for this bet. Take a free refill.");
+    $("refill").hidden = false;
+    return true;
+  };
+  const deal = () => {
+    if (broke()) return;
+    setHand("deal", drawFrom(fullDeck(), 5));
+    V.paid = cost();
+    S.coins -= V.paid;
+    save();
+    paint(true);
+    coachIdle();
+  };
+  const giveBack = () => { if (V.phase === "dealt" && V.paid) { S.coins += V.paid; V.paid = 0; } };
+
+  const judge = (counts, held) => {
+    const r = rate(counts, coin());
+    return { r, held, counts, right: r.best.includes(held), loss: Math.max(0, r.top - r.ev[held]), coin: coin(), cards: V.cards };
+  };
+  const record = (j) => {
+    V.judged = true;
+    if (V.helped) return;
+    if (V.kind === "replay") {
+      if (j.right) V.replay.fixed = true;
+    } else {
+      const s = S.score[V.game.id] || (S.score[V.game.id] = { n: 0, right: 0, lost: 0 });
+      s.n++;
+      if (j.right) s.right++;
+      else {
+        s.lost += j.loss * cost();
+        const t = table();
+        S.mistakes.unshift({ g: V.game.id, pays: t.pays, short: t.short, bet: S.bet, cards: V.cards, hold: j.held, cost: j.loss, fixed: false });
+        S.mistakes.length = Math.min(S.mistakes.length, 50);
+      }
+    }
+    save();
+    paintScore();
+  };
+
+  let busy = false;
+  const draw = async () => {
+    if (busy || V.phase !== "dealt") return;
+    if (!practice() && !V.paid && broke()) return;
+    const gate = (V.kind === "replay" && !V.helped) || (S.mode === "before" && !V.judged && !V.helped);
+    if (gate) {
+      busy = true;
+      say("Checking your hold");
+      const serial = V.serial, counts = await analysis;
+      busy = false;
+      if (serial !== V.serial) return;
+      const j = judge(counts, V.held);
+      if (V.kind !== "replay" || j.right) record(j);
+      if (!j.right) {
+        say("There is a better hold.");
+        if (V.kind === "replay") $("coach").innerHTML = '<p class="vp-verdict vp-bad">Not yet</p><p>That hold returns ' + num(j.r.ev[j.held]) + " per coin. Another one returns more. Change your hold and draw again.</p>";
+        else coachResult(j, true);
+        return;
+      }
+      coachResult(j);
+    }
+    if (V.kind === "opening" && !V.paid) { V.paid = cost(); S.coins -= V.paid; }
+    V.seen[V.game.id] = true;
+    const rest = fullDeck().filter((c) => !V.cards.includes(c)), spec = compileGame(V.game), pays = coin(), hits = {};
+    let win = 0;
+    V.finals = Array.from({ length: V.hands }, () => {
+      const fresh = drawFrom(rest, 5 - PARTS[V.held].length);
+      const cards = V.cards.map((c, i) => (V.held >> i & 1 ? c : fresh.shift()));
+      const row = rowOf(spec, ...cards);
+      if (row && pays[row]) { hits[row] = (hits[row] || 0) + 1; win += pays[row] * S.bet; }
+      return { cards, row: pays[row] ? row : 0 };
+    });
+    V.phase = "done";
+    V.hits = hits;
+    if (!practice()) S.coins += win;
+    save();
+    paint(true);
+    const names = Object.keys(hits).map((r) => V.game.rows[r - 1][1]);
+    const what = names.length === 1 ? names[0] : names.length + " different wins";
+    say(!names.length ? "No win this time." : practice() ? what + ". Practice hand, no coins at stake." : what + (V.hands > 1 ? " on " + Object.values(hits).reduce((a, b) => a + b) + " of " + V.hands + " hands" : "") + (names.length === 1 && V.hands === 1 ? " pays " : ", total ") + group(win) + (win === 1 ? " coin." : " coins."), names.length > 0);
+    if (S.mode === "off") return;
+    const serial = V.serial, counts = await analysis;
+    if (serial !== V.serial) return;
+    const j = judge(counts, V.held);
+    if (!V.judged) record(j);
+    coachResult(j);
+    sayVerdict(j);
+  };
+
+  // ---- coach ----
+  const num = (v) => (Math.round(v * 100) / 100).toFixed(2);
+  const pct = (v) => (v === 0 ? "0%" : v >= 0.01 ? (v * 100).toFixed(1) + "%" : v >= 0.0001 ? (v * 100).toFixed(2) + "%" : "under 0.01%");
+  const held = (cards, mask) => (mask ? miniCards(cards.filter((_, i) => mask >> i & 1), 31) : "<span>Nothing, five new cards</span>");
+  const coachIdle = () => {
+    $("coach").innerHTML = S.mode === "off" ? "<p>The coach is off. Hands are not scored.</p>"
+      : V.kind === "replay" ? "<p>Same five cards, same pay table. Find the hold that returns more.</p>"
+      : "<p>" + (S.mode === "before" ? "Press Draw: a wrong hold is stopped first, so you can fix it." : "Hold, then draw. The coach compares your hold with all 32.") + "</p>";
+  };
+  const coachResult = (j, stopped) => {
+    const total = (c) => c.reduce((a, b) => a + b, 0), best = j.r.hold;
+    let html = '<p class="vp-verdict ' + (j.right ? "vp-good" : "vp-bad") + '">' + (V.helped ? "Best hold shown, not scored" : j.right ? "Right hold" : stopped ? "There is a better hold" : "A better hold was there") + "</p>" +
+      '<table class="vp-compare"><thead><tr><th scope="col">Hold</th><th scope="col">Returns per coin</th></tr></thead><tbody>' +
+      '<tr><th scope="row"><small>You held</small>' + held(j.cards, j.held) + "</th><td>" + num(j.r.ev[j.held]) + "</td></tr>" +
+      (j.right ? "" : '<tr class="vp-best"><th scope="row"><small>Best hold</small>' + held(j.cards, best) + "</th><td>" + num(j.r.top) + "</td></tr>") + "</tbody></table>";
+    if (!j.right) {
+      const a = j.counts[j.held], b = j.counts[best], ta = total(a), tb = total(b);
+      const gap = a.map((_, i) => ({ i, a: a[i] / ta, b: b[i] / tb, d: Math.abs(a[i] / ta - b[i] / tb) * j.coin[i] })).filter((x) => x.i && x.d > 0).sort((x, y) => y.d - x.d).slice(0, 3);
+      html += "<p>The mistake costs " + num(j.loss) + " per coin, " + num(j.loss * cost()) + " coins at this bet.</p>" +
+        '<table class="vp-why"><thead><tr><th scope="col">What makes the difference</th><th scope="col">Yours</th><th scope="col">Best</th></tr></thead><tbody>' +
+        gap.map((x) => '<tr><th scope="row">' + V.game.rows[x.i - 1][1] + "</th><td>" + pct(x.a) + "</td><td>" + pct(x.b) + "</td></tr>").join("") + "</tbody></table>";
+    }
+    if (stopped) html += '<p class="vp-row"><button type="button" class="vp-btn vp-solid" data-do="fix">Use the best hold</button><button type="button" class="vp-btn" data-do="anyway">Draw with mine</button></p>';
+    $("coach").innerHTML = html;
+  };
+  const showBest = async () => {
+    if (V.phase !== "dealt") return;
+    const serial = V.serial, counts = await analysis;
+    if (serial !== V.serial || V.phase !== "dealt") return;
+    const j = judge(counts, rate(counts, coin()).hold);
+    if (!V.judged) V.helped = true;
+    V.held = j.held;
+    paint();
+    coachResult(j);
+  };
+
+  // ---- painting ----
+  const say = (text, won) => { const m = $("msg"); m.textContent = text; m.classList.toggle("vp-won", !!won); };
+  // The coach's verdict in one line under the cards, where a phone shows it without scrolling.
+  const sayVerdict = (j) => {
+    const best = j.cards.filter((_, i) => j.r.hold >> i & 1).map((c) => { const p = cardParts(c); return "<span>" + p.rank + (c > 51 ? "" : suitSvg(p.suit)) + "</span>"; }).join(" ");
+    $("msg").insertAdjacentHTML("beforeend", ' <span class="vp-say ' + (j.right ? "vp-good" : "vp-bad") + '">' +
+      (!j.right ? "Better hold: " + (best || "none, five new cards") + ", mistake cost " + num(j.loss * cost()) + " coins." : V.helped ? "Best hold shown, not scored." : "Right hold.") + "</span>");
+  };
+  const wildCard = (c) => c > 51 || (V.game.deuces && c < 4);
+  const paintTable = () => {
+    const t = table(), hits = V.phase === "done" ? V.hits : V.cards.length ? { [rowOf(compileGame(V.game), ...V.cards)]: 1 } : {};
+    $("pays").innerHTML = '<caption class="vp-sr">' + V.game.name + " pay table</caption>" + payRows(V.game.rows, t.pays, t.short, S.bet, hits);
+    $("pays").hidden = V.editing;
+    $("edit").hidden = !V.editing;
+    $("editBtn").textContent = V.editing ? "Done" : "Edit pay table";
+    const now = S.table[V.game.id] || 0;
+    $("table").innerHTML = V.game.tables.map((x, i) => '<option value="' + i + '"' + (i === now ? " selected" : "") + ">" + x.name + " (" + x.ret.toFixed(2) + "%)</option>").join("") +
+      (S.own[V.game.id] ? '<option value="own"' + (now === "own" ? " selected" : "") + ">Your pay table</option>" : "");
+    const own = S.own[V.game.id];
+    $("ret").textContent = V.override ? "Pay table of the replayed hand"
+      : now !== "own" ? V.game.tables[now].ret.toFixed(2) + "% return with perfect play at 5 coins"
+      : own.ret ? "Your pay table: " + own.ret.toFixed(2) + "% return with perfect play at " + own.retBet + (own.retBet === 1 ? " coin" : " coins") : "Your pay table: return not calculated yet";
+  };
+  const paintExtra = () => {
+    const box = $("extra"), n = V.hands - 1;
+    box.hidden = !n;
+    box.dataset.n = V.hands;
+    if (!n) { box.innerHTML = ""; return; }
+    const done = V.phase === "done";
+    const list = done ? V.finals.slice(1) : Array.from({ length: n }, () => ({ cards: V.cards.map((c, i) => (V.held >> i & 1 ? c : -1)), row: 0 }));
+    if (done && n > 4) list.sort((a, b) => (a.row || 99) - (b.row || 99));
+    box.innerHTML = list.map((f) => '<div class="vp-line' + (f.row ? " vp-hit" : "") + '">' + miniCards(f.cards, 31) + "</div>").join("");
+  };
+  const paint = (fresh) => {
+    const cards = V.phase === "done" ? V.finals[0].cards : V.cards;
+    const keep = V.phase === "done" ? V.held : 0;
+    const at = root.contains(document.activeElement) && document.activeElement.dataset.i;
+    $("cards").innerHTML = cards.map((c, i) => bigCard(c, i, !!(V.held >> i & 1), wildCard(c), fresh && !S.fast && !(keep >> i & 1))).join("");
+    $("cards").classList.toggle("vp-done", V.phase === "done");
+    if (at) $("cards").children[at].focus({ preventScroll: true });
+    paintExtra();
+    paintTable();
+    $("coins").textContent = group(S.coins);
+    $("go").textContent = V.phase === "done" ? "Deal" : "Draw";
+    $("best").disabled = V.phase === "done";
+    const locked = V.phase === "dealt" && V.paid > 0;
+    root.querySelectorAll("[data-bet]").forEach((b) => { b.setAttribute("aria-pressed", Number(b.dataset.bet) === S.bet); b.disabled = locked; });
+    $("hands").value = V.hands;
+    $("hands").disabled = locked;
+    $("cost").textContent = V.hands > 1 ? group(cost()) + " coins a deal" : "";
+    $("fast").checked = S.fast;
+    $("refill").hidden = locked || S.coins >= cost();
+    root.querySelectorAll("[data-pick]").forEach((b) => b.setAttribute("aria-pressed", b.dataset.pick === V.game.id));
+    root.querySelectorAll("[data-mode]").forEach((b) => b.setAttribute("aria-pressed", b.dataset.mode === S.mode));
+    if (V.phase === "dealt") {
+      const row = rowOf(compileGame(V.game), ...V.cards);
+      say((V.kind === "opening" ? "Opening hand" : V.kind === "own" ? "Your hand" : V.kind === "replay" ? "Replay" : "Your deal") + (row ? ": " + V.game.rows[row - 1][1].toLowerCase() + " already. " : ". ") + "Tap the cards to hold, then draw.");
+    }
+  };
+  const paintScore = () => {
+    const s = S.score[V.game.id] || { n: 0, right: 0, lost: 0 };
+    $("scoreName").textContent = V.game.name;
+    $("played").textContent = group(s.n);
+    $("right").textContent = s.n ? Math.round(100 * s.right / s.n) + "%" : "–";
+    $("lost").textContent = num(s.lost);
+    $("mistakes").hidden = !S.mistakes.length;
+    $("list").innerHTML = S.mistakes.map((m, i) => "<li><div>" + miniCards(m.cards, m.hold) + "<small>" + byId(m.g).name + ", cost " + num(m.cost) + " per coin</small></div>" +
+      '<button type="button" class="vp-btn" data-replay="' + i + '">' + (m.fixed ? "Fixed, replay" : "Replay") + "</button></li>").join("");
+  };
+
+  // ---- pay table editor ----
+  const paintEditor = () => {
+    const t = baseTable();
+    const field = (i, name, v) => "<label><span>" + name + '</span><input type="text" inputmode="numeric" autocomplete="off" data-pay="' + i + '" value="' + group(v) + '"></label>';
+    $("fields").innerHTML = V.game.rows.map((r, i) => field(i, i ? r[1] : r[1] + ", 5 coins", t.pays[i]) + (i ? "" : field("short", r[1] + ", 1 to 4 coins", t.short))).join("");
+    $("editErr").textContent = "";
+    $("calcOut").textContent = "";
+  };
+  let calc = null;
+  const stopCalc = () => { if (calc) calc.terminate(); calc = null; $("calc").textContent = "Calculate return"; $("bar").hidden = true; };
+  const readEditor = () => {
+    const pays = [], bad = [];
+    let short = 0;
+    $("fields").querySelectorAll("input").forEach((el) => {
+      const raw = el.value.replace(/[\s,]/g, ""), v = Number(raw), ok = /^\d+$/.test(raw) && v <= 10000;
+      el.setAttribute("aria-invalid", !ok);
+      if (!ok) bad.push(el.previousSibling.textContent);
+      if (el.dataset.pay === "short") short = v; else pays[el.dataset.pay] = v;
+    });
+    stopCalc();
+    $("calcOut").textContent = "";
+    $("editErr").textContent = bad.length ? bad[0] + ": type a whole number from 0 to 10,000." : "";
+    if (bad.length) return false;
+    V.override = null;
+    S.own[V.game.id] = { pays, short };
+    S.table[V.game.id] = "own";
+    save();
+    paintTable();
+    return true;
+  };
+  const runCalc = () => {
+    if (calc) { stopCalc(); return; }
+    if ($("editErr").textContent) return;
+    const t = baseTable(), id = V.game.id, bet = S.bet;
+    const done = (e) => {
+      if (e.data.part !== undefined) { $("bar").value = e.data.part; return; }
+      stopCalc();
+      const text = (100 * e.data.ret).toFixed(2) + "%";
+      const now = S.table[id];
+      if (now === "own") { S.own[id].ret = 100 * e.data.ret; S.own[id].retBet = bet; save(); }
+      if (V.game.id === id) { $("calcOut").textContent = "Return with perfect play at " + bet + (bet === 1 ? " coin: " : " coins: ") + text; paintTable(); }
+    };
+    calc = spawn("onmessage = (e) => postMessage({ ret: tableReturn(compileGame(e.data.game), e.data.coin, (part) => postMessage({ part })) });");
+    calc.onmessage = done;
+    calc.onerror = (e) => { e.preventDefault(); stopCalc(); $("calcOut").textContent = "This browser could not finish the calculation."; };
+    $("calc").textContent = "Cancel";
+    $("bar").value = 0;
+    $("bar").hidden = false;
+    calc.postMessage({ game: { deck: V.game.deck, deuces: V.game.deuces, minPair: V.game.minPair, rows: V.game.rows }, coin: coin(t, bet) });
+  };
+
+  // ---- actions ----
+  const refresh = (fresh) => { paint(fresh); coachIdle(); paintScore(); };
+  const choose = (id) => {
+    if (id === V.game.id) return;
+    giveBack();
+    stopCalc();
+    const next = byId(id), same = V.kind === "own" && V.cards.every((c) => c < next.deck) ? V.cards : null;
+    if (next.hands) V.hands = next.hands;
+    else if (V.game.hands) V.hands = 1;
+    V.game = next;
+    V.editing = false;
+    V.override = null;
+    if (same) setHand("own", same);
+    else setHand("opening", V.seen[id] ? drawFrom(fullDeck(), 5) : parseHand(next.opening, next.deck).cards);
+    save();
+    refresh(true);
+  };
+  const toggle = (i) => {
+    if (V.phase !== "dealt" || busy) return;
+    V.held ^= 1 << i;
+    const b = $("cards").children[i];
+    b.setAttribute("aria-pressed", !!(V.held >> i & 1));
+    paintExtra();
+  };
+  const go = () => (V.phase === "done" ? deal() : draw());
+  const replay = (i) => {
+    const m = S.mistakes[i];
+    giveBack();
+    stopCalc();
+    if (V.game.id !== m.g) { V.game = byId(m.g); V.hands = V.game.hands || 1; }
+    V.editing = false;
+    S.bet = m.bet;
+    setHand("replay", m.cards);
+    V.replay = m;
+    V.override = { pays: m.pays, short: m.short };
+    save();
+    refresh(true);
+    $("cards").scrollIntoView({ block: "center", behavior: "smooth" });
+  };
+
+  root.addEventListener("click", (e) => {
+    const b = e.target.closest("button");
+    if (!b) return;
+    const d = b.dataset;
+    // After a mouse click the keyboard belongs to the game again.
+    if (e.detail && !d.i) b.blur();
+    if (d.i) toggle(Number(d.i));
+    else if (d.pick) choose(d.pick);
+    else if (d.bet) { S.bet = Number(d.bet); save(); paint(); }
+    else if (d.mode) { S.mode = d.mode; save(); paint(); if (V.phase === "dealt") coachIdle(); }
+    else if (d.replay) replay(Number(d.replay));
+    else if (d.do === "fix") { showBest().then(draw); }
+    else if (d.do === "anyway") draw();
+    else if (d.vp === "go") go();
+    else if (d.vp === "best") showBest();
+    else if (d.vp === "refill") { S.coins += START; save(); paint(); say(group(START) + " free coins added."); }
+    else if (d.vp === "editBtn") { V.editing = !V.editing; if (V.editing) paintEditor(); else stopCalc(); paintTable(); }
+    else if (d.vp === "calc") runCalc();
+    else if (d.vp === "resetTable") {
+      stopCalc();
+      delete S.own[V.game.id];
+      S.table[V.game.id] = 0;
+      V.override = null;
+      save();
+      paintEditor();
+      paintTable();
+    }
+    else if (d.vp === "resetScore") { delete S.score[V.game.id]; S.mistakes = S.mistakes.filter((m) => m.g !== V.game.id); save(); paintScore(); }
+    else if (d.vp === "full") { if (document.fullscreenElement) document.exitFullscreen(); else root.requestFullscreen(); }
+  });
+  $("fields").addEventListener("input", readEditor);
+  $("table").addEventListener("change", (e) => { S.table[V.game.id] = e.target.value === "own" ? "own" : Number(e.target.value); V.override = null; stopCalc(); save(); if (V.editing) paintEditor(); paintTable(); });
+  $("hands").addEventListener("change", (e) => { V.hands = Number(e.target.value); paint(); });
+  $("fast").addEventListener("change", (e) => { S.fast = e.target.checked; save(); });
+  $("try").addEventListener("submit", (e) => {
+    e.preventDefault();
+    const r = parseHand($("tryText").value, V.game.deck);
+    $("tryErr").textContent = r.error || "";
+    $("tryText").setAttribute("aria-invalid", !!r.error);
+    if (r.error) return;
+    giveBack();
+    setHand("own", r.cards);
+    save();
+    refresh(true);
+    $("tryText").blur();
+    $("cards").scrollIntoView({ block: "nearest", behavior: "smooth" });
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.ctrlKey || e.metaKey || e.altKey || e.repeat) return;
+    const t = e.target, card = t.closest && t.closest(".vp-card");
+    if (!card && t.closest && t.closest("a, button, input, select, textarea, summary")) {
+      if (!(t.closest("#vp") && t.closest("button") && /^[1-5]$/.test(e.key))) return;
+    }
+    const box = $("cards").getBoundingClientRect();
+    if (box.bottom < 0 || box.top > innerHeight) return;
+    if (/^[1-5]$/.test(e.key)) { toggle(Number(e.key) - 1); e.preventDefault(); }
+    else if (e.key === "Enter" || (e.key === " " && !(card && card.matches(":focus-visible")))) { go(); e.preventDefault(); }
+  });
+  if (root.requestFullscreen && document.fullscreenEnabled) {
+    $("full").hidden = false;
+    document.addEventListener("fullscreenchange", () => { $("full").textContent = document.fullscreenElement ? "Exit full screen" : "Full screen"; });
+  }
+
+  const row = root.querySelector(".vp-picks"), mine = row.querySelector("[aria-pressed=true]");
+  row.scrollLeft = mine.offsetLeft - (row.clientWidth - mine.offsetWidth) / 2;
+  startWorker();
+  setHand("opening", parseHand(root.dataset.opening, V.game.deck).cards);
+  refresh();
+})();
+</script>
+<section class="vp-product">
+  <div class="watch tilt" style="max-width:220px;margin:0 auto 1.6rem">
+    <img src="https://luckycrown.vip/shots/en/02-wild-diamonds.webp" alt="A 3×3 slot on a watch: diamond, wild crown, diamond across the top row pays 175 coins" width="422" height="514" loading="lazy">
+  </div>
+  <h2>Got a watch? Play slots on your wrist</h2>
+  <p>88 Blessings is a 3×3 slot you spin with the Digital Crown on Apple Watch. Lucky Crown puts 3 reels and 5 paylines on Wear OS watches. On the watch you play slots, not video poker: free to download, no ads, no phone needed nearby.</p>
+  <p class="stores">
+    <a class="btn" href="{{appstore}}" rel="noopener">&#63743; 88 Blessings for Apple Watch</a>
+    <a class="btn btn-ghost" href="{{googleplay}}" rel="noopener"><svg class="play-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3l13 9-13 9V3zm14.7 6.6L21 12l-2.3 2.4L16 12l2.7-2.4z"/></svg> Lucky Crown for Wear OS</a>
+  </p>
+</section>
+<div class="vp-play">
+<h2>Double Double Bonus strategy: the right holds in order</h2>
+<p>Start at the top and hold the first line your five cards fit. If two holds fit the same line, keep the higher cards. A royal flush, a straight flush and four of a kind always stay, together with a kicker that pays, so the list starts below them. High cards are jacks to aces. “3 ways” means the cards fit three different straights or straight flushes.</p>
+<p>This list picks the best hold on 97.7% of deals and returns 98.84%. Perfect play returns 98.98%.</p>
+<div class="vp-scroll"><table class="vp-num vp-list2"><thead><tr><th scope="col">Hold</th><th scope="col">Comes up</th><th scope="col">Returns per coin</th></tr></thead><tbody>
+<tr><td><span class="vp-minis"><i class="vp-mini" title="10 of spades"><b>10</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-s"/></svg></i><i class="vp-mini" title="Jack of spades"><b>J</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-s"/></svg></i><i class="vp-mini" title="King of spades"><b>K</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-s"/></svg></i><i class="vp-mini" title="Ace of spades"><b>A</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-s"/></svg></i></span><span>Four to a royal flush</span></td><td>1 in 2,777</td><td>18.70</td></tr>
+<tr><td><span class="vp-minis"><i class="vp-mini" title="Ace of spades"><b>A</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-s"/></svg></i><i class="vp-mini vp-red" title="Ace of hearts"><b>A</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-h"/></svg></i><i class="vp-mini vp-red" title="Ace of diamonds"><b>A</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-d"/></svg></i></span><span>Three of a kind: aces</span></td><td>1 in 576</td><td>12.60</td></tr>
+<tr><td><span class="vp-minis"><i class="vp-mini" title="5 of spades"><b>5</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-s"/></svg></i><i class="vp-mini vp-red" title="5 of diamonds"><b>5</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-d"/></svg></i><i class="vp-mini" title="5 of clubs"><b>5</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-c"/></svg></i><i class="vp-mini" title="Ace of spades"><b>A</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-s"/></svg></i><i class="vp-mini vp-red" title="Ace of hearts"><b>A</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-h"/></svg></i></span><span>Full house</span></td><td>1 in 752</td><td>9.00</td></tr>
+<tr><td><span class="vp-minis"><i class="vp-mini" title="3 of spades"><b>3</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-s"/></svg></i><i class="vp-mini vp-red" title="3 of hearts"><b>3</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-h"/></svg></i><i class="vp-mini vp-red" title="3 of diamonds"><b>3</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-d"/></svg></i></span><span>Three of a kind: 2s to 4s</span></td><td>1 in 205</td><td>7.49</td></tr>
+<tr><td><span class="vp-minis"><i class="vp-mini" title="2 of spades"><b>2</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-s"/></svg></i><i class="vp-mini" title="6 of spades"><b>6</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-s"/></svg></i><i class="vp-mini" title="7 of spades"><b>7</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-s"/></svg></i><i class="vp-mini" title="Jack of spades"><b>J</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-s"/></svg></i><i class="vp-mini" title="Queen of spades"><b>Q</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-s"/></svg></i></span><span>Flush</span></td><td>1 in 525</td><td>6.00</td></tr>
+<tr><td><span class="vp-minis"><i class="vp-mini" title="9 of spades"><b>9</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-s"/></svg></i><i class="vp-mini vp-red" title="9 of hearts"><b>9</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-h"/></svg></i><i class="vp-mini vp-red" title="9 of diamonds"><b>9</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-d"/></svg></i></span><span>Three of a kind: 5s to kings</span></td><td>1 in 68</td><td>5.37</td></tr>
+<tr><td><span class="vp-minis"><i class="vp-mini vp-red" title="2 of hearts"><b>2</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-h"/></svg></i><i class="vp-mini vp-red" title="3 of diamonds"><b>3</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-d"/></svg></i><i class="vp-mini vp-red" title="4 of hearts"><b>4</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-h"/></svg></i><i class="vp-mini" title="5 of spades"><b>5</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-s"/></svg></i><i class="vp-mini" title="Ace of spades"><b>A</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-s"/></svg></i></span><span>Straight</span></td><td>1 in 257</td><td>4.00</td></tr>
+<tr><td><span class="vp-minis"><i class="vp-mini vp-red" title="6 of hearts"><b>6</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-h"/></svg></i><i class="vp-mini vp-red" title="7 of hearts"><b>7</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-h"/></svg></i><i class="vp-mini vp-red" title="8 of hearts"><b>8</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-h"/></svg></i><i class="vp-mini vp-red" title="9 of hearts"><b>9</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-h"/></svg></i></span><span>Four to a straight flush, 2 ways</span></td><td>1 in 2,461</td><td>3.56</td></tr>
+<tr><td><span class="vp-minis"><i class="vp-mini" title="9 of spades"><b>9</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-s"/></svg></i><i class="vp-mini" title="10 of spades"><b>10</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-s"/></svg></i><i class="vp-mini" title="Jack of spades"><b>J</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-s"/></svg></i><i class="vp-mini" title="King of spades"><b>K</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-s"/></svg></i></span><span>Four to a straight flush, 1 way</span></td><td>1 in 645</td><td>2.38</td></tr>
+<tr><td><span class="vp-minis"><i class="vp-mini" title="Ace of spades"><b>A</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-s"/></svg></i><i class="vp-mini vp-red" title="Ace of hearts"><b>A</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-h"/></svg></i></span><span>Pair: aces</span></td><td>1 in 25</td><td>1.92</td></tr>
+<tr><td><span class="vp-minis"><i class="vp-mini" title="8 of spades"><b>8</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-s"/></svg></i><i class="vp-mini vp-red" title="8 of diamonds"><b>8</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-d"/></svg></i><i class="vp-mini" title="King of spades"><b>K</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-s"/></svg></i><i class="vp-mini vp-red" title="King of hearts"><b>K</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-h"/></svg></i></span><span>Two pair</span></td><td>1 in 25</td><td>1.68</td></tr>
+<tr><td><span class="vp-minis"><i class="vp-mini vp-red" title="King of hearts"><b>K</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-h"/></svg></i><i class="vp-mini vp-red" title="King of diamonds"><b>K</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-d"/></svg></i></span><span>High pair: jacks to kings</span></td><td>1 in 10</td><td>1.45</td></tr>
+<tr><td><span class="vp-minis"><i class="vp-mini" title="10 of spades"><b>10</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-s"/></svg></i><i class="vp-mini" title="Jack of spades"><b>J</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-s"/></svg></i><i class="vp-mini" title="Queen of spades"><b>Q</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-s"/></svg></i></span><span>Three to a royal flush</span></td><td>1 in 92</td><td>1.37</td></tr>
+<tr><td><span class="vp-minis"><i class="vp-mini" title="2 of spades"><b>2</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-s"/></svg></i><i class="vp-mini" title="3 of spades"><b>3</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-s"/></svg></i><i class="vp-mini" title="8 of spades"><b>8</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-s"/></svg></i><i class="vp-mini" title="Queen of spades"><b>Q</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-s"/></svg></i></span><span>Four to a flush</span></td><td>1 in 30</td><td>1.22</td></tr>
+<tr><td><span class="vp-minis"><i class="vp-mini vp-red" title="10 of hearts"><b>10</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-h"/></svg></i><i class="vp-mini vp-red" title="Jack of hearts"><b>J</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-h"/></svg></i><i class="vp-mini" title="Queen of spades"><b>Q</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-s"/></svg></i><i class="vp-mini" title="King of spades"><b>K</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-s"/></svg></i></span><span>Four to a straight, open at both ends (3 high cards)</span></td><td>1 in 436</td><td>0.87</td></tr>
+<tr><td><span class="vp-minis"><i class="vp-mini" title="2 of spades"><b>2</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-s"/></svg></i><i class="vp-mini vp-red" title="2 of hearts"><b>2</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-h"/></svg></i></span><span>Low pair: 2s to 4s</span></td><td>1 in 11</td><td>0.87</td></tr>
+<tr><td><span class="vp-minis"><i class="vp-mini vp-red" title="9 of diamonds"><b>9</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-d"/></svg></i><i class="vp-mini" title="10 of spades"><b>10</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-s"/></svg></i><i class="vp-mini vp-red" title="Jack of hearts"><b>J</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-h"/></svg></i><i class="vp-mini" title="Queen of spades"><b>Q</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-s"/></svg></i></span><span>Four to a straight, open at both ends (2 high cards)</span></td><td>1 in 368</td><td>0.81</td></tr>
+<tr><td><span class="vp-minis"><i class="vp-mini" title="8 of spades"><b>8</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-s"/></svg></i><i class="vp-mini vp-red" title="9 of diamonds"><b>9</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-d"/></svg></i><i class="vp-mini vp-red" title="10 of hearts"><b>10</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-h"/></svg></i><i class="vp-mini" title="Jack of spades"><b>J</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-s"/></svg></i></span><span>Four to a straight, open at both ends (1 high card)</span></td><td>1 in 335</td><td>0.74</td></tr>
+<tr><td><span class="vp-minis"><i class="vp-mini" title="5 of spades"><b>5</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-s"/></svg></i><i class="vp-mini vp-red" title="5 of diamonds"><b>5</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-d"/></svg></i></span><span>Low pair: 5s to 10s</span></td><td>1 in 5.3</td><td>0.73</td></tr>
+<tr><td><span class="vp-minis"><i class="vp-mini" title="3 of spades"><b>3</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-s"/></svg></i><i class="vp-mini vp-red" title="4 of diamonds"><b>4</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-d"/></svg></i><i class="vp-mini" title="5 of spades"><b>5</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-s"/></svg></i><i class="vp-mini vp-red" title="6 of hearts"><b>6</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-h"/></svg></i></span><span>Four to a straight, open at both ends (no high cards)</span></td><td>1 in 65</td><td>0.68</td></tr>
+<tr><td><span class="vp-minis"><i class="vp-mini" title="Jack of spades"><b>J</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-s"/></svg></i><i class="vp-mini" title="King of spades"><b>K</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-s"/></svg></i></span><span>Two suited high cards</span></td><td>1 in 30</td><td>0.55</td></tr>
+<tr><td><span class="vp-minis"><i class="vp-mini" title="Jack of spades"><b>J</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-s"/></svg></i><i class="vp-mini" title="Ace of spades"><b>A</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-s"/></svg></i></span><span>Two suited high cards, one an ace</span></td><td>1 in 29</td><td>0.54</td></tr>
+<tr><td><span class="vp-minis"><i class="vp-mini" title="9 of clubs"><b>9</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-c"/></svg></i><i class="vp-mini vp-red" title="Jack of diamonds"><b>J</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-d"/></svg></i><i class="vp-mini vp-red" title="Queen of hearts"><b>Q</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-h"/></svg></i><i class="vp-mini" title="King of spades"><b>K</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-s"/></svg></i></span><span>Four to a straight, one gap (3 high cards)</span></td><td>1 in 224</td><td>0.53</td></tr>
+<tr><td><span class="vp-minis"><i class="vp-mini" title="2 of spades"><b>2</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-s"/></svg></i><i class="vp-mini" title="4 of spades"><b>4</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-s"/></svg></i><i class="vp-mini" title="Ace of spades"><b>A</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-s"/></svg></i></span><span>Three to a straight flush, 1 way (1 high card)</span></td><td>1 in 146</td><td>0.51</td></tr>
+<tr><td><span class="vp-minis"><i class="vp-mini vp-red" title="2 of diamonds"><b>2</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-d"/></svg></i><i class="vp-mini vp-red" title="3 of diamonds"><b>3</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-d"/></svg></i><i class="vp-mini vp-red" title="4 of diamonds"><b>4</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-d"/></svg></i></span><span>Three to a straight flush, 2 ways (no high cards)</span></td><td>1 in 167</td><td>0.51</td></tr>
+<tr><td><span class="vp-minis"><i class="vp-mini vp-red" title="Jack of diamonds"><b>J</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-d"/></svg></i><i class="vp-mini vp-red" title="Queen of hearts"><b>Q</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-h"/></svg></i><i class="vp-mini" title="King of spades"><b>K</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-s"/></svg></i></span><span>King, queen and jack, mixed suits</span></td><td>1 in 298</td><td>0.49</td></tr>
+<tr><td><span class="vp-minis"><i class="vp-mini" title="8 of spades"><b>8</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-s"/></svg></i><i class="vp-mini vp-red" title="9 of diamonds"><b>9</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-d"/></svg></i><i class="vp-mini vp-red" title="Jack of hearts"><b>J</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-h"/></svg></i><i class="vp-mini" title="Queen of spades"><b>Q</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-s"/></svg></i></span><span>Four to a straight, one gap (2 high cards)</span></td><td>1 in 147</td><td>0.47</td></tr>
+<tr><td><span class="vp-minis"><i class="vp-mini" title="Ace of spades"><b>A</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-s"/></svg></i></span><span>One ace</span></td><td>1 in 8.1</td><td>0.46</td></tr>
+<tr><td><span class="vp-minis"><i class="vp-mini vp-red" title="Jack of hearts"><b>J</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-h"/></svg></i><i class="vp-mini" title="King of spades"><b>K</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-s"/></svg></i></span><span>Two high cards below an ace, mixed suits</span></td><td>1 in 16</td><td>0.45</td></tr>
+<tr><td><span class="vp-minis"><i class="vp-mini" title="10 of spades"><b>10</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-s"/></svg></i><i class="vp-mini" title="Jack of spades"><b>J</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-s"/></svg></i></span><span>Two to a royal flush: 10 with a jack</span></td><td>1 in 261</td><td>0.46</td></tr>
+<tr><td><span class="vp-minis"><i class="vp-mini" title="10 of spades"><b>10</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-s"/></svg></i><i class="vp-mini" title="Queen of spades"><b>Q</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-s"/></svg></i></span><span>Two to a royal flush: 10 with a queen</span></td><td>1 in 236</td><td>0.44</td></tr>
+<tr><td><span class="vp-minis"><i class="vp-mini" title="King of spades"><b>K</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-s"/></svg></i></span><span>One high card: jacks to kings</span></td><td>1 in 8.4</td><td>0.43</td></tr>
+<tr><td><span class="vp-minis"><i class="vp-mini vp-red" title="3 of diamonds"><b>3</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-d"/></svg></i><i class="vp-mini vp-red" title="4 of hearts"><b>4</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-h"/></svg></i><i class="vp-mini vp-red" title="6 of hearts"><b>6</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-h"/></svg></i><i class="vp-mini" title="7 of spades"><b>7</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-s"/></svg></i></span><span>Four to a straight, one gap (no high cards)</span></td><td>1 in 71</td><td>0.34</td></tr>
+<tr><td><span>Nothing: draw five new cards</span></td><td>1 in 47</td><td>0.32</td></tr>
+</tbody></table></div>
+<h2>Hands that change from Jacks or Better</h2>
+<p>Two pair pays 1 and aces pay a lot, so a pair of aces gains on almost everything. The number beside each hold is its average return per coin in Double Double Bonus.</p>
+<article class="vp-ex">
+  <p style="margin:0 0 0.8rem"><span class="vp-minis"><i class="vp-mini" title="5 of spades"><b>5</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-s"/></svg></i><i class="vp-mini vp-red" title="5 of hearts"><b>5</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-h"/></svg></i><i class="vp-mini" title="Ace of spades"><b>A</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-s"/></svg></i><i class="vp-mini vp-red" title="Ace of hearts"><b>A</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-h"/></svg></i><i class="vp-mini vp-red" title="Ace of diamonds"><b>A</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-d"/></svg></i></span></p>
+  <dl><div><dt>Jacks or Better hold</dt><dd><span class="vp-minis"><i class="vp-mini" title="5 of spades"><b>5</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-s"/></svg></i><i class="vp-mini vp-red" title="5 of hearts"><b>5</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-h"/></svg></i><i class="vp-mini" title="Ace of spades"><b>A</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-s"/></svg></i><i class="vp-mini vp-red" title="Ace of hearts"><b>A</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-h"/></svg></i><i class="vp-mini vp-red" title="Ace of diamonds"><b>A</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-d"/></svg></i></span> 9.00</dd></div><div class="vp-win"><dt>Double Double Bonus hold</dt><dd><span class="vp-minis"><i class="vp-mini" title="Ace of spades"><b>A</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-s"/></svg></i><i class="vp-mini vp-red" title="Ace of hearts"><b>A</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-h"/></svg></i><i class="vp-mini vp-red" title="Ace of diamonds"><b>A</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-d"/></svg></i></span> 12.72</dd></div></dl>
+  <p>Break the full house. Four aces pay 160, or 400 with a 2, 3 or 4.</p>
+</article>
+<article class="vp-ex">
+  <p style="margin:0 0 0.8rem"><span class="vp-minis"><i class="vp-mini" title="2 of spades"><b>2</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-s"/></svg></i><i class="vp-mini" title="5 of spades"><b>5</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-s"/></svg></i><i class="vp-mini vp-red" title="5 of hearts"><b>5</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-h"/></svg></i><i class="vp-mini" title="Ace of spades"><b>A</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-s"/></svg></i><i class="vp-mini vp-red" title="Ace of hearts"><b>A</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-h"/></svg></i></span></p>
+  <dl><div><dt>Jacks or Better hold</dt><dd><span class="vp-minis"><i class="vp-mini" title="5 of spades"><b>5</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-s"/></svg></i><i class="vp-mini vp-red" title="5 of hearts"><b>5</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-h"/></svg></i><i class="vp-mini" title="Ace of spades"><b>A</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-s"/></svg></i><i class="vp-mini vp-red" title="Ace of hearts"><b>A</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-h"/></svg></i></span> 1.68</dd></div><div class="vp-win"><dt>Double Double Bonus hold</dt><dd><span class="vp-minis"><i class="vp-mini" title="Ace of spades"><b>A</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-s"/></svg></i><i class="vp-mini vp-red" title="Ace of hearts"><b>A</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-h"/></svg></i></span> 1.92</dd></div></dl>
+  <p>Two pair pays only 1. Keep the aces and drop the 5s.</p>
+</article>
+<article class="vp-ex">
+  <p style="margin:0 0 0.8rem"><span class="vp-minis"><i class="vp-mini" title="2 of spades"><b>2</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-s"/></svg></i><i class="vp-mini" title="Ace of spades"><b>A</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-s"/></svg></i><i class="vp-mini vp-red" title="Ace of hearts"><b>A</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-h"/></svg></i><i class="vp-mini vp-red" title="Ace of diamonds"><b>A</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-d"/></svg></i><i class="vp-mini" title="Ace of clubs"><b>A</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-c"/></svg></i></span></p>
+  <dl><div><dt>Without the kicker</dt><dd><span class="vp-minis"><i class="vp-mini" title="Ace of spades"><b>A</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-s"/></svg></i><i class="vp-mini vp-red" title="Ace of hearts"><b>A</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-h"/></svg></i><i class="vp-mini vp-red" title="Ace of diamonds"><b>A</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-d"/></svg></i><i class="vp-mini" title="Ace of clubs"><b>A</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-c"/></svg></i></span> 216.17</dd></div><div class="vp-win"><dt>Double Double Bonus hold</dt><dd><span class="vp-minis"><i class="vp-mini" title="2 of spades"><b>2</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-s"/></svg></i><i class="vp-mini" title="Ace of spades"><b>A</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-s"/></svg></i><i class="vp-mini vp-red" title="Ace of hearts"><b>A</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-h"/></svg></i><i class="vp-mini vp-red" title="Ace of diamonds"><b>A</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-d"/></svg></i><i class="vp-mini" title="Ace of clubs"><b>A</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-c"/></svg></i></span> 400.00</dd></div></dl>
+  <p>Keep the 2 as well: the kicker is what turns 160 into 400.</p>
+</article>
+<article class="vp-ex">
+  <p style="margin:0 0 0.8rem"><span class="vp-minis"><i class="vp-mini vp-red" title="5 of hearts"><b>5</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-h"/></svg></i><i class="vp-mini" title="6 of spades"><b>6</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-s"/></svg></i><i class="vp-mini vp-red" title="7 of hearts"><b>7</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-h"/></svg></i><i class="vp-mini vp-red" title="Jack of hearts"><b>J</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-h"/></svg></i><i class="vp-mini" title="Ace of spades"><b>A</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-s"/></svg></i></span></p>
+  <dl><div><dt>Jacks or Better hold</dt><dd><span class="vp-minis"><i class="vp-mini vp-red" title="Jack of hearts"><b>J</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-h"/></svg></i><i class="vp-mini" title="Ace of spades"><b>A</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-s"/></svg></i></span> 0.44</dd></div><div class="vp-win"><dt>Double Double Bonus hold</dt><dd><span class="vp-minis"><i class="vp-mini" title="Ace of spades"><b>A</b><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#vp-s"/></svg></i></span> 0.46</dd></div></dl>
+  <p>One ace alone is worth more than an ace with a jack.</p>
+</article>
+<h2>Pay tables and returns</h2>
+<p>Returns are with perfect play at five coins. This table returns 98.98%. Machines with other numbers return something else: type them in with Edit pay table and press Calculate return.</p>
+<p>Here 44.7% of hands win something. This is where the return comes from:</p>
+<div class="vp-scroll"><table class="vp-num"><thead><tr><th scope="col">Final hand</th><th scope="col">Pays</th><th scope="col">How often</th><th scope="col">Share of return</th></tr></thead><tbody>
+<tr><td>Royal flush</td><td>800</td><td>1 in 40,799</td><td>2.0%</td></tr>
+<tr><td>Straight flush</td><td>50</td><td>1 in 9,123</td><td>0.6%</td></tr>
+<tr><td>Four aces with a 2, 3 or 4</td><td>400</td><td>1 in 16,236</td><td>2.5%</td></tr>
+<tr><td>Four 2s, 3s or 4s with an ace, 2, 3 or 4</td><td>160</td><td>1 in 6,983</td><td>2.3%</td></tr>
+<tr><td>Four aces</td><td>160</td><td>1 in 5,761</td><td>2.8%</td></tr>
+<tr><td>Four 2s, 3s or 4s</td><td>80</td><td>1 in 2,601</td><td>3.1%</td></tr>
+<tr><td>Four 5s to kings</td><td>50</td><td>1 in 613</td><td>8.2%</td></tr>
+<tr><td>Full house</td><td>9</td><td>1 in 92</td><td>9.9%</td></tr>
+<tr><td>Flush</td><td>6</td><td>1 in 88</td><td>6.9%</td></tr>
+<tr><td>Straight</td><td>4</td><td>1 in 78</td><td>5.2%</td></tr>
+<tr><td>Three of a kind</td><td>3</td><td>1 in 13</td><td>22.8%</td></tr>
+<tr><td>Two pair</td><td>1</td><td>1 in 8.1</td><td>12.4%</td></tr>
+<tr><td>Jacks or better</td><td>1</td><td>1 in 4.7</td><td>21.3%</td></tr>
+</tbody></table></div>
+<h2>Double Double Bonus questions</h2>
+<section class="faq">
+  <details><summary>What is a kicker in Double Double Bonus?</summary><p>The fifth card beside four of a kind. Four aces with a 2, 3 or 4 pay 400 per coin instead of 160. Four 2s, 3s or 4s with an ace, 2, 3 or 4 pay 160 instead of 80.</p></details>
+  <details><summary>Do you hold the kicker with three aces?</summary><p>No. With an ace, ace, ace, 3 and 9, three aces alone return 12.49 per coin and three aces with the 3 return 11.83. Hold the kicker only when all four aces are there.</p></details>
+  <details><summary>What does 9/6 Double Double Bonus return?</summary><p>98.98% with perfect play at five coins.</p></details>
+</section>
+<h2>Play another game</h2>
+<p><a href="../triple-double-bonus-video-poker/">Triple Double Bonus</a> doubles the kicker prizes, and then the kicker is worth holding. <a href="../double-bonus-video-poker/">Double Bonus</a> has no kicker and pays more for straights and flushes. Compare returns and royal flush odds of <a href="../video-poker/">all 11 video poker games</a>.</p>
+</div>

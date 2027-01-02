@@ -1,0 +1,3381 @@
+{
+ "jacks": {
+  "tables": [
+   {
+    "ret": 99.5439,
+    "freq": [
+     0.0000247583,
+     0.000109309,
+     0.00236255,
+     0.0115122,
+     0.0110145,
+     0.0112294,
+     0.0744487,
+     0.129279,
+     0.214585
+    ],
+    "royal": 40391
+   },
+   {
+    "ret": 98.4498,
+    "freq": [
+     0.000024895,
+     0.00010723,
+     0.00236293,
+     0.011514,
+     0.0108924,
+     0.0112305,
+     0.0744652,
+     0.129303,
+     0.215135
+    ],
+    "royal": 40169
+   },
+   {
+    "ret": 98.3927,
+    "freq": [
+     0.0000247557,
+     0.000109304,
+     0.00236254,
+     0.0115122,
+     0.0110141,
+     0.0112326,
+     0.074448,
+     0.129277,
+     0.214583
+    ],
+    "royal": 40395
+   },
+   {
+    "ret": 97.2984,
+    "freq": [
+     0.0000248944,
+     0.000107664,
+     0.00236289,
+     0.0115137,
+     0.0109016,
+     0.0112351,
+     0.0744627,
+     0.129298,
+     0.215071
+    ],
+    "royal": 40170
+   },
+   {
+    "ret": 96.1472,
+    "freq": [
+     0.0000248929,
+     0.000107771,
+     0.00236214,
+     0.0115109,
+     0.0109037,
+     0.0112818,
+     0.0744315,
+     0.129254,
+     0.215091
+    ],
+    "royal": 40172
+   },
+   {
+    "ret": 94.9961,
+    "freq": [
+     0.0000248925,
+     0.000108005,
+     0.0023621,
+     0.0115106,
+     0.0109112,
+     0.0112834,
+     0.0744295,
+     0.12925,
+     0.215052
+    ],
+    "royal": 40173
+   }
+  ],
+  "strategy": {
+   "share": 98.2,
+   "ret": 99.45,
+   "rows": [
+    {
+     "hold": "Four to a royal flush",
+     "every": 2776.7,
+     "value": 18.7,
+     "hand": "4h Ts Js Ks As",
+     "mask": 30
+    },
+    {
+     "hold": "Full house",
+     "every": 694.2,
+     "value": 9,
+     "hand": "5s 5d 5c As Ah",
+     "mask": 31
+    },
+    {
+     "hold": "Flush",
+     "every": 524.8,
+     "value": 6,
+     "hand": "2s 6s 7s Js Qs",
+     "mask": 31
+    },
+    {
+     "hold": "Three of a kind",
+     "every": 47.3,
+     "value": 4.3,
+     "hand": "2h 6s 9s 9h 9d",
+     "mask": 28
+    },
+    {
+     "hold": "Straight",
+     "every": 256.6,
+     "value": 4,
+     "hand": "2h 3d 4h 5s As",
+     "mask": 31
+    },
+    {
+     "hold": "Four to a straight flush, 2 ways",
+     "every": 2461.1,
+     "value": 3.56,
+     "hand": "6h 7h 8h 9h Js",
+     "mask": 15
+    },
+    {
+     "hold": "Two pair",
+     "every": 21,
+     "value": 2.6,
+     "hand": "2d 8s 8d Ks Kh",
+     "mask": 30
+    },
+    {
+     "hold": "Four to a straight flush, 1 way",
+     "every": 644.6,
+     "value": 2.38,
+     "hand": "9s Ts Th Js Ks",
+     "mask": 27
+    },
+    {
+     "hold": "High pair: jacks to aces",
+     "every": 7.7,
+     "value": 1.54,
+     "hand": "2s 3h Kh Kd As",
+     "mask": 12
+    },
+    {
+     "hold": "Three to a royal flush",
+     "every": 91.7,
+     "value": 1.4,
+     "hand": "5d Ts Th Js Qs",
+     "mask": 26
+    },
+    {
+     "hold": "Four to a flush",
+     "every": 30.4,
+     "value": 1.22,
+     "hand": "2s 3s 4h 8s Qs",
+     "mask": 27
+    },
+    {
+     "hold": "Four to a straight, open at both ends (3 high cards)",
+     "every": 435.8,
+     "value": 0.87,
+     "hand": "7d Th Jh Qs Ks",
+     "mask": 30
+    },
+    {
+     "hold": "Low pair: 2s to 10s",
+     "every": 3.5,
+     "value": 0.82,
+     "hand": "2s 2h 3d 6h 7s",
+     "mask": 3
+    },
+    {
+     "hold": "Four to a straight, open at both ends (2 high cards)",
+     "every": 408.6,
+     "value": 0.81,
+     "hand": "7d 9d Ts Jh Qs",
+     "mask": 30
+    },
+    {
+     "hold": "Four to a straight, open at both ends (1 high card)",
+     "every": 390.9,
+     "value": 0.74,
+     "hand": "5d 8s 9d Th Js",
+     "mask": 30
+    },
+    {
+     "hold": "Four to a straight, open at both ends (no high cards)",
+     "every": 64.5,
+     "value": 0.68,
+     "hand": "3s 4d 5s 6h Qs",
+     "mask": 15
+    },
+    {
+     "hold": "Three to a straight flush, 3 ways (no high cards)",
+     "every": 429.7,
+     "value": 0.63,
+     "hand": "4d 5d 6d Jh Ks",
+     "mask": 7
+    },
+    {
+     "hold": "Two suited high cards",
+     "every": 29.9,
+     "value": 0.6,
+     "hand": "5c 6d Js Qh Ks",
+     "mask": 20
+    },
+    {
+     "hold": "Two suited high cards, one an ace",
+     "every": 28.8,
+     "value": 0.58,
+     "hand": "3d Th Js Kh As",
+     "mask": 20
+    },
+    {
+     "hold": "Four to a straight, one gap (3 high cards)",
+     "every": 223.7,
+     "value": 0.53,
+     "hand": "6h 9c Jd Qh Ks",
+     "mask": 30
+    },
+    {
+     "hold": "Three to a straight flush, 1 way (1 high card)",
+     "every": 145.6,
+     "value": 0.54,
+     "hand": "2s 4s 7d Jh As",
+     "mask": 19
+    },
+    {
+     "hold": "Three to a straight flush, 2 ways (no high cards)",
+     "every": 167,
+     "value": 0.53,
+     "hand": "2d 3d 4d 6h Ts",
+     "mask": 7
+    },
+    {
+     "hold": "Two high cards below an ace, mixed suits",
+     "every": 11.9,
+     "value": 0.49,
+     "hand": "2s 6d 8d Jh Ks",
+     "mask": 24
+    },
+    {
+     "hold": "Two to a royal flush: 10 with a jack",
+     "every": 179.9,
+     "value": 0.5,
+     "hand": "4h 6d 9h Ts Js",
+     "mask": 24
+    },
+    {
+     "hold": "Two to a royal flush: 10 with a queen",
+     "every": 165.6,
+     "value": 0.48,
+     "hand": "5d 6s 7h Ts Qs",
+     "mask": 24
+    },
+    {
+     "hold": "Ace and one high card, mixed suits",
+     "every": 15.3,
+     "value": 0.48,
+     "hand": "2c 4s 6d Kh As",
+     "mask": 24
+    },
+    {
+     "hold": "One high card: jacks to kings",
+     "every": 8.5,
+     "value": 0.48,
+     "hand": "2h 3d 5d 7h Ks",
+     "mask": 16
+    },
+    {
+     "hold": "One ace",
+     "every": 24.1,
+     "value": 0.47,
+     "hand": "2s 3c 5d 9h As",
+     "mask": 16
+    },
+    {
+     "hold": "Nothing: draw five new cards",
+     "every": 28.5,
+     "value": 0.36,
+     "hand": "2h 4s 5d 8h Ts",
+     "mask": 0
+    }
+   ]
+  }
+ },
+ "bonus": {
+  "tables": [
+   {
+    "ret": 99.166,
+    "freq": [
+     0.0000248551,
+     0.000106837,
+     0.000195843,
+     0.000527254,
+     0.0016399,
+     0.0115143,
+     0.01088,
+     0.0112213,
+     0.0744682,
+     0.129308,
+     0.215259
+    ],
+    "royal": 40233
+   }
+  ],
+  "strategy": {
+   "share": 98.1,
+   "ret": 99.07,
+   "rows": [
+    {
+     "hold": "Four to a royal flush",
+     "every": 2776.7,
+     "value": 18.54,
+     "hand": "4h Ts Js Ks As",
+     "mask": 30
+    },
+    {
+     "hold": "Full house",
+     "every": 694.2,
+     "value": 8,
+     "hand": "5s 5d 5c As Ah",
+     "mask": 31
+    },
+    {
+     "hold": "Three of a kind: aces",
+     "every": 615.3,
+     "value": 6.58,
+     "hand": "2h 4s As Ah Ad",
+     "mask": 28
+    },
+    {
+     "hold": "Flush",
+     "every": 524.8,
+     "value": 5,
+     "hand": "2s 6s 7s Js Qs",
+     "mask": 31
+    },
+    {
+     "hold": "Three of a kind: 2s to 4s",
+     "every": 205.1,
+     "value": 4.88,
+     "hand": "3s 3h 3d 9h Ks",
+     "mask": 7
+    },
+    {
+     "hold": "Three of a kind: 5s to kings",
+     "every": 68.4,
+     "value": 4.24,
+     "hand": "2h 6s 9s 9h 9d",
+     "mask": 28
+    },
+    {
+     "hold": "Straight",
+     "every": 256.6,
+     "value": 4,
+     "hand": "2h 3d 4h 5s As",
+     "mask": 31
+    },
+    {
+     "hold": "Four to a straight flush, 2 ways",
+     "every": 2461.1,
+     "value": 3.41,
+     "hand": "6h 7h 8h 9h Js",
+     "mask": 15
+    },
+    {
+     "hold": "Two pair",
+     "every": 21,
+     "value": 2.51,
+     "hand": "2d 8s 8d Ks Kh",
+     "mask": 30
+    },
+    {
+     "hold": "Four to a straight flush, 1 way",
+     "every": 644.6,
+     "value": 2.21,
+     "hand": "9s Ts Th Js Ks",
+     "mask": 27
+    },
+    {
+     "hold": "Pair: aces",
+     "every": 30.8,
+     "value": 1.68,
+     "hand": "3s 4d Td As Ah",
+     "mask": 24
+    },
+    {
+     "hold": "High pair: jacks to kings",
+     "every": 10.3,
+     "value": 1.53,
+     "hand": "2s 3h Kh Kd As",
+     "mask": 12
+    },
+    {
+     "hold": "Three to a royal flush",
+     "every": 91.7,
+     "value": 1.36,
+     "hand": "5d Ts Th Js Qs",
+     "mask": 26
+    },
+    {
+     "hold": "Four to a flush",
+     "every": 30.4,
+     "value": 1.03,
+     "hand": "2s 3s 4h 8s Qs",
+     "mask": 27
+    },
+    {
+     "hold": "Four to a straight, open at both ends (3 high cards)",
+     "every": 435.8,
+     "value": 0.87,
+     "hand": "7d Th Jh Qs Ks",
+     "mask": 30
+    },
+    {
+     "hold": "Low pair: 2s to 4s",
+     "every": 10.6,
+     "value": 0.86,
+     "hand": "2s 2h 3d 6h 7s",
+     "mask": 3
+    },
+    {
+     "hold": "Low pair: 5s to 10s",
+     "every": 5.3,
+     "value": 0.81,
+     "hand": "2s 5s 5d Jh As",
+     "mask": 6
+    },
+    {
+     "hold": "Four to a straight, open at both ends (2 high cards)",
+     "every": 408.6,
+     "value": 0.81,
+     "hand": "7d 9d Ts Jh Qs",
+     "mask": 30
+    },
+    {
+     "hold": "Four to a straight, open at both ends (1 high card)",
+     "every": 390.9,
+     "value": 0.74,
+     "hand": "5d 8s 9d Th Js",
+     "mask": 30
+    },
+    {
+     "hold": "Four to a straight, open at both ends (no high cards)",
+     "every": 64.5,
+     "value": 0.68,
+     "hand": "3s 4d 5s 6h Qs",
+     "mask": 15
+    },
+    {
+     "hold": "Two suited high cards",
+     "every": 29.9,
+     "value": 0.59,
+     "hand": "5c 6d Js Qh Ks",
+     "mask": 20
+    },
+    {
+     "hold": "Two suited high cards, one an ace",
+     "every": 28.8,
+     "value": 0.57,
+     "hand": "3d Th Js Kh As",
+     "mask": 20
+    },
+    {
+     "hold": "Four to a straight, one gap (3 high cards)",
+     "every": 223.7,
+     "value": 0.53,
+     "hand": "6h 9c Jd Qh Ks",
+     "mask": 30
+    },
+    {
+     "hold": "Three to a straight flush, 1 way (1 high card)",
+     "every": 145.6,
+     "value": 0.5,
+     "hand": "2s 4s 7d Jh As",
+     "mask": 19
+    },
+    {
+     "hold": "Three to a straight flush, 2 ways (no high cards)",
+     "every": 167,
+     "value": 0.49,
+     "hand": "2d 3d 4d 6h Ts",
+     "mask": 7
+    },
+    {
+     "hold": "Two high cards below an ace, mixed suits",
+     "every": 11.9,
+     "value": 0.49,
+     "hand": "2s 6d 8d Jh Ks",
+     "mask": 24
+    },
+    {
+     "hold": "Two to a royal flush: 10 with a jack",
+     "every": 179.3,
+     "value": 0.49,
+     "hand": "4h 6d 9h Ts Js",
+     "mask": 24
+    },
+    {
+     "hold": "Ace and one high card, mixed suits",
+     "every": 14.8,
+     "value": 0.48,
+     "hand": "2c 4s 6d Kh As",
+     "mask": 24
+    },
+    {
+     "hold": "One ace",
+     "every": 23.9,
+     "value": 0.48,
+     "hand": "2s 3c 5d 9h As",
+     "mask": 16
+    },
+    {
+     "hold": "Two to a royal flush: 10 with a queen",
+     "every": 235.7,
+     "value": 0.47,
+     "hand": "5d 6s 7h Ts Qs",
+     "mask": 24
+    },
+    {
+     "hold": "One high card: jacks to kings",
+     "every": 8.4,
+     "value": 0.47,
+     "hand": "2h 3d 5d 7h Ks",
+     "mask": 16
+    },
+    {
+     "hold": "Nothing: draw five new cards",
+     "every": 28.1,
+     "value": 0.36,
+     "hand": "2h 4s 5d 8h Ts",
+     "mask": 0
+    }
+   ]
+  }
+ },
+ "deluxe": {
+  "tables": [
+   {
+    "ret": 99.6417,
+    "freq": [
+     0.0000237661,
+     0.000109015,
+     0.0023597,
+     0.0114896,
+     0.0111205,
+     0.0127797,
+     0.0740908,
+     0.128393,
+     0.211264
+    ],
+    "royal": 42077
+   },
+   {
+    "ret": 98.4928,
+    "freq": [
+     0.0000237661,
+     0.000109015,
+     0.00235896,
+     0.0114869,
+     0.0111205,
+     0.0128252,
+     0.0740602,
+     0.12835,
+     0.211298
+    ],
+    "royal": 42077
+   },
+   {
+    "ret": 97.4009,
+    "freq": [
+     0.0000246752,
+     0.000108067,
+     0.00235816,
+     0.0114829,
+     0.0108609,
+     0.0130565,
+     0.0740093,
+     0.12825,
+     0.211541
+    ],
+    "royal": 40527
+   }
+  ],
+  "strategy": {
+   "share": 97.7,
+   "ret": 99.49,
+   "rows": [
+    {
+     "hold": "Four to a royal flush",
+     "every": 2776.7,
+     "value": 18.7,
+     "hand": "4h Ts Js Ks As",
+     "mask": 30
+    },
+    {
+     "hold": "Full house",
+     "every": 694.2,
+     "value": 9,
+     "hand": "5s 5d 5c As Ah",
+     "mask": 31
+    },
+    {
+     "hold": "Three of a kind",
+     "every": 47.3,
+     "value": 6.64,
+     "hand": "2h 6s 9s 9h 9d",
+     "mask": 28
+    },
+    {
+     "hold": "Flush",
+     "every": 524.8,
+     "value": 6,
+     "hand": "2s 6s 7s Js Qs",
+     "mask": 31
+    },
+    {
+     "hold": "Straight",
+     "every": 256.6,
+     "value": 4,
+     "hand": "2h 3d 4h 5s As",
+     "mask": 31
+    },
+    {
+     "hold": "Four to a straight flush, 2 ways",
+     "every": 2461.1,
+     "value": 3.56,
+     "hand": "6h 7h 8h 9h Js",
+     "mask": 15
+    },
+    {
+     "hold": "Four to a straight flush, 1 way",
+     "every": 644.6,
+     "value": 2.38,
+     "hand": "9s Ts Th Js Ks",
+     "mask": 27
+    },
+    {
+     "hold": "Two pair",
+     "every": 21,
+     "value": 1.68,
+     "hand": "2d 8s 8d Ks Kh",
+     "mask": 30
+    },
+    {
+     "hold": "High pair: jacks to aces",
+     "every": 7.7,
+     "value": 1.53,
+     "hand": "2s 3h Kh Kd As",
+     "mask": 12
+    },
+    {
+     "hold": "Three to a royal flush",
+     "every": 91.7,
+     "value": 1.37,
+     "hand": "5d Ts Th Js Qs",
+     "mask": 26
+    },
+    {
+     "hold": "Four to a flush",
+     "every": 30.4,
+     "value": 1.22,
+     "hand": "2s 3s 4h 8s Qs",
+     "mask": 27
+    },
+    {
+     "hold": "Four to a straight, open at both ends (3 high cards)",
+     "every": 435.8,
+     "value": 0.87,
+     "hand": "7d Th Jh Qs Ks",
+     "mask": 30
+    },
+    {
+     "hold": "Low pair: 2s to 10s",
+     "every": 3.5,
+     "value": 0.82,
+     "hand": "2s 2h 3d 6h 7s",
+     "mask": 3
+    },
+    {
+     "hold": "Four to a straight, open at both ends (2 high cards)",
+     "every": 408.6,
+     "value": 0.81,
+     "hand": "7d 9d Ts Jh Qs",
+     "mask": 30
+    },
+    {
+     "hold": "Four to a straight, open at both ends (1 high card)",
+     "every": 390.9,
+     "value": 0.74,
+     "hand": "5d 8s 9d Th Js",
+     "mask": 30
+    },
+    {
+     "hold": "Four to a straight, open at both ends (no high cards)",
+     "every": 64.5,
+     "value": 0.68,
+     "hand": "3s 4d 5s 6h Qs",
+     "mask": 15
+    },
+    {
+     "hold": "Two suited high cards",
+     "every": 29.9,
+     "value": 0.56,
+     "hand": "5c 6d Js Qh Ks",
+     "mask": 20
+    },
+    {
+     "hold": "Two suited high cards, one an ace",
+     "every": 28.8,
+     "value": 0.54,
+     "hand": "3d Th Js Kh As",
+     "mask": 20
+    },
+    {
+     "hold": "Four to a straight, one gap (3 high cards)",
+     "every": 223.7,
+     "value": 0.53,
+     "hand": "6h 9c Jd Qh Ks",
+     "mask": 30
+    },
+    {
+     "hold": "Three to a straight flush, 1 way (1 high card)",
+     "every": 145.6,
+     "value": 0.51,
+     "hand": "2s 4s 7d Jh As",
+     "mask": 19
+    },
+    {
+     "hold": "Three to a straight flush, 2 ways (no high cards)",
+     "every": 167,
+     "value": 0.51,
+     "hand": "2d 3d 4d 6h Ts",
+     "mask": 7
+    },
+    {
+     "hold": "Four to a straight, one gap (2 high cards)",
+     "every": 147,
+     "value": 0.47,
+     "hand": "2h 8s 9d Jh Qs",
+     "mask": 30
+    },
+    {
+     "hold": "Two high cards below an ace, mixed suits",
+     "every": 13,
+     "value": 0.46,
+     "hand": "2s 6d 8d Jh Ks",
+     "mask": 24
+    },
+    {
+     "hold": "Two to a royal flush: 10 with a jack",
+     "every": 179.3,
+     "value": 0.46,
+     "hand": "4h 6d 9h Ts Js",
+     "mask": 24
+    },
+    {
+     "hold": "Two to a royal flush: 10 with a queen",
+     "every": 165.1,
+     "value": 0.45,
+     "hand": "5d 6s 7h Ts Qs",
+     "mask": 24
+    },
+    {
+     "hold": "Ace and one high card, mixed suits",
+     "every": 15.2,
+     "value": 0.44,
+     "hand": "2c 4s 6d Kh As",
+     "mask": 24
+    },
+    {
+     "hold": "One high card: jacks to kings",
+     "every": 8.4,
+     "value": 0.44,
+     "hand": "2h 3d 5d 7h Ks",
+     "mask": 16
+    },
+    {
+     "hold": "One ace",
+     "every": 23.9,
+     "value": 0.44,
+     "hand": "2s 3c 5d 9h As",
+     "mask": 16
+    },
+    {
+     "hold": "Four to a straight, one gap (no high cards)",
+     "every": 70.8,
+     "value": 0.34,
+     "hand": "3d 4h 6h 7s Ts",
+     "mask": 15
+    },
+    {
+     "hold": "Nothing: draw five new cards",
+     "every": 46.5,
+     "value": 0.33,
+     "hand": "2h 4s 5d 8h Ts",
+     "mask": 0
+    }
+   ]
+  }
+ },
+ "double": {
+  "tables": [
+   {
+    "ret": 100.1725,
+    "freq": [
+     0.0000208125,
+     0.000113105,
+     0.000198791,
+     0.000524063,
+     0.00160767,
+     0.0111899,
+     0.0149533,
+     0.0150194,
+     0.0721994,
+     0.124658,
+     0.192379
+    ],
+    "royal": 48048
+   }
+  ],
+  "strategy": {
+   "share": 95.6,
+   "ret": 100.07,
+   "rows": [
+    {
+     "hold": "Four to a royal flush",
+     "every": 2776.7,
+     "value": 18.94,
+     "hand": "4h Ts Js Ks As",
+     "mask": 30
+    },
+    {
+     "hold": "Three of a kind: aces",
+     "every": 576,
+     "value": 10.11,
+     "hand": "2h 4s As Ah Ad",
+     "mask": 28
+    },
+    {
+     "hold": "Full house",
+     "every": 752,
+     "value": 10,
+     "hand": "5s 5d 5c As Ah",
+     "mask": 31
+    },
+    {
+     "hold": "Flush",
+     "every": 524.8,
+     "value": 7,
+     "hand": "2s 6s 7s Js Qs",
+     "mask": 31
+    },
+    {
+     "hold": "Three of a kind: 2s to 4s",
+     "every": 205.1,
+     "value": 6.7,
+     "hand": "3s 3h 3d 9h Ks",
+     "mask": 7
+    },
+    {
+     "hold": "Three of a kind: 5s to kings",
+     "every": 68.4,
+     "value": 5.43,
+     "hand": "2h 6s 9s 9h 9d",
+     "mask": 28
+    },
+    {
+     "hold": "Straight",
+     "every": 256.6,
+     "value": 5,
+     "hand": "2h 3d 4h 5s As",
+     "mask": 31
+    },
+    {
+     "hold": "Four to a straight flush, 2 ways",
+     "every": 2461.1,
+     "value": 3.83,
+     "hand": "6h 7h 8h 9h Js",
+     "mask": 15
+    },
+    {
+     "hold": "Four to a straight flush, 1 way",
+     "every": 644.6,
+     "value": 2.62,
+     "hand": "9s Ts Th Js Ks",
+     "mask": 27
+    },
+    {
+     "hold": "Two pair",
+     "every": 21,
+     "value": 1.77,
+     "hand": "2d 8s 8d Ks Kh",
+     "mask": 30
+    },
+    {
+     "hold": "Pair: aces",
+     "every": 30.8,
+     "value": 1.76,
+     "hand": "3s 4d Td As Ah",
+     "mask": 24
+    },
+    {
+     "hold": "High pair: jacks to kings",
+     "every": 10.3,
+     "value": 1.46,
+     "hand": "2s 3h Kh Kd As",
+     "mask": 12
+    },
+    {
+     "hold": "Four to a flush",
+     "every": 27.3,
+     "value": 1.42,
+     "hand": "2s 3s 4h 8s Qs",
+     "mask": 27
+    },
+    {
+     "hold": "Three to a royal flush",
+     "every": 138,
+     "value": 1.45,
+     "hand": "5d Ts Th Js Qs",
+     "mask": 26
+    },
+    {
+     "hold": "Four to a straight, open at both ends (3 high cards)",
+     "every": 435.8,
+     "value": 1.04,
+     "hand": "7d Th Jh Qs Ks",
+     "mask": 30
+    },
+    {
+     "hold": "Four to a straight, open at both ends (2 high cards)",
+     "every": 368.3,
+     "value": 0.98,
+     "hand": "7d 9d Ts Jh Qs",
+     "mask": 30
+    },
+    {
+     "hold": "Four to a straight, open at both ends (1 high card)",
+     "every": 334.7,
+     "value": 0.91,
+     "hand": "5d 8s 9d Th Js",
+     "mask": 30
+    },
+    {
+     "hold": "Four to a straight, open at both ends (no high cards)",
+     "every": 52.8,
+     "value": 0.85,
+     "hand": "6d 7d 7c 8h 9s",
+     "mask": 27
+    },
+    {
+     "hold": "Low pair: 2s to 4s",
+     "every": 10.7,
+     "value": 0.83,
+     "hand": "2s 2h 3d 6h 7s",
+     "mask": 3
+    },
+    {
+     "hold": "Low pair: 5s to 10s",
+     "every": 5.4,
+     "value": 0.74,
+     "hand": "2s 5s 5d Jh As",
+     "mask": 6
+    },
+    {
+     "hold": "Four to a straight, one gap (4 high cards)",
+     "every": 398.1,
+     "value": 0.68,
+     "hand": "2d Jc Qd Kh As",
+     "mask": 30
+    },
+    {
+     "hold": "Three to a straight flush, 3 ways (no high cards)",
+     "every": 429.7,
+     "value": 0.68,
+     "hand": "4d 5d 6d Jh Ks",
+     "mask": 7
+    },
+    {
+     "hold": "Four to a straight, one gap (3 high cards)",
+     "every": 103,
+     "value": 0.62,
+     "hand": "3d Th Js Kh As",
+     "mask": 30
+    },
+    {
+     "hold": "Two suited high cards",
+     "every": 34.1,
+     "value": 0.57,
+     "hand": "5c 6d Js Qh Ks",
+     "mask": 20
+    },
+    {
+     "hold": "Three to a straight flush, 2 ways (no high cards)",
+     "every": 162.1,
+     "value": 0.57,
+     "hand": "2d 3d 4d 6h Ts",
+     "mask": 7
+    },
+    {
+     "hold": "Three to a flush (2 high cards)",
+     "every": 71.8,
+     "value": 0.56,
+     "hand": "2s 4d 6h Qs As",
+     "mask": 25
+    },
+    {
+     "hold": "Two suited high cards, one an ace",
+     "every": 58.3,
+     "value": 0.56,
+     "hand": "3c 8d 9h Qs As",
+     "mask": 24
+    },
+    {
+     "hold": "Four to a straight, one gap (2 high cards)",
+     "every": 137.9,
+     "value": 0.55,
+     "hand": "2h 8s 9d Jh Qs",
+     "mask": 30
+    },
+    {
+     "hold": "Three to a straight flush, 1 way (1 high card)",
+     "every": 156.3,
+     "value": 0.57,
+     "hand": "2s 4s 7d Jh As",
+     "mask": 19
+    },
+    {
+     "hold": "King, queen and jack, mixed suits",
+     "every": 323.3,
+     "value": 0.52,
+     "hand": "3h 4h Jd Qh Ks",
+     "mask": 28
+    },
+    {
+     "hold": "Four to a straight, one gap (1 high card)",
+     "every": 61.1,
+     "value": 0.49,
+     "hand": "2s 3c 5d 9h As",
+     "mask": 23
+    },
+    {
+     "hold": "Two to a royal flush: 10 with a jack",
+     "every": 141.7,
+     "value": 0.48,
+     "hand": "4h 6d 9h Ts Js",
+     "mask": 24
+    },
+    {
+     "hold": "Three to a straight flush, 1 way (no high cards)",
+     "every": 125.6,
+     "value": 0.46,
+     "hand": "2d 5d 6d 8h Ks",
+     "mask": 7
+    },
+    {
+     "hold": "Two high cards below an ace, mixed suits",
+     "every": 14.2,
+     "value": 0.46,
+     "hand": "2s 6d 8d Jh Ks",
+     "mask": 24
+    },
+    {
+     "hold": "Three to a flush (1 high card)",
+     "every": 20.2,
+     "value": 0.46,
+     "hand": "2d 4s 5h 9s Ks",
+     "mask": 26
+    },
+    {
+     "hold": "Two to a royal flush: 10 with a queen",
+     "every": 307.6,
+     "value": 0.47,
+     "hand": "6s 9d Th Qh As",
+     "mask": 12
+    },
+    {
+     "hold": "One ace",
+     "every": 13.9,
+     "value": 0.45,
+     "hand": "4s 6h 7d Th As",
+     "mask": 16
+    },
+    {
+     "hold": "Two to a royal flush: 10 with a king",
+     "every": 462.8,
+     "value": 0.46,
+     "hand": "4h 7d 8h Ts Ks",
+     "mask": 24
+    },
+    {
+     "hold": "One high card: jacks to kings",
+     "every": 11.9,
+     "value": 0.44,
+     "hand": "2h 3d 5d 7h Ks",
+     "mask": 16
+    },
+    {
+     "hold": "Four to a straight, one gap (no high cards)",
+     "every": 82.4,
+     "value": 0.43,
+     "hand": "3d 4h 6h 7s Ts",
+     "mask": 15
+    },
+    {
+     "hold": "Three to a flush (no high cards)",
+     "every": 154.6,
+     "value": 0.36,
+     "hand": "2d 3s 5s 9h Ts",
+     "mask": 22
+    },
+    {
+     "hold": "Nothing: draw five new cards",
+     "every": 72.2,
+     "value": 0.33,
+     "hand": "2h 4s 5d 8h Ts",
+     "mask": 0
+    }
+   ]
+  }
+ },
+ "ddb": {
+  "tables": [
+   {
+    "ret": 98.9808,
+    "freq": [
+     0.0000245102,
+     0.000109612,
+     0.0000615902,
+     0.000143197,
+     0.00017358,
+     0.000384406,
+     0.00163017,
+     0.01086,
+     0.0113585,
+     0.0127663,
+     0.0752651,
+     0.123064,
+     0.211322
+    ],
+    "royal": 40799
+   }
+  ],
+  "strategy": {
+   "share": 97.7,
+   "ret": 98.84,
+   "rows": [
+    {
+     "hold": "Four to a royal flush",
+     "every": 2776.7,
+     "value": 18.7,
+     "hand": "4h Ts Js Ks As",
+     "mask": 30
+    },
+    {
+     "hold": "Three of a kind: aces",
+     "every": 576,
+     "value": 12.6,
+     "hand": "2h 4s As Ah Ad",
+     "mask": 28
+    },
+    {
+     "hold": "Full house",
+     "every": 752,
+     "value": 9,
+     "hand": "5s 5d 5c As Ah",
+     "mask": 31
+    },
+    {
+     "hold": "Three of a kind: 2s to 4s",
+     "every": 205.1,
+     "value": 7.49,
+     "hand": "3s 3h 3d 9h Ks",
+     "mask": 7
+    },
+    {
+     "hold": "Flush",
+     "every": 524.8,
+     "value": 6,
+     "hand": "2s 6s 7s Js Qs",
+     "mask": 31
+    },
+    {
+     "hold": "Three of a kind: 5s to kings",
+     "every": 68.4,
+     "value": 5.37,
+     "hand": "2h 6s 9s 9h 9d",
+     "mask": 28
+    },
+    {
+     "hold": "Straight",
+     "every": 256.6,
+     "value": 4,
+     "hand": "2h 3d 4h 5s As",
+     "mask": 31
+    },
+    {
+     "hold": "Four to a straight flush, 2 ways",
+     "every": 2461.1,
+     "value": 3.56,
+     "hand": "6h 7h 8h 9h Js",
+     "mask": 15
+    },
+    {
+     "hold": "Four to a straight flush, 1 way",
+     "every": 644.6,
+     "value": 2.38,
+     "hand": "9s Ts Th Js Ks",
+     "mask": 27
+    },
+    {
+     "hold": "Pair: aces",
+     "every": 25.1,
+     "value": 1.92,
+     "hand": "3s 4d Td As Ah",
+     "mask": 24
+    },
+    {
+     "hold": "Two pair",
+     "every": 24.9,
+     "value": 1.68,
+     "hand": "2d 8s 8d Ks Kh",
+     "mask": 30
+    },
+    {
+     "hold": "High pair: jacks to kings",
+     "every": 10.3,
+     "value": 1.45,
+     "hand": "2s 3h Kh Kd As",
+     "mask": 12
+    },
+    {
+     "hold": "Three to a royal flush",
+     "every": 91.7,
+     "value": 1.37,
+     "hand": "5d Ts Th Js Qs",
+     "mask": 26
+    },
+    {
+     "hold": "Four to a flush",
+     "every": 30.4,
+     "value": 1.22,
+     "hand": "2s 3s 4h 8s Qs",
+     "mask": 27
+    },
+    {
+     "hold": "Four to a straight, open at both ends (3 high cards)",
+     "every": 435.8,
+     "value": 0.87,
+     "hand": "7d Th Jh Qs Ks",
+     "mask": 30
+    },
+    {
+     "hold": "Low pair: 2s to 4s",
+     "every": 10.6,
+     "value": 0.87,
+     "hand": "2s 2h 3d 6h 7s",
+     "mask": 3
+    },
+    {
+     "hold": "Four to a straight, open at both ends (2 high cards)",
+     "every": 368.3,
+     "value": 0.81,
+     "hand": "7d 9d Ts Jh Qs",
+     "mask": 30
+    },
+    {
+     "hold": "Four to a straight, open at both ends (1 high card)",
+     "every": 334.7,
+     "value": 0.74,
+     "hand": "5d 8s 9d Th Js",
+     "mask": 30
+    },
+    {
+     "hold": "Low pair: 5s to 10s",
+     "every": 5.3,
+     "value": 0.73,
+     "hand": "2s 5s 5d Jh As",
+     "mask": 6
+    },
+    {
+     "hold": "Four to a straight, open at both ends (no high cards)",
+     "every": 64.5,
+     "value": 0.68,
+     "hand": "3s 4d 5s 6h Qs",
+     "mask": 15
+    },
+    {
+     "hold": "Two suited high cards",
+     "every": 29.9,
+     "value": 0.55,
+     "hand": "5c 6d Js Qh Ks",
+     "mask": 20
+    },
+    {
+     "hold": "Two suited high cards, one an ace",
+     "every": 28.8,
+     "value": 0.54,
+     "hand": "3d Th Js Kh As",
+     "mask": 20
+    },
+    {
+     "hold": "Four to a straight, one gap (3 high cards)",
+     "every": 223.7,
+     "value": 0.53,
+     "hand": "6h 9c Jd Qh Ks",
+     "mask": 30
+    },
+    {
+     "hold": "Three to a straight flush, 1 way (1 high card)",
+     "every": 145.6,
+     "value": 0.51,
+     "hand": "2s 4s 7d Jh As",
+     "mask": 19
+    },
+    {
+     "hold": "Three to a straight flush, 2 ways (no high cards)",
+     "every": 167,
+     "value": 0.51,
+     "hand": "2d 3d 4d 6h Ts",
+     "mask": 7
+    },
+    {
+     "hold": "King, queen and jack, mixed suits",
+     "every": 298.3,
+     "value": 0.49,
+     "hand": "3h 4h Jd Qh Ks",
+     "mask": 28
+    },
+    {
+     "hold": "Four to a straight, one gap (2 high cards)",
+     "every": 147,
+     "value": 0.47,
+     "hand": "2h 8s 9d Jh Qs",
+     "mask": 30
+    },
+    {
+     "hold": "One ace",
+     "every": 8.1,
+     "value": 0.46,
+     "hand": "2s 3c 5d 9h As",
+     "mask": 16
+    },
+    {
+     "hold": "Two high cards below an ace, mixed suits",
+     "every": 16.2,
+     "value": 0.45,
+     "hand": "2s 6d 8d Jh Ks",
+     "mask": 24
+    },
+    {
+     "hold": "Two to a royal flush: 10 with a jack",
+     "every": 260.9,
+     "value": 0.46,
+     "hand": "4h 6d 9h Ts Js",
+     "mask": 24
+    },
+    {
+     "hold": "Two to a royal flush: 10 with a queen",
+     "every": 235.7,
+     "value": 0.44,
+     "hand": "5d 6s 7h Ts Qs",
+     "mask": 24
+    },
+    {
+     "hold": "One high card: jacks to kings",
+     "every": 8.4,
+     "value": 0.43,
+     "hand": "2h 3d 5d 7h Ks",
+     "mask": 16
+    },
+    {
+     "hold": "Four to a straight, one gap (no high cards)",
+     "every": 70.8,
+     "value": 0.34,
+     "hand": "3d 4h 6h 7s Ts",
+     "mask": 15
+    },
+    {
+     "hold": "Nothing: draw five new cards",
+     "every": 46.5,
+     "value": 0.32,
+     "hand": "2h 4s 5d 8h Ts",
+     "mask": 0
+    }
+   ]
+  }
+ },
+ "tdb": {
+  "tables": [
+   {
+    "ret": 99.5778,
+    "freq": [
+     0.0000220468,
+     0.0000703531,
+     0.000172577,
+     0.000148117,
+     0.000319899,
+     0.00011783,
+     0.00158897,
+     0.0103506,
+     0.0156182,
+     0.0126532,
+     0.0736545,
+     0.119929,
+     0.197863
+    ],
+    "royal": 45358
+   },
+   {
+    "ret": 98.154,
+    "freq": [
+     0.0000251827,
+     0.0000703949,
+     0.000172542,
+     0.000148735,
+     0.000319944,
+     0.000111063,
+     0.00160908,
+     0.010453,
+     0.012711,
+     0.0135292,
+     0.0746054,
+     0.121411,
+     0.20558
+    ],
+    "royal": 39710
+   },
+   {
+    "ret": 95.9687,
+    "freq": [
+     0.0000263869,
+     0.0000705731,
+     0.000172607,
+     0.000149703,
+     0.000320279,
+     0.00010696,
+     0.00161827,
+     0.0105125,
+     0.0109999,
+     0.0137429,
+     0.075145,
+     0.122321,
+     0.210558
+    ],
+    "royal": 37898
+   }
+  ],
+  "strategy": {
+   "share": 98.1,
+   "ret": 99.47,
+   "rows": [
+    {
+     "hold": "Three aces with a 2, 3 or 4",
+     "every": 1304.7,
+     "value": 19.42,
+     "hand": "2h 4s As Ah Ad",
+     "mask": 30
+    },
+    {
+     "hold": "Four to a royal flush",
+     "every": 2776.7,
+     "value": 18.87,
+     "hand": "4h Ts Js Ks As",
+     "mask": 30
+    },
+    {
+     "hold": "Three of a kind: aces",
+     "every": 1031.3,
+     "value": 16.26,
+     "hand": "6h 8s As Ah Ad",
+     "mask": 28
+    },
+    {
+     "hold": "Three 2s, 3s or 4s with an ace, 2, 3 or 4",
+     "every": 434.9,
+     "value": 10.91,
+     "hand": "2s 2h 2d 3h Ks",
+     "mask": 15
+    },
+    {
+     "hold": "Three of a kind: 2s to 4s",
+     "every": 343.8,
+     "value": 9.3,
+     "hand": "3s 3h 3d 9h Ks",
+     "mask": 7
+    },
+    {
+     "hold": "Full house",
+     "every": 1002.7,
+     "value": 9,
+     "hand": "5s 5d 5c As Ah",
+     "mask": 31
+    },
+    {
+     "hold": "Flush",
+     "every": 524.8,
+     "value": 7,
+     "hand": "2s 6s 7s Js Qs",
+     "mask": 31
+    },
+    {
+     "hold": "Three of a kind: 5s to kings",
+     "every": 68.4,
+     "value": 4.47,
+     "hand": "2h 6s 9s 9h 9d",
+     "mask": 28
+    },
+    {
+     "hold": "Straight",
+     "every": 256.6,
+     "value": 4,
+     "hand": "2h 3d 4h 5s As",
+     "mask": 31
+    },
+    {
+     "hold": "Four to a straight flush, 2 ways",
+     "every": 2461.1,
+     "value": 3.7,
+     "hand": "6h 7h 8h 9h Js",
+     "mask": 15
+    },
+    {
+     "hold": "Four to a straight flush, 1 way",
+     "every": 644.6,
+     "value": 2.55,
+     "hand": "9s Ts Th Js Ks",
+     "mask": 27
+    },
+    {
+     "hold": "Pair: aces",
+     "every": 25.1,
+     "value": 2.08,
+     "hand": "3s 4d Td As Ah",
+     "mask": 24
+    },
+    {
+     "hold": "Two pair",
+     "every": 24.9,
+     "value": 1.68,
+     "hand": "2d 8s 8d Ks Kh",
+     "mask": 30
+    },
+    {
+     "hold": "Four to a flush",
+     "every": 25.3,
+     "value": 1.42,
+     "hand": "2s 3s 4h 8s Qs",
+     "mask": 27
+    },
+    {
+     "hold": "Three to a royal flush",
+     "every": 102.1,
+     "value": 1.42,
+     "hand": "5d Ts Th Js Qs",
+     "mask": 26
+    },
+    {
+     "hold": "High pair: jacks to kings",
+     "every": 10.9,
+     "value": 1.33,
+     "hand": "2s 3h Kh Kd As",
+     "mask": 12
+    },
+    {
+     "hold": "Low pair: 2s to 4s",
+     "every": 10.6,
+     "value": 0.92,
+     "hand": "2s 2h 3d 6h 7s",
+     "mask": 3
+    },
+    {
+     "hold": "Four to a straight, open at both ends (3 high cards)",
+     "every": 435.8,
+     "value": 0.87,
+     "hand": "7d Th Jh Qs Ks",
+     "mask": 30
+    },
+    {
+     "hold": "Four to a straight, open at both ends (2 high cards)",
+     "every": 368.3,
+     "value": 0.81,
+     "hand": "7d 9d Ts Jh Qs",
+     "mask": 30
+    },
+    {
+     "hold": "Four to a straight, open at both ends (1 high card)",
+     "every": 334.7,
+     "value": 0.74,
+     "hand": "5d 8s 9d Th Js",
+     "mask": 30
+    },
+    {
+     "hold": "Four to a straight, open at both ends (no high cards)",
+     "every": 55.3,
+     "value": 0.68,
+     "hand": "6d 7d 7c 8h 9s",
+     "mask": 27
+    },
+    {
+     "hold": "Three to a straight flush, 3 ways (no high cards)",
+     "every": 247,
+     "value": 0.63,
+     "hand": "4d 5d 6d Jh Ks",
+     "mask": 7
+    },
+    {
+     "hold": "Low pair: 5s to 10s",
+     "every": 5.5,
+     "value": 0.62,
+     "hand": "2s 5s 5d Jh As",
+     "mask": 6
+    },
+    {
+     "hold": "Three to a flush (2 high cards)",
+     "every": 37,
+     "value": 0.55,
+     "hand": "8s Td Qh Ks As",
+     "mask": 25
+    },
+    {
+     "hold": "Two suited high cards",
+     "every": 47.2,
+     "value": 0.55,
+     "hand": "5c 6d Js Qh Ks",
+     "mask": 20
+    },
+    {
+     "hold": "Three to a straight flush, 1 way (1 high card)",
+     "every": 143,
+     "value": 0.54,
+     "hand": "2s 4s 7d Jh As",
+     "mask": 19
+    },
+    {
+     "hold": "Two suited high cards, one an ace",
+     "every": 50.4,
+     "value": 0.54,
+     "hand": "3d Th Js Kh As",
+     "mask": 20
+    },
+    {
+     "hold": "Three to a straight flush, 2 ways (no high cards)",
+     "every": 167,
+     "value": 0.54,
+     "hand": "2d 3d 4d 6h Ts",
+     "mask": 7
+    },
+    {
+     "hold": "Four to a straight, one gap (3 high cards)",
+     "every": 227.5,
+     "value": 0.53,
+     "hand": "6h 9c Jd Qh Ks",
+     "mask": 30
+    },
+    {
+     "hold": "King, queen and jack, mixed suits",
+     "every": 298.3,
+     "value": 0.48,
+     "hand": "3h 4h Jd Qh Ks",
+     "mask": 28
+    },
+    {
+     "hold": "Four to a straight, one gap (2 high cards)",
+     "every": 147.4,
+     "value": 0.47,
+     "hand": "2h 8s 9d Jh Qs",
+     "mask": 30
+    },
+    {
+     "hold": "One ace",
+     "every": 8.2,
+     "value": 0.47,
+     "hand": "2s 3c 5d 9h As",
+     "mask": 16
+    },
+    {
+     "hold": "Three to a flush (1 high card)",
+     "every": 22.5,
+     "value": 0.45,
+     "hand": "2d 4s 5h 9s Ks",
+     "mask": 26
+    },
+    {
+     "hold": "Two to a royal flush: 10 with a jack",
+     "every": 260.3,
+     "value": 0.45,
+     "hand": "4h 6d 9h Ts Js",
+     "mask": 24
+    },
+    {
+     "hold": "Three to a straight flush, 1 way (no high cards)",
+     "every": 151,
+     "value": 0.44,
+     "hand": "2d 5d 6d 8h Ks",
+     "mask": 7
+    },
+    {
+     "hold": "Two high cards below an ace, mixed suits",
+     "every": 23.6,
+     "value": 0.44,
+     "hand": "2s 6d 8d Jh Ks",
+     "mask": 24
+    },
+    {
+     "hold": "One high card: jacks to kings",
+     "every": 10.8,
+     "value": 0.41,
+     "hand": "2h 3d 5d 7h Ks",
+     "mask": 16
+    },
+    {
+     "hold": "Three to a flush (no high cards)",
+     "every": 109.4,
+     "value": 0.36,
+     "hand": "2d 3s 5s 9h Ts",
+     "mask": 22
+    },
+    {
+     "hold": "Four to a straight, one gap (no high cards)",
+     "every": 105.6,
+     "value": 0.34,
+     "hand": "3d 4h 6h 7s Ts",
+     "mask": 15
+    },
+    {
+     "hold": "Nothing: draw five new cards",
+     "every": 72.2,
+     "value": 0.31,
+     "hand": "2h 4s 5d 8h Ts",
+     "mask": 0
+    }
+   ]
+  }
+ },
+ "aces8": {
+  "tables": [
+   {
+    "ret": 99.7818,
+    "freq": [
+     0.000024855,
+     0.000372232,
+     0.000106888,
+     0.000175834,
+     0.00181551,
+     0.0115164,
+     0.0108404,
+     0.0112218,
+     0.074492,
+     0.129341,
+     0.215253
+    ],
+    "royal": 40233
+   }
+  ],
+  "strategy": {
+   "share": 98.1,
+   "ret": 99.69,
+   "rows": [
+    {
+     "hold": "Four to a royal flush",
+     "every": 2776.7,
+     "value": 18.54,
+     "hand": "4h Ts Js Ks As",
+     "mask": 30
+    },
+    {
+     "hold": "Full house",
+     "every": 694.2,
+     "value": 8,
+     "hand": "5s 5d 5c As Ah",
+     "mask": 31
+    },
+    {
+     "hold": "Three of a kind: 8s, aces",
+     "every": 307.6,
+     "value": 6.58,
+     "hand": "2h 4s As Ah Ad",
+     "mask": 28
+    },
+    {
+     "hold": "Three of a kind: 7s",
+     "every": 615.3,
+     "value": 5.31,
+     "hand": "5h 7s 7h 7d 9s",
+     "mask": 14
+    },
+    {
+     "hold": "Flush",
+     "every": 524.8,
+     "value": 5,
+     "hand": "2s 6s 7s Js Qs",
+     "mask": 31
+    },
+    {
+     "hold": "Three of a kind: 2s to 6s, 9s to kings",
+     "every": 61.5,
+     "value": 4.24,
+     "hand": "2h 6s 9s 9h 9d",
+     "mask": 28
+    },
+    {
+     "hold": "Straight",
+     "every": 256.6,
+     "value": 4,
+     "hand": "2h 3d 4h 5s As",
+     "mask": 31
+    },
+    {
+     "hold": "Four to a straight flush, 2 ways",
+     "every": 2461.1,
+     "value": 3.41,
+     "hand": "6h 7h 8h 9h Js",
+     "mask": 15
+    },
+    {
+     "hold": "Two pair",
+     "every": 21,
+     "value": 2.51,
+     "hand": "2d 8s 8d Ks Kh",
+     "mask": 30
+    },
+    {
+     "hold": "Four to a straight flush, 1 way",
+     "every": 644.6,
+     "value": 2.21,
+     "hand": "9s Ts Th Js Ks",
+     "mask": 27
+    },
+    {
+     "hold": "Pair: aces",
+     "every": 30.8,
+     "value": 1.68,
+     "hand": "3s 4d Td As Ah",
+     "mask": 24
+    },
+    {
+     "hold": "High pair: jacks to kings",
+     "every": 10.3,
+     "value": 1.53,
+     "hand": "2s 3h Kh Kd As",
+     "mask": 12
+    },
+    {
+     "hold": "Three to a royal flush",
+     "every": 91.7,
+     "value": 1.36,
+     "hand": "5d Ts Th Js Qs",
+     "mask": 26
+    },
+    {
+     "hold": "Four to a flush",
+     "every": 30.4,
+     "value": 1.03,
+     "hand": "2s 3s 4h 8s Qs",
+     "mask": 27
+    },
+    {
+     "hold": "Pair: 8s",
+     "every": 31.8,
+     "value": 0.97,
+     "hand": "2s 5h 8h 8d Ks",
+     "mask": 12
+    },
+    {
+     "hold": "Pair: 7s",
+     "every": 31.8,
+     "value": 0.88,
+     "hand": "2c 7s 7d Jh Ks",
+     "mask": 6
+    },
+    {
+     "hold": "Four to a straight, open at both ends (3 high cards)",
+     "every": 435.8,
+     "value": 0.87,
+     "hand": "7d Th Jh Qs Ks",
+     "mask": 30
+    },
+    {
+     "hold": "Low pair: 2s to 6s, 9s to 10s",
+     "every": 4.6,
+     "value": 0.81,
+     "hand": "2s 2h 3d 6h 7s",
+     "mask": 3
+    },
+    {
+     "hold": "Four to a straight, open at both ends (2 high cards)",
+     "every": 408.6,
+     "value": 0.81,
+     "hand": "7d 9d Ts Jh Qs",
+     "mask": 30
+    },
+    {
+     "hold": "Four to a straight, open at both ends (1 high card)",
+     "every": 390.9,
+     "value": 0.74,
+     "hand": "5d 8s 9d Th Js",
+     "mask": 30
+    },
+    {
+     "hold": "Four to a straight, open at both ends (no high cards)",
+     "every": 64.5,
+     "value": 0.68,
+     "hand": "3s 4d 5s 6h Qs",
+     "mask": 15
+    },
+    {
+     "hold": "Two suited high cards",
+     "every": 29.9,
+     "value": 0.59,
+     "hand": "5c 6d Js Qh Ks",
+     "mask": 20
+    },
+    {
+     "hold": "Two suited high cards, one an ace",
+     "every": 28.8,
+     "value": 0.57,
+     "hand": "3d Th Js Kh As",
+     "mask": 20
+    },
+    {
+     "hold": "Four to a straight, one gap (3 high cards)",
+     "every": 223.7,
+     "value": 0.53,
+     "hand": "6h 9c Jd Qh Ks",
+     "mask": 30
+    },
+    {
+     "hold": "Three to a straight flush, 1 way (1 high card)",
+     "every": 145.6,
+     "value": 0.5,
+     "hand": "2s 4s 7d Jh As",
+     "mask": 19
+    },
+    {
+     "hold": "Three to a straight flush, 2 ways (no high cards)",
+     "every": 167,
+     "value": 0.49,
+     "hand": "2d 3d 4d 6h Ts",
+     "mask": 7
+    },
+    {
+     "hold": "Two high cards below an ace, mixed suits",
+     "every": 11.9,
+     "value": 0.49,
+     "hand": "2s 6d 8d Jh Ks",
+     "mask": 24
+    },
+    {
+     "hold": "Two to a royal flush: 10 with a jack",
+     "every": 179.3,
+     "value": 0.49,
+     "hand": "4h 6d 9h Ts Js",
+     "mask": 24
+    },
+    {
+     "hold": "Ace and one high card, mixed suits",
+     "every": 14.8,
+     "value": 0.48,
+     "hand": "2c 4s 6d Kh As",
+     "mask": 24
+    },
+    {
+     "hold": "One ace",
+     "every": 23.9,
+     "value": 0.48,
+     "hand": "2s 3c 5d 9h As",
+     "mask": 16
+    },
+    {
+     "hold": "Two to a royal flush: 10 with a queen",
+     "every": 235.7,
+     "value": 0.47,
+     "hand": "5d 6s 7h Ts Qs",
+     "mask": 24
+    },
+    {
+     "hold": "One high card: jacks to kings",
+     "every": 8.4,
+     "value": 0.47,
+     "hand": "2h 3d 5d 7h Ks",
+     "mask": 16
+    },
+    {
+     "hold": "Nothing: draw five new cards",
+     "every": 28.1,
+     "value": 0.36,
+     "hand": "2h 4s 5d 8h Ts",
+     "mask": 0
+    }
+   ]
+  }
+ },
+ "deuces": {
+  "tables": [
+   {
+    "ret": 100.762,
+    "freq": [
+     0.0000220839,
+     0.000203703,
+     0.00179584,
+     0.0032016,
+     0.00416831,
+     0.0649382,
+     0.0212291,
+     0.0167841,
+     0.0560704,
+     0.28469
+    ],
+    "royal": 45282
+   },
+   {
+    "ret": 99.7283,
+    "freq": [
+     0.0000230116,
+     0.00018671,
+     0.00190671,
+     0.00310844,
+     0.00513677,
+     0.0610378,
+     0.0261155,
+     0.0207629,
+     0.0573357,
+     0.267188
+    ],
+    "royal": 43456
+   }
+  ],
+  "strategy": {
+   "share": 96.3,
+   "ret": 100.5,
+   "rows": [
+    {
+     "hold": "Natural royal flush",
+     "every": 649740,
+     "value": 800,
+     "hand": "Ts Js Qs Ks As",
+     "mask": 31
+    },
+    {
+     "hold": "Four deuces",
+     "every": 54145,
+     "value": 200,
+     "hand": "2s 2h 2d 2c As",
+     "mask": 31
+    },
+    {
+     "hold": "Wild royal flush",
+     "every": 5414.5,
+     "value": 25,
+     "hand": "2s 2h 2d Ts Js",
+     "mask": 31
+    },
+    {
+     "hold": "Four to a royal flush",
+     "every": 3022,
+     "value": 19.62,
+     "hand": "4h Ts Js Ks As",
+     "mask": 30
+    },
+    {
+     "hold": "Three deuces alone",
+     "every": 597.2,
+     "value": 15.01,
+     "hand": "2s 2h 2d 3h Ks",
+     "mask": 7
+    },
+    {
+     "hold": "Five of a kind",
+     "every": 7735,
+     "value": 15,
+     "hand": "2s 2h Ks Kh Kd",
+     "mask": 31
+    },
+    {
+     "hold": "Straight flush",
+     "every": 1657.5,
+     "value": 9,
+     "hand": "2h 2d 7s 8s 9s",
+     "mask": 31
+    },
+    {
+     "hold": "Two deuces, four of a kind",
+     "every": 136.7,
+     "value": 5.85,
+     "hand": "2h 2d 6s 6h Ks",
+     "mask": 15
+    },
+    {
+     "hold": "One deuce, four of a kind",
+     "every": 307.6,
+     "value": 5.85,
+     "hand": "2h 6s 9s 9h 9d",
+     "mask": 29
+    },
+    {
+     "hold": "Four of a kind",
+     "every": 4922.3,
+     "value": 5.85,
+     "hand": "3s 3h 3d 3c 9s",
+     "mask": 15
+    },
+    {
+     "hold": "Two deuces, four to a royal flush",
+     "every": 300.8,
+     "value": 4.6,
+     "hand": "2s 2d 9h Js Ks",
+     "mask": 27
+    },
+    {
+     "hold": "One deuce, four to a royal flush",
+     "every": 382.2,
+     "value": 3.52,
+     "hand": "2d 5h Ts Js Qs",
+     "mask": 29
+    },
+    {
+     "hold": "Two deuces alone",
+     "every": 34.9,
+     "value": 3.25,
+     "hand": "2s 2h 3d 6h 7s",
+     "mask": 3
+    },
+    {
+     "hold": "Full house",
+     "every": 205.1,
+     "value": 3,
+     "hand": "2d 8s 8d Ks Kh",
+     "mask": 31
+    },
+    {
+     "hold": "One deuce, three of a kind",
+     "every": 10.3,
+     "value": 2.02,
+     "hand": "2s 3h 3d Jh Ks",
+     "mask": 7
+    },
+    {
+     "hold": "Three of a kind",
+     "every": 61.5,
+     "value": 2.02,
+     "hand": "6s 6h 6d Jh Ks",
+     "mask": 7
+    },
+    {
+     "hold": "Flush",
+     "every": 278.4,
+     "value": 2,
+     "hand": "2h 4s 5s 9s Qs",
+     "mask": 31
+    },
+    {
+     "hold": "Straight",
+     "every": 63.1,
+     "value": 2,
+     "hand": "2d Jc Qd Kh As",
+     "mask": 31
+    },
+    {
+     "hold": "One deuce, four to a straight flush, 2 ways",
+     "every": 629.6,
+     "value": 1.93,
+     "hand": "2d 5h 7s 9s Ts",
+     "mask": 29
+    },
+    {
+     "hold": "One deuce, four to a straight flush, 1 way",
+     "every": 316.6,
+     "value": 1.66,
+     "hand": "2d 6h 7s 8s Js",
+     "mask": 29
+    },
+    {
+     "hold": "Four to a straight flush, 2 ways",
+     "every": 3050.4,
+     "value": 1.62,
+     "hand": "6h 7h 8h 9h Js",
+     "mask": 15
+    },
+    {
+     "hold": "Four to a straight flush, 1 way",
+     "every": 891.3,
+     "value": 1.37,
+     "hand": "9s Ts Th Js Ks",
+     "mask": 27
+    },
+    {
+     "hold": "Three to a royal flush",
+     "every": 77.2,
+     "value": 1.32,
+     "hand": "5d Ts Th Js Qs",
+     "mask": 26
+    },
+    {
+     "hold": "One deuce, three to a royal flush",
+     "every": 31,
+     "value": 1.12,
+     "hand": "2h 4d Ts Jh Qs",
+     "mask": 21
+    },
+    {
+     "hold": "One deuce alone",
+     "every": 7.1,
+     "value": 1.04,
+     "hand": "2s 3c 5d 9h As",
+     "mask": 1
+    },
+    {
+     "hold": "Pair",
+     "every": 3.1,
+     "value": 0.56,
+     "hand": "3s 3d 7s Qs Qh",
+     "mask": 24
+    },
+    {
+     "hold": "Four to a flush",
+     "every": 68.4,
+     "value": 0.51,
+     "hand": "4s 7s Th Qs As",
+     "mask": 27
+    },
+    {
+     "hold": "Four to a straight, open at both ends",
+     "every": 56.8,
+     "value": 0.49,
+     "hand": "7d 9d Ts Jh Qs",
+     "mask": 30
+    },
+    {
+     "hold": "Three to a straight flush, 2 ways",
+     "every": 189.5,
+     "value": 0.42,
+     "hand": "5d 6h 7s 9s Ts",
+     "mask": 28
+    },
+    {
+     "hold": "Two to a royal flush: jack high",
+     "every": 151.1,
+     "value": 0.37,
+     "hand": "4h 6d 9h Ts Js",
+     "mask": 24
+    },
+    {
+     "hold": "Four to a straight, one gap",
+     "every": 20.8,
+     "value": 0.33,
+     "hand": "3d 4h 6h 7s Ts",
+     "mask": 15
+    },
+    {
+     "hold": "Two to a royal flush: queen high",
+     "every": 94.4,
+     "value": 0.34,
+     "hand": "5d 7h Th Qh As",
+     "mask": 12
+    },
+    {
+     "hold": "Nothing: draw five new cards",
+     "every": 5.1,
+     "value": 0.32,
+     "hand": "3h 4s 8d Th Qs",
+     "mask": 0
+    }
+   ]
+  }
+ },
+ "joker": {
+  "tables": [
+   {
+    "ret": 100.6463,
+    "freq": [
+     0.0000242637,
+     0.000093344,
+     0.000104047,
+     0.000574881,
+     0.00855538,
+     0.0156791,
+     0.0155766,
+     0.0165949,
+     0.133937,
+     0.110873,
+     0.141958
+    ],
+    "royal": 41214
+   }
+  ],
+  "strategy": {
+   "share": 96.5,
+   "ret": 100.3,
+   "rows": [
+    {
+     "hold": "Natural royal flush",
+     "every": 717421.3,
+     "value": 800,
+     "hand": "Ts Js Qs Ks As",
+     "mask": 31
+    },
+    {
+     "hold": "Five of a kind",
+     "every": 220745,
+     "value": 200,
+     "hand": "Ks Kh Kd Kc joker",
+     "mask": 31
+    },
+    {
+     "hold": "Royal flush with joker",
+     "every": 143484.3,
+     "value": 100,
+     "hand": "Ts Js Ks As joker",
+     "mask": 31
+    },
+    {
+     "hold": "Straight flush",
+     "every": 15942.7,
+     "value": 50,
+     "hand": "9s Ts Js Qs joker",
+     "mask": 31
+    },
+    {
+     "hold": "Four of a kind",
+     "every": 4598.9,
+     "value": 23.75,
+     "hand": "6s 9s 9h 9d 9c",
+     "mask": 30
+    },
+    {
+     "hold": "One joker, four of a kind",
+     "every": 1149.7,
+     "value": 23.75,
+     "hand": "Ks Kh Kd As joker",
+     "mask": 23
+    },
+    {
+     "hold": "Four to a royal flush",
+     "every": 3065.9,
+     "value": 20.07,
+     "hand": "Js Qs Ks Kh As",
+     "mask": 23
+    },
+    {
+     "hold": "Full house",
+     "every": 438,
+     "value": 7,
+     "hand": "4s 4d Ts Th joker",
+     "mask": 31
+    },
+    {
+     "hold": "One joker, four to a royal flush",
+     "every": 1542.8,
+     "value": 6.69,
+     "hand": "5h Js Qs As joker",
+     "mask": 30
+    },
+    {
+     "hold": "Flush",
+     "every": 390.5,
+     "value": 5,
+     "hand": "2s 4s 5s Js As",
+     "mask": 31
+    },
+    {
+     "hold": "One joker, four to a straight flush, 2 ways",
+     "every": 1082.1,
+     "value": 4.87,
+     "hand": "2h 3h 4h Js joker",
+     "mask": 23
+    },
+    {
+     "hold": "Four to a straight flush, 2 ways",
+     "every": 2299.4,
+     "value": 4.22,
+     "hand": "2h 4s 5s 6s 7s",
+     "mask": 30
+    },
+    {
+     "hold": "Three of a kind",
+     "every": 52.3,
+     "value": 3.94,
+     "hand": "3h Qs As Ah Ad",
+     "mask": 28
+    },
+    {
+     "hold": "One joker, three of a kind",
+     "every": 35.3,
+     "value": 3.94,
+     "hand": "4h 4d Qh As joker",
+     "mask": 19
+    },
+    {
+     "hold": "One joker, four to a straight flush, 1 way",
+     "every": 797.1,
+     "value": 3.88,
+     "hand": "4s 5s Kh As joker",
+     "mask": 27
+    },
+    {
+     "hold": "Four to a straight flush, 1 way",
+     "every": 657,
+     "value": 3.11,
+     "hand": "3h 5h 6h 7h 8s",
+     "mask": 15
+    },
+    {
+     "hold": "Straight",
+     "every": 156.8,
+     "value": 3,
+     "hand": "2d 3s 4h 6s joker",
+     "mask": 31
+    },
+    {
+     "hold": "One joker, three to a royal flush",
+     "every": 108.4,
+     "value": 1.95,
+     "hand": "4d 8h Js As joker",
+     "mask": 28
+    },
+    {
+     "hold": "One joker, three to a straight flush, 4 ways",
+     "every": 217,
+     "value": 1.85,
+     "hand": "7d 8d 9h Ks joker",
+     "mask": 19
+    },
+    {
+     "hold": "One joker, three to a straight flush, 3 ways",
+     "every": 158.8,
+     "value": 1.7,
+     "hand": "2d 3h 5h Ts joker",
+     "mask": 22
+    },
+    {
+     "hold": "One joker and an ace",
+     "every": 88.9,
+     "value": 1.7,
+     "hand": "2h 7d 9h As joker",
+     "mask": 24
+    },
+    {
+     "hold": "One joker and a king",
+     "every": 110.5,
+     "value": 1.7,
+     "hand": "2d 3h 6s Ks joker",
+     "mask": 24
+    },
+    {
+     "hold": "Two pair",
+     "every": 23.2,
+     "value": 1.63,
+     "hand": "2s 2h 8h 8d As",
+     "mask": 15
+    },
+    {
+     "hold": "One joker, three to a straight flush, 2 ways",
+     "every": 210.1,
+     "value": 1.56,
+     "hand": "2d 6h 9h Ts joker",
+     "mask": 22
+    },
+    {
+     "hold": "One joker and a card from 5 to 10",
+     "every": 83.6,
+     "value": 1.46,
+     "hand": "2h 4d 6h 8s joker",
+     "mask": 24
+    },
+    {
+     "hold": "High pair: kings to aces",
+     "every": 17,
+     "value": 1.4,
+     "hand": "2d Ts Kd As Ah",
+     "mask": 24
+    },
+    {
+     "hold": "Three to a royal flush",
+     "every": 84.8,
+     "value": 1.41,
+     "hand": "4d 9h Js Qs Ks",
+     "mask": 28
+    },
+    {
+     "hold": "Four to a flush",
+     "every": 32.1,
+     "value": 1.07,
+     "hand": "2s 3s 8h 9s As",
+     "mask": 27
+    },
+    {
+     "hold": "Three to a straight flush, 3 ways (no king or ace)",
+     "every": 152.5,
+     "value": 0.73,
+     "hand": "2d 3h 4h 5h Ts",
+     "mask": 14
+    },
+    {
+     "hold": "Low pair: 2s to queens",
+     "every": 3.2,
+     "value": 0.73,
+     "hand": "2s 2d 5d Jh Ks",
+     "mask": 3
+    },
+    {
+     "hold": "Three to a straight flush, 2 ways (no king or ace)",
+     "every": 109,
+     "value": 0.61,
+     "hand": "3d 4d 6d Th As",
+     "mask": 7
+    },
+    {
+     "hold": "Three to a straight flush, 1 way (with a king or ace)",
+     "every": 201.3,
+     "value": 0.6,
+     "hand": "4d 9s Th Js Ks",
+     "mask": 26
+    },
+    {
+     "hold": "Two suited high cards, one an ace",
+     "every": 94.4,
+     "value": 0.57,
+     "hand": "4d 7d Qh Ks As",
+     "mask": 24
+    },
+    {
+     "hold": "Four to a straight, open at both ends (no king or ace)",
+     "every": 64,
+     "value": 0.56,
+     "hand": "7h 8d 9s Th As",
+     "mask": 15
+    },
+    {
+     "hold": "Three to a straight flush, 1 way (no king or ace)",
+     "every": 90.3,
+     "value": 0.48,
+     "hand": "3d 7s 9h Ts Js",
+     "mask": 26
+    },
+    {
+     "hold": "Two to a royal flush: king high",
+     "every": 33.8,
+     "value": 0.47,
+     "hand": "2d 6s 9h Js Ks",
+     "mask": 24
+    },
+    {
+     "hold": "Ace and one high card, mixed suits",
+     "every": 30.1,
+     "value": 0.45,
+     "hand": "2h 6s 8d Kh As",
+     "mask": 24
+    },
+    {
+     "hold": "One ace",
+     "every": 10,
+     "value": 0.45,
+     "hand": "2c 3d 4s 8h As",
+     "mask": 16
+    },
+    {
+     "hold": "One high card: kings",
+     "every": 12.7,
+     "value": 0.45,
+     "hand": "2h 3h 5d 8h Ks",
+     "mask": 16
+    },
+    {
+     "hold": "Two to a royal flush: jack high",
+     "every": 238.2,
+     "value": 0.37,
+     "hand": "2s 3d 7h Ts Js",
+     "mask": 24
+    },
+    {
+     "hold": "Two to a royal flush: queen high",
+     "every": 104.6,
+     "value": 0.35,
+     "hand": "2d 7h 8h Ts Qs",
+     "mask": 24
+    },
+    {
+     "hold": "Nothing: draw five new cards",
+     "every": 8.9,
+     "value": 0.33,
+     "hand": "2s 5s 6d 7h Qs",
+     "mask": 0
+    }
+   ]
+  }
+ },
+ "djoker": {
+  "tables": [
+   {
+    "ret": 99.9704,
+    "freq": [
+     0.0000222693,
+     0.00034765,
+     0.000416664,
+     0.00149672,
+     0.0187705,
+     0.0184201,
+     0.0191848,
+     0.0341421,
+     0.177888,
+     0.0928955
+    ],
+    "royal": 44905
+   }
+  ],
+  "strategy": {
+   "share": 95.8,
+   "ret": 99.77,
+   "rows": [
+    {
+     "hold": "Natural royal flush",
+     "every": 790627.5,
+     "value": 800,
+     "hand": "Ts Js Qs Ks As",
+     "mask": 31
+    },
+    {
+     "hold": "Royal flush with joker",
+     "every": 39531.4,
+     "value": 100,
+     "hand": "Ts Js Qs joker joker",
+     "mask": 31
+    },
+    {
+     "hold": "Five of a kind",
+     "every": 40545,
+     "value": 50,
+     "hand": "6s 6h 6d joker joker",
+     "mask": 31
+    },
+    {
+     "hold": "Straight flush",
+     "every": 5856.5,
+     "value": 25,
+     "hand": "7s 9s Js joker joker",
+     "mask": 31
+    },
+    {
+     "hold": "Four to a royal flush",
+     "every": 3378.8,
+     "value": 21.35,
+     "hand": "5h Ts Qs Ks As",
+     "mask": 30
+    },
+    {
+     "hold": "One joker, four of a kind",
+     "every": 633.5,
+     "value": 10.67,
+     "hand": "7s Qs Qh Qd joker",
+     "mask": 30
+    },
+    {
+     "hold": "Two jokers, four of a kind",
+     "every": 844.7,
+     "value": 10.67,
+     "hand": "6s 6h 9s joker joker",
+     "mask": 27
+    },
+    {
+     "hold": "Four of a kind",
+     "every": 5068.1,
+     "value": 10.67,
+     "hand": "3s Js Jh Jd Jc",
+     "mask": 30
+    },
+    {
+     "hold": "Two jokers, four to a royal flush",
+     "every": 1976.6,
+     "value": 9.83,
+     "hand": "Jh Kh As joker joker",
+     "mask": 27
+    },
+    {
+     "hold": "One joker, four to a royal flush",
+     "every": 850.1,
+     "value": 7.78,
+     "hand": "2h Qs Ks As joker",
+     "mask": 30
+    },
+    {
+     "hold": "Two jokers, four to a straight flush, 3 ways",
+     "every": 2558.7,
+     "value": 5.74,
+     "hand": "2h 6s 8s joker joker",
+     "mask": 30
+    },
+    {
+     "hold": "Full house",
+     "every": 337.9,
+     "value": 5,
+     "hand": "9s 9d Js Jh joker",
+     "mask": 31
+    },
+    {
+     "hold": "Two jokers, three of a kind",
+     "every": 207.9,
+     "value": 4.14,
+     "hand": "3d 8h Ts joker joker",
+     "mask": 28
+    },
+    {
+     "hold": "One joker, four to a straight flush, 3 ways",
+     "every": 1259,
+     "value": 4.11,
+     "hand": "2h 3s 4s 5s joker",
+     "mask": 30
+    },
+    {
+     "hold": "Flush",
+     "every": 335.9,
+     "value": 4,
+     "hand": "2s 4s 7s 8s Qs",
+     "mask": 31
+    },
+    {
+     "hold": "One joker, four to a straight flush, 2 ways",
+     "every": 596.3,
+     "value": 3.51,
+     "hand": "4h 9s Ts Qs joker",
+     "mask": 30
+    },
+    {
+     "hold": "Three of a kind",
+     "every": 57.6,
+     "value": 3.11,
+     "hand": "Qs Qh Qd Kh As",
+     "mask": 7
+    },
+    {
+     "hold": "One joker, three of a kind",
+     "every": 19.5,
+     "value": 3.11,
+     "hand": "4s 4d 6h Js joker",
+     "mask": 19
+    },
+    {
+     "hold": "Straight",
+     "every": 111.8,
+     "value": 3,
+     "hand": "5d 6h 7h 9s joker",
+     "mask": 31
+    },
+    {
+     "hold": "Four to a straight flush, 2 ways",
+     "every": 2994.8,
+     "value": 2.98,
+     "hand": "3s 4s 5s 6s 6h",
+     "mask": 15
+    },
+    {
+     "hold": "One joker, four to a straight flush, 1 way",
+     "every": 549,
+     "value": 2.92,
+     "hand": "4h 8s 9s Qs joker",
+     "mask": 30
+    },
+    {
+     "hold": "Four to a straight flush, 1 way",
+     "every": 784.4,
+     "value": 2.37,
+     "hand": "2h 8s 9s Ts Qs",
+     "mask": 30
+    },
+    {
+     "hold": "One joker, three to a royal flush",
+     "every": 59.9,
+     "value": 1.65,
+     "hand": "5d 7h Qs Ks joker",
+     "mask": 28
+    },
+    {
+     "hold": "One joker, three to a straight flush, 4 ways",
+     "every": 123.6,
+     "value": 1.53,
+     "hand": "2d 4h 5h Ks joker",
+     "mask": 22
+    },
+    {
+     "hold": "Two pair",
+     "every": 25.6,
+     "value": 1.49,
+     "hand": "2s 2c 7d 8s 8h",
+     "mask": 27
+    },
+    {
+     "hold": "Three to a royal flush",
+     "every": 80.3,
+     "value": 1.48,
+     "hand": "9d Ts Js Jh Ks",
+     "mask": 22
+    },
+    {
+     "hold": "One joker, four to a straight, 3 ways",
+     "every": 233.6,
+     "value": 1.41,
+     "hand": "4d 5s 6h Js joker",
+     "mask": 23
+    },
+    {
+     "hold": "One joker, three to a straight flush, 3 ways",
+     "every": 100,
+     "value": 1.4,
+     "hand": "3d 4h 7s 9s joker",
+     "mask": 28
+    },
+    {
+     "hold": "One joker, four to a flush",
+     "every": 168.9,
+     "value": 1.27,
+     "hand": "3s 6s Kh As joker",
+     "mask": 27
+    },
+    {
+     "hold": "One joker, three to a straight flush, 2 ways",
+     "every": 101.1,
+     "value": 1.28,
+     "hand": "2d 3d 8h Ks joker",
+     "mask": 19
+    },
+    {
+     "hold": "One joker and a card from 5 to 10",
+     "every": 21.6,
+     "value": 1.18,
+     "hand": "3d 6s Kh As joker",
+     "mask": 18
+    },
+    {
+     "hold": "One joker alone",
+     "every": 392.2,
+     "value": 1.17,
+     "hand": "4d Jd Kh As joker",
+     "mask": 16
+    },
+    {
+     "hold": "Four to a flush",
+     "every": 33.8,
+     "value": 0.9,
+     "hand": "3s 4s 6s 7h 9s",
+     "mask": 23
+    },
+    {
+     "hold": "Pair",
+     "every": 3,
+     "value": 0.76,
+     "hand": "2s 2d 4d 9h Ts",
+     "mask": 3
+    },
+    {
+     "hold": "Three to a straight flush, 3 ways",
+     "every": 298.8,
+     "value": 0.67,
+     "hand": "2d 5h 9s Ts Js",
+     "mask": 28
+    },
+    {
+     "hold": "Four to a straight, open at both ends",
+     "every": 57,
+     "value": 0.61,
+     "hand": "4c 5s 6d 7h Js",
+     "mask": 15
+    },
+    {
+     "hold": "Three to a straight flush, 2 ways",
+     "every": 146.7,
+     "value": 0.57,
+     "hand": "3d 5d 6d Qh As",
+     "mask": 7
+    },
+    {
+     "hold": "Three to a straight flush, 1 way",
+     "every": 68.8,
+     "value": 0.46,
+     "hand": "2s 5s Jd Qh As",
+     "mask": 19
+    },
+    {
+     "hold": "Two to a royal flush: jack high",
+     "every": 141.8,
+     "value": 0.4,
+     "hand": "2s 3d 5h Ts Js",
+     "mask": 24
+    },
+    {
+     "hold": "Two to a royal flush: queen high",
+     "every": 63.8,
+     "value": 0.37,
+     "hand": "3s Jd Qd Kh As",
+     "mask": 6
+    },
+    {
+     "hold": "Four to a straight, one gap",
+     "every": 20.7,
+     "value": 0.37,
+     "hand": "2c 8h 9d Jh Qs",
+     "mask": 30
+    },
+    {
+     "hold": "Two to a royal flush: king high",
+     "every": 46.1,
+     "value": 0.35,
+     "hand": "4d 8d Th Kh As",
+     "mask": 12
+    },
+    {
+     "hold": "Two to a royal flush: ace high",
+     "every": 31.3,
+     "value": 0.33,
+     "hand": "2h 5d 7h Ts As",
+     "mask": 24
+    },
+    {
+     "hold": "Two to a straight flush, 4 ways",
+     "every": 36.7,
+     "value": 0.32,
+     "hand": "3s 4d 5d 9h Js",
+     "mask": 6
+    },
+    {
+     "hold": "Nothing: draw five new cards",
+     "every": 5.3,
+     "value": 0.3,
+     "hand": "2h 4s 9d Th As",
+     "mask": 0
+    }
+   ]
+  }
+ },
+ "hands": {
+  "hub": [
+   {
+    "hand": "Ah Kh Qh Jh 3h",
+    "wrong": "Ah Kh Qh Jh 3h",
+    "title": "Break a flush for four to a royal",
+    "why": "One card in 47 makes the royal, and seven more still make a flush.",
+    "was": 31,
+    "now": 15,
+    "wasValue": 6,
+    "nowValue": 18.43
+   },
+   {
+    "hand": "Kh Ks 9h 6h 2h",
+    "wrong": "Kh 9h 6h 2h",
+    "title": "Keep a high pair over four to a flush",
+    "why": "The pair is already paid. The flush arrives about one time in five.",
+    "was": 29,
+    "now": 3,
+    "wasValue": 1.19,
+    "nowValue": 1.54
+   },
+   {
+    "hand": "7s 7d 8h 9c 10s",
+    "wrong": "7d 8h 9c 10s",
+    "title": "Keep a low pair over an open straight",
+    "why": "The pair can become two pair, three or four of a kind, or a full house.",
+    "was": 30,
+    "now": 3,
+    "wasValue": 0.68,
+    "nowValue": 0.82
+   },
+   {
+    "hand": "Jc Qd 9s 6s 3s",
+    "wrong": "9s 6s 3s",
+    "title": "Keep two high cards, not three to a flush",
+    "why": "Either one pairs for your bet back. Three to a flush needs two more spades.",
+    "was": 28,
+    "now": 3,
+    "wasValue": 0.34,
+    "nowValue": 0.5
+   },
+   {
+    "hand": "2c 5d 7s 9h 10c",
+    "wrong": "9h 10c",
+    "title": "Keep nothing when nothing is there",
+    "why": "Five new cards beat holding on to a 9 and a 10.",
+    "was": 24,
+    "now": 0,
+    "wasValue": 0.26,
+    "nowValue": 0.36
+   }
+  ],
+  "jacks": [
+   {
+    "hand": "Ks Qd Jc Jh 5s",
+    "wrong": "Ks Jc Jh",
+    "title": "Keeping a king beside the jacks",
+    "why": "A kicker takes away one draw, so three of a kind and better come less often.",
+    "was": 13,
+    "now": 12,
+    "wasValue": 1.42,
+    "nowValue": 1.54
+   },
+   {
+    "hand": "Ad Kc 6h 6s 2d",
+    "wrong": "Ad Kc",
+    "title": "Dropping a low pair for an ace and king",
+    "why": "A pair of 6s pays nothing yet, but it improves often enough to be worth far more.",
+    "was": 3,
+    "now": 12,
+    "wasValue": 0.48,
+    "nowValue": 0.82
+   },
+   {
+    "hand": "As Kd Qc 8h 4s",
+    "wrong": "As Kd Qc",
+    "title": "Holding three high cards of mixed suits",
+    "why": "Drop the ace. King and queen leave more straights open and one extra draw.",
+    "was": 7,
+    "now": 6,
+    "wasValue": 0.46,
+    "nowValue": 0.48
+   },
+   {
+    "hand": "Ks Kd 4c 4h 9s",
+    "wrong": "Ks Kd",
+    "title": "Throwing away the small half of two pair",
+    "why": "Two pair pays 2 now and becomes a full house with four cards of 47.",
+    "was": 3,
+    "now": 15,
+    "wasValue": 1.54,
+    "nowValue": 2.6
+   }
+  ],
+  "bonus": [
+   {
+    "hand": "2s 10s Js Qh As",
+    "why": "A flush pays 5 here, not 6, so three to a royal moves ahead of four to a flush.",
+    "was": 23,
+    "now": 22,
+    "wasValue": 1.09,
+    "nowValue": 1.24
+   },
+   {
+    "hand": "7d 9d Jd Qh Ks",
+    "why": "The cheaper flush costs the diamonds their lead. The one-gap straight wins.",
+    "was": 7,
+    "now": 30,
+    "wasValue": 0.5,
+    "nowValue": 0.53
+   },
+   {
+    "hand": "2s Jh Qh Ks As",
+    "why": "Hold all four high cards, not only the two hearts.",
+    "was": 6,
+    "now": 30,
+    "wasValue": 0.59,
+    "nowValue": 0.6
+   },
+   {
+    "hand": "2s 5h 6h 10s Ks",
+    "why": "The suited 10 no longer helps the king. Keep the king alone.",
+    "was": 24,
+    "now": 16,
+    "wasValue": 0.45,
+    "nowValue": 0.46
+   }
+  ],
+  "deluxe": [
+   {
+    "hand": "2s Jh Qh Ks As",
+    "why": "Two pair pays only 1, so drawing one card to the straight beats holding two hearts.",
+    "was": 6,
+    "now": 30,
+    "wasValue": 0.56,
+    "nowValue": 0.6
+   },
+   {
+    "hand": "8s 9s Jd Qh As",
+    "why": "Same reason: the one-gap straight is worth more than queen and jack.",
+    "was": 12,
+    "now": 15,
+    "wasValue": 0.45,
+    "nowValue": 0.47
+   },
+   {
+    "hand": "3h 5s 6d 7h 9s",
+    "why": "In Jacks or Better this is a full redraw. Here four to a one-gap straight is worth a card.",
+    "was": 0,
+    "now": 15,
+    "wasValue": 0.33,
+    "nowValue": 0.34
+   },
+   {
+    "hand": "2s 2h 10s Js As",
+    "why": "Four to a flush edges past three to a royal when the royal draw has the ace and 10.",
+    "was": 28,
+    "now": 29,
+    "wasValue": 1.26,
+    "nowValue": 1.28
+   }
+  ],
+  "double": [
+   {
+    "hand": "2s 2h Js Qs As",
+    "why": "A flush pays 7, so four spades beat three to a royal.",
+    "was": 28,
+    "now": 29,
+    "wasValue": 1.41,
+    "nowValue": 1.53
+   },
+   {
+    "hand": "2d 4c 6d 7h 8s",
+    "why": "A straight pays 5. One-gap straights you would throw away elsewhere are a hold.",
+    "was": 0,
+    "now": 30,
+    "wasValue": 0.33,
+    "nowValue": 0.43
+   },
+   {
+    "hand": "2s 3s 4d 5s 5h",
+    "why": "An open straight beats a pair of 5s. In Jacks or Better the pair wins.",
+    "was": 24,
+    "now": 15,
+    "wasValue": 0.74,
+    "nowValue": 0.85
+   },
+   {
+    "hand": "5s 6s 8h 9h Qs",
+    "why": "Three to a flush with a high card beats the high card alone.",
+    "was": 16,
+    "now": 19,
+    "wasValue": 0.44,
+    "nowValue": 0.46
+   }
+  ],
+  "ddb": [
+   {
+    "hand": "5s 5h As Ah Ad",
+    "why": "Break the full house. Four aces pay 160, or 400 with a 2, 3 or 4.",
+    "was": 31,
+    "now": 28,
+    "wasValue": 9,
+    "nowValue": 12.72
+   },
+   {
+    "hand": "2s 5s 5h As Ah",
+    "why": "Two pair pays only 1. Keep the aces and drop the 5s.",
+    "was": 30,
+    "now": 24,
+    "wasValue": 1.68,
+    "nowValue": 1.92
+   },
+   {
+    "hand": "2s As Ah Ad Ac",
+    "wrong": "As Ah Ad Ac",
+    "why": "Keep the 2 as well: the kicker is what turns 160 into 400.",
+    "was": 30,
+    "now": 31,
+    "wasValue": 216.17,
+    "nowValue": 400
+   },
+   {
+    "hand": "5h 6s 7h Jh As",
+    "why": "One ace alone is worth more than an ace with a jack.",
+    "was": 24,
+    "now": 16,
+    "wasValue": 0.44,
+    "nowValue": 0.46
+   }
+  ],
+  "tdb": [
+   {
+    "hand": "2s 5s As Ah Ad",
+    "why": "Keep the 2. Four aces with a 2, 3 or 4 pay 800, the same as a royal flush.",
+    "was": 28,
+    "now": 29,
+    "wasValue": 15.66,
+    "nowValue": 19.43
+   },
+   {
+    "hand": "2s 2h 2d 3s 5s",
+    "why": "The 3 is a kicker too: four 2s with it pay 400 and without one only 80.",
+    "was": 7,
+    "now": 15,
+    "wasValue": 9,
+    "nowValue": 10.91
+   },
+   {
+    "hand": "6c 6h As Ah Ad",
+    "why": "Break the full house for the aces. It pays 9, the aces are worth 16.",
+    "was": 31,
+    "now": 28,
+    "wasValue": 9,
+    "nowValue": 16.26
+   },
+   {
+    "hand": "2s 10s Js Qh Ks",
+    "why": "A flush pays 7 here, so four spades pass three to a royal.",
+    "was": 22,
+    "now": 23,
+    "wasValue": 1.35,
+    "nowValue": 1.47
+   }
+  ],
+  "aces8": [
+   {
+    "hand": "2s 3s 4s 8s 8h",
+    "why": "Four 8s pay 80 instead of 25. That is just enough to keep the pair.",
+    "was": 15,
+    "now": 24,
+    "wasValue": 0.96,
+    "nowValue": 0.97
+   },
+   {
+    "hand": "4d 10d Jd Qc Ad",
+    "why": "A flush pays 5, so three to a royal beats four to a flush.",
+    "was": 23,
+    "now": 22,
+    "wasValue": 1.09,
+    "nowValue": 1.24
+   },
+   {
+    "hand": "8h 9h Jd Qh As",
+    "why": "Queen and jack beat the three hearts once the flush pays 5.",
+    "was": 11,
+    "now": 12,
+    "wasValue": 0.48,
+    "nowValue": 0.49
+   },
+   {
+    "hand": "5d 6d 8d Jh Qs",
+    "why": "Two high cards pass three to a straight flush.",
+    "was": 7,
+    "now": 24,
+    "wasValue": 0.49,
+    "nowValue": 0.5
+   }
+  ],
+  "deuces": [
+   {
+    "hand": "10s Js Qh Qd Ks",
+    "why": "A pair of queens pays nothing. Three to a royal is worth more than twice as much.",
+    "was": 12,
+    "now": 19,
+    "wasValue": 0.56,
+    "nowValue": 1.33
+   },
+   {
+    "hand": "3s 3h 4s 4h 5s",
+    "why": "Two pair pays nothing either. Keep one pair and draw three cards.",
+    "was": 15,
+    "now": 3,
+    "wasValue": 0.51,
+    "nowValue": 0.56
+   },
+   {
+    "hand": "5h 7h 10d Jh As",
+    "why": "High cards have no value of their own. Draw five new cards and look for deuces.",
+    "was": 24,
+    "now": 0,
+    "wasValue": 0.16,
+    "nowValue": 0.32
+   },
+   {
+    "hand": "7s 8s 9h Jh Ks",
+    "why": "Draw one card to the straight: four 10s and four deuces complete it.",
+    "was": 24,
+    "now": 15,
+    "wasValue": 0.18,
+    "nowValue": 0.34
+   }
+  ],
+  "joker": [
+   {
+    "hand": "2s 10s Js Jh As",
+    "why": "Jacks do not pay in this game. Draw to the royal.",
+    "was": 12,
+    "now": 22,
+    "wasValue": 0.73,
+    "nowValue": 1.3
+   },
+   {
+    "hand": "2s 3s 4s Js Jh",
+    "why": "With no payout for jacks, four to a flush is the better hold.",
+    "was": 24,
+    "now": 15,
+    "wasValue": 0.73,
+    "nowValue": 1.04
+   },
+   {
+    "hand": "6s 7h 8h Qh As",
+    "why": "The ace can pair for a win, the queen cannot. Keep the ace alone.",
+    "was": 24,
+    "now": 16,
+    "wasValue": 0.33,
+    "nowValue": 0.46
+   },
+   {
+    "hand": "6s 7c 9d Jh Qs",
+    "why": "Queen and jack are worth nothing here. Draw five new cards.",
+    "was": 24,
+    "now": 0,
+    "wasValue": 0.21,
+    "nowValue": 0.33
+   }
+  ],
+  "djoker": [
+   {
+    "hand": "10d Jd Jh Qd 3c",
+    "why": "One pair never pays, so three to a royal is worth more than twice the jacks.",
+    "was": 6,
+    "now": 11,
+    "wasValue": 0.76,
+    "nowValue": 1.65
+   },
+   {
+    "hand": "6c 8d 9h 10s Kd",
+    "why": "A king alone does nothing. Draw one card to the straight.",
+    "was": 16,
+    "now": 15,
+    "wasValue": 0.26,
+    "nowValue": 0.37
+   },
+   {
+    "hand": "2h 9s 10s Kh As",
+    "why": "Hold the suited 9 and 10. They can grow into a straight or a flush, while ace and king rarely do.",
+    "was": 24,
+    "now": 6,
+    "wasValue": 0.18,
+    "nowValue": 0.32
+   },
+   {
+    "hand": "4d 8s 9h Qh As",
+    "why": "Nothing here helps. Five new cards bring a joker about one time in five.",
+    "was": 24,
+    "now": 0,
+    "wasValue": 0.19,
+    "nowValue": 0.3
+   }
+  ]
+ },
+ "triple": {
+  "hands": [
+   {
+    "n": 1,
+    "flush": 19.1,
+    "expected": 0.2
+   },
+   {
+    "n": 3,
+    "flush": 47.1,
+    "expected": 0.6
+   },
+   {
+    "n": 5,
+    "flush": 65.5,
+    "expected": 1
+   },
+   {
+    "n": 10,
+    "flush": 88.1,
+    "expected": 1.9
+   },
+   {
+    "n": 100,
+    "flush": 100,
+    "expected": 19.1
+   }
+  ]
+ }
+}

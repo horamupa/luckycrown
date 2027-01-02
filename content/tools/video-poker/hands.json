@@ -1,0 +1,223 @@
+{
+ "hub": [
+  {
+   "hand": "Ah Kh Qh Jh 3h",
+   "wrong": "Ah Kh Qh Jh 3h",
+   "title": "Break a flush for four to a royal",
+   "why": "One card in 47 makes the royal, and seven more still make a flush."
+  },
+  {
+   "hand": "Kh Ks 9h 6h 2h",
+   "wrong": "Kh 9h 6h 2h",
+   "title": "Keep a high pair over four to a flush",
+   "why": "The pair is already paid. The flush arrives about one time in five."
+  },
+  {
+   "hand": "7s 7d 8h 9c 10s",
+   "wrong": "7d 8h 9c 10s",
+   "title": "Keep a low pair over an open straight",
+   "why": "The pair can become two pair, three or four of a kind, or a full house."
+  },
+  {
+   "hand": "Jc Qd 9s 6s 3s",
+   "wrong": "9s 6s 3s",
+   "title": "Keep two high cards, not three to a flush",
+   "why": "Either one pairs for your bet back. Three to a flush needs two more spades."
+  },
+  {
+   "hand": "2c 5d 7s 9h 10c",
+   "wrong": "9h 10c",
+   "title": "Keep nothing when nothing is there",
+   "why": "Five new cards beat holding on to a 9 and a 10."
+  }
+ ],
+ "jacks": [
+  {
+   "hand": "Ks Qd Jc Jh 5s",
+   "wrong": "Ks Jc Jh",
+   "title": "Keeping a king beside the jacks",
+   "why": "A kicker takes away one draw, so three of a kind and better come less often."
+  },
+  {
+   "hand": "Ad Kc 6h 6s 2d",
+   "wrong": "Ad Kc",
+   "title": "Dropping a low pair for an ace and king",
+   "why": "A pair of 6s pays nothing yet, but it improves often enough to be worth far more."
+  },
+  {
+   "hand": "As Kd Qc 8h 4s",
+   "wrong": "As Kd Qc",
+   "title": "Holding three high cards of mixed suits",
+   "why": "Drop the ace. King and queen leave more straights open and one extra draw."
+  },
+  {
+   "hand": "Ks Kd 4c 4h 9s",
+   "wrong": "Ks Kd",
+   "title": "Throwing away the small half of two pair",
+   "why": "Two pair pays 2 now and becomes a full house with four cards of 47."
+  }
+ ],
+ "bonus": [
+  {
+   "hand": "2s 10s Js Qh As",
+   "why": "A flush pays 5 here, not 6, so three to a royal moves ahead of four to a flush."
+  },
+  {
+   "hand": "7d 9d Jd Qh Ks",
+   "why": "The cheaper flush costs the diamonds their lead. The one-gap straight wins."
+  },
+  {
+   "hand": "2s Jh Qh Ks As",
+   "why": "Hold all four high cards, not only the two hearts."
+  },
+  {
+   "hand": "2s 5h 6h 10s Ks",
+   "why": "The suited 10 no longer helps the king. Keep the king alone."
+  }
+ ],
+ "deluxe": [
+  {
+   "hand": "2s Jh Qh Ks As",
+   "why": "Two pair pays only 1, so drawing one card to the straight beats holding two hearts."
+  },
+  {
+   "hand": "8s 9s Jd Qh As",
+   "why": "Same reason: the one-gap straight is worth more than queen and jack."
+  },
+  {
+   "hand": "3h 5s 6d 7h 9s",
+   "why": "In Jacks or Better this is a full redraw. Here four to a one-gap straight is worth a card."
+  },
+  {
+   "hand": "2s 2h 10s Js As",
+   "why": "Four to a flush edges past three to a royal when the royal draw has the ace and 10."
+  }
+ ],
+ "double": [
+  {
+   "hand": "2s 2h Js Qs As",
+   "why": "A flush pays 7, so four spades beat three to a royal."
+  },
+  {
+   "hand": "2d 4c 6d 7h 8s",
+   "why": "A straight pays 5. One-gap straights you would throw away elsewhere are a hold."
+  },
+  {
+   "hand": "2s 3s 4d 5s 5h",
+   "why": "An open straight beats a pair of 5s. In Jacks or Better the pair wins."
+  },
+  {
+   "hand": "5s 6s 8h 9h Qs",
+   "why": "Three to a flush with a high card beats the high card alone."
+  }
+ ],
+ "ddb": [
+  {
+   "hand": "5s 5h As Ah Ad",
+   "why": "Break the full house. Four aces pay 160, or 400 with a 2, 3 or 4."
+  },
+  {
+   "hand": "2s 5s 5h As Ah",
+   "why": "Two pair pays only 1. Keep the aces and drop the 5s."
+  },
+  {
+   "hand": "2s As Ah Ad Ac",
+   "wrong": "As Ah Ad Ac",
+   "why": "Keep the 2 as well: the kicker is what turns 160 into 400."
+  },
+  {
+   "hand": "5h 6s 7h Jh As",
+   "why": "One ace alone is worth more than an ace with a jack."
+  }
+ ],
+ "tdb": [
+  {
+   "hand": "2s 5s As Ah Ad",
+   "why": "Keep the 2. Four aces with a 2, 3 or 4 pay 800, the same as a royal flush."
+  },
+  {
+   "hand": "2s 2h 2d 3s 5s",
+   "why": "The 3 is a kicker too: four 2s with it pay 400 and without one only 80."
+  },
+  {
+   "hand": "6c 6h As Ah Ad",
+   "why": "Break the full house for the aces. It pays 9, the aces are worth 16."
+  },
+  {
+   "hand": "2s 10s Js Qh Ks",
+   "why": "A flush pays 7 here, so four spades pass three to a royal."
+  }
+ ],
+ "aces8": [
+  {
+   "hand": "2s 3s 4s 8s 8h",
+   "why": "Four 8s pay 80 instead of 25. That is just enough to keep the pair."
+  },
+  {
+   "hand": "4d 10d Jd Qc Ad",
+   "why": "A flush pays 5, so three to a royal beats four to a flush."
+  },
+  {
+   "hand": "8h 9h Jd Qh As",
+   "why": "Queen and jack beat the three hearts once the flush pays 5."
+  },
+  {
+   "hand": "5d 6d 8d Jh Qs",
+   "why": "Two high cards pass three to a straight flush."
+  }
+ ],
+ "deuces": [
+  {
+   "hand": "10s Js Qh Qd Ks",
+   "why": "A pair of queens pays nothing. Three to a royal is worth more than twice as much."
+  },
+  {
+   "hand": "3s 3h 4s 4h 5s",
+   "why": "Two pair pays nothing either. Keep one pair and draw three cards."
+  },
+  {
+   "hand": "5h 7h 10d Jh As",
+   "why": "High cards have no value of their own. Draw five new cards and look for deuces."
+  },
+  {
+   "hand": "7s 8s 9h Jh Ks",
+   "why": "Draw one card to the straight: four 10s and four deuces complete it."
+  }
+ ],
+ "joker": [
+  {
+   "hand": "2s 10s Js Jh As",
+   "why": "Jacks do not pay in this game. Draw to the royal."
+  },
+  {
+   "hand": "2s 3s 4s Js Jh",
+   "why": "With no payout for jacks, four to a flush is the better hold."
+  },
+  {
+   "hand": "6s 7h 8h Qh As",
+   "why": "The ace can pair for a win, the queen cannot. Keep the ace alone."
+  },
+  {
+   "hand": "6s 7c 9d Jh Qs",
+   "why": "Queen and jack are worth nothing here. Draw five new cards."
+  }
+ ],
+ "djoker": [
+  {
+   "hand": "10d Jd Jh Qd 3c",
+   "why": "One pair never pays, so three to a royal is worth more than twice the jacks."
+  },
+  {
+   "hand": "6c 8d 9h 10s Kd",
+   "why": "A king alone does nothing. Draw one card to the straight."
+  },
+  {
+   "hand": "2h 9s 10s Kh As",
+   "why": "Hold the suited 9 and 10. They can grow into a straight or a flush, while ace and king rarely do."
+  },
+  {
+   "hand": "4d 8s 9h Qh As",
+   "why": "Nothing here helps. Five new cards bring a joker about one time in five."
+  }
+ ]
+}
